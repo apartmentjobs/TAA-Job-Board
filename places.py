@@ -339,7 +339,7 @@ def _osm_lookup(name):
     try:
         r = requests.get("https://nominatim.openstreetmap.org/search",
                          params={"q": name, "countrycodes": "us", "format": "jsonv2", "addressdetails": 1, "limit": 8},
-                         headers={"User-Agent": "nc-apartment-job-board/1.0 (github.com/rosemartines38/TAA-Job-Board)"},
+                         headers={"User-Agent": "nc-apartment-job-board/1.0 (github.com/entrywaync/TAA-Job-Board)"},
                          timeout=20)
         r.raise_for_status()
         out = []

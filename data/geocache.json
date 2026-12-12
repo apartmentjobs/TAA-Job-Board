@@ -1274,6 +1274,48 @@
    "state": "NV"
   }
  ],
+ "lc germantown": [
+  {
+   "city": "Germantown",
+   "name": "Germantown",
+   "state": "IL"
+  },
+  {
+   "city": "Germantown",
+   "name": "Germantown",
+   "state": "MD"
+  },
+  {
+   "city": "Philadelphia",
+   "name": "Germantown",
+   "state": "PA"
+  },
+  {
+   "city": "Town of Germantown",
+   "name": "Town of Germantown",
+   "state": "NY"
+  },
+  {
+   "city": "Germantown",
+   "name": "Germantown",
+   "state": "TN"
+  },
+  {
+   "city": "Village of Germantown",
+   "name": "Village of Germantown",
+   "state": "WI"
+  },
+  {
+   "city": "Germantown",
+   "name": "Germantown",
+   "state": "KY"
+  },
+  {
+   "city": "Germantown",
+   "name": "Germantown",
+   "state": "OH"
+  }
+ ],
  "links at citiside": [],
  "longs": [
   {

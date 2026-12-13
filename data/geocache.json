@@ -688,6 +688,18 @@
    "state": "WV"
   }
  ],
+ "dual site": [
+  {
+   "city": "",
+   "name": "SuperDARN (Christmas Valley East)",
+   "state": "OR"
+  },
+  {
+   "city": "",
+   "name": "SuperDARN (Christmas Valley West",
+   "state": "OR"
+  }
+ ],
  "dulles town center": [
   {
    "city": "Dulles Town Center",

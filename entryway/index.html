@@ -8,6 +8,14 @@
 <meta property="og:title" content="North Carolina Apartment Jobs | Entryway NC">
 <meta property="og:description" content="Open jobs at apartment communities across North Carolina, updated every day.">
 <meta property="og:image" content="entryway-nc-logo.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#083A57">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NC Apt Jobs">
 <style>
   /* Colors from the Entryway NC logo */
   :root {
@@ -34,6 +42,13 @@
   .hero p { margin:0; opacity:.92; }
   .lang { background:transparent; color:#fff; border:1px solid var(--sky); border-radius:999px; padding:6px 12px; font-size:14px; cursor:pointer; white-space:nowrap; }
   .lang:hover { background:rgba(117,209,242,.15); }
+  .hero-btns { display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
+  .install { background:var(--green); color:var(--navy); border:0; border-radius:999px; padding:7px 14px; font-size:14px; font-weight:700; cursor:pointer; white-space:nowrap; }
+  .install:hover { filter:brightness(1.07); }
+  .install-tip { background:#fff; color:var(--ink); border-radius:12px; padding:12px 36px 12px 14px; margin-top:12px; font-size:15px; position:relative; }
+  .install-tip button { position:absolute; top:6px; right:8px; background:none; border:0; font-size:20px; color:var(--muted); cursor:pointer; }
+  .offline { background:#fff6d6; color:#5a4500; text-align:center; font-size:14px; padding:6px 12px; }
+  @media (display-mode: standalone) { .install, .install-tip { display:none !important; } header.hero { padding-top:calc(22px + env(safe-area-inset-top)); } }
   .stripe { height:6px; background:linear-gradient(var(--blue) 0 50%, var(--sky) 50% 100%); }
 
   .filters { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px; margin:16px 0 12px; }
@@ -165,11 +180,16 @@
         <h1 data-t="title"></h1>
         <p data-t="tagline"></p>
       </div>
-      <button class="lang" id="lang" type="button"></button>
+      <div class="hero-btns">
+        <button class="install" id="installBtn" type="button" hidden data-t="installBtn"></button>
+        <button class="lang" id="lang" type="button"></button>
+      </div>
     </div>
+    <div class="install-tip" id="installTip" hidden><span id="installTipText"></span><button type="button" id="installTipClose" aria-label="Close">×</button></div>
   </div>
 </header>
 <div class="stripe" aria-hidden="true"></div>
+<div class="offline" id="offline" hidden data-t="offline"></div>
 
 <main class="wrap">
   <nav class="tabs" role="tablist" aria-label="Job board sections">
@@ -292,6 +312,10 @@ const T = {
       </ul>`,
     questions: "Questions about the Entryway program? Email",
     loadErr: "Jobs couldn't load. Please refresh the page.",
+    installBtn: "Get the app",
+    installIos: "To add this app to your iPhone: tap the Share button (the square with an arrow) at the bottom of Safari, then tap “Add to Home Screen.”",
+    installOther: "To add this app: open your browser menu (⋮) and tap “Install app” or “Add to Home screen.”",
+    offline: "You're offline. Showing the jobs saved the last time you opened the app.",
     guide: `
       <p>Apartment communities hire for many kinds of jobs, and lots of them don't need a degree. Here are the most common:</p>
       <h3>Leasing consultant / leasing agent</h3>
@@ -361,6 +385,10 @@ const T = {
       </ul>`,
     questions: "¿Preguntas sobre el programa de Entryway? Escribe a",
     loadErr: "No se pudieron cargar los empleos. Por favor, actualiza la página.",
+    installBtn: "Descargar la app",
+    installIos: "Para agregar esta app a tu iPhone: toca el botón Compartir (el cuadrado con una flecha) abajo en Safari y luego “Agregar a pantalla de inicio”.",
+    installOther: "Para agregar esta app: abre el menú del navegador (⋮) y toca “Instalar app” o “Agregar a la pantalla principal”.",
+    offline: "Estás sin conexión. Mostramos los empleos guardados la última vez que abriste la app.",
     guide: `
       <p>Las comunidades de apartamentos contratan para muchos tipos de empleo, y muchos no requieren título universitario. Estos son los más comunes. Los anuncios de empleo están en inglés, así que incluimos el nombre del puesto en inglés:</p>
       <h3>Agente de alquileres (Leasing Consultant / Leasing Agent)</h3>
@@ -635,8 +663,27 @@ function applyLang() {
   $("lang").textContent = t("langBtn");
   $("lang").lang = lang === "en" ? "es" : "en";
   if (META.generated_at) $("updated").textContent = t("updated")(new Date(META.generated_at).toLocaleString(lang, { dateStyle: "medium", timeStyle: "short" }));
+  if (!$("installTip").hidden) $("installTipText").textContent = t(installTipKey);
   buildMenus(); render();
 }
+
+// ---------- install as an app ----------
+let installEvt = null, installTipKey = "installOther";
+const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("installBtn").hidden = false; });
+addEventListener("appinstalled", () => { installEvt = null; $("installBtn").hidden = true; $("installTip").hidden = true; });
+if (!isStandalone() && (isIos || /android/i.test(navigator.userAgent))) $("installBtn").hidden = false;
+$("installBtn").onclick = async () => {
+  if (installEvt) { installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; return; }
+  installTipKey = isIos ? "installIos" : "installOther";
+  $("installTipText").textContent = t(installTipKey);
+  $("installTip").hidden = false;
+};
+$("installTipClose").onclick = () => { $("installTip").hidden = true; };
+const setOffline = () => { $("offline").hidden = navigator.onLine; };
+addEventListener("online", setOffline); addEventListener("offline", setOffline); setOffline();
 
 
 // ---------- temp agencies ----------

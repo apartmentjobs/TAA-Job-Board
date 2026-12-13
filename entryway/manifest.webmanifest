@@ -1,0 +1,17 @@
+{
+  "name": "NC Apartment Jobs | Entryway NC",
+  "short_name": "NC Apt Jobs",
+  "description": "Open jobs at apartment communities across North Carolina, updated every day by Entryway North Carolina.",
+  "id": "./",
+  "start_url": "./?source=app",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#083A57",
+  "theme_color": "#083A57",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -47,3 +47,10 @@ pip install requests zipcodes
 python scrape.py              # scrape everything
 python scrape.py --reprocess  # just re-place the jobs already saved
 ```
+
+## Entryway NC app
+The Entryway page installs as a phone/desktop app (a web app, no app store needed). Open the page and tap **Get the app**:
+Android and Chrome show an install prompt; on iPhone it explains Share → Add to Home Screen.
+The app opens full-screen with the Entryway icon and still shows the last jobs it loaded when there's no signal.
+Files: `entryway/manifest.webmanifest`, `entryway/sw.js`, `entryway/icons/`. After changing `entryway/index.html`,
+bump `VERSION` in `entryway/sw.js` so installed apps pick up the new page.

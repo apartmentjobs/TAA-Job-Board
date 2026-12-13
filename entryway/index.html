@@ -8,6 +8,9 @@
 <meta property="og:title" content="North Carolina Apartment Jobs | Entryway NC">
 <meta property="og:description" content="Open jobs at apartment communities across North Carolina, updated every day.">
 <meta property="og:image" content="entryway-nc-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#083A57">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -161,6 +164,75 @@
   .temp-contact h3 { margin:0 0 6px; font-size:17px; color:var(--navy); }
   .temp-contact p { margin:0 0 8px; }
   .temp-contact ul { margin:0 0 10px; padding-left:20px; }
+
+  /* ===== entrywaytalent.org look (Dec 2026) ===== */
+  body { font-family:Poppins, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:#fff; color:var(--ink); }
+  h1, h2, h3, h4, .tab, summary { letter-spacing:-.2px; }
+  .topbar { border-bottom:0; }
+  .topbar .wrap { padding-top:16px; padding-bottom:16px; }
+  .links { font-weight:600; gap:8px 26px; }
+  .links a { border-bottom:0; padding:0; }
+  .links a:hover { color:var(--blue); }
+  .btn-main { display:inline-block; background:var(--navy); color:#fff !important; text-decoration:none; font-weight:600; font-size:16px;
+              padding:8px 18px; border:0; border-radius:0; outline:3px solid var(--green); outline-offset:3px; margin:6px; cursor:pointer; font-family:inherit; }
+  .btn-main:hover { background:var(--navy-2); }
+  .btn-sky { display:inline-block; background:var(--sky); color:var(--navy); text-decoration:none; font-weight:500; padding:8px 16px; border:0; border-radius:0; cursor:pointer; font-family:inherit; font-size:16px; }
+  .btn-sky:hover { background:#5fc6ec; }
+
+  header.hero { background:var(--sky); color:var(--navy); padding:42px 0 38px; text-align:center; }
+  .hero .top { flex-direction:column; align-items:center; gap:14px; }
+  .hero h1 { font-size:40px; font-weight:700; color:var(--navy); margin-bottom:8px; }
+  .hero p { opacity:1; max-width:620px; margin:0 auto; font-size:17px; color:var(--navy); }
+  .hero-btns { justify-content:center; align-items:center; gap:10px 16px; }
+  .install { background:var(--navy); color:#fff; border-radius:0; outline:3px solid var(--green); outline-offset:3px; margin:6px; font-size:15px; font-weight:600; padding:8px 18px; font-family:inherit; }
+  .install:hover { filter:none; background:var(--navy-2); }
+  .lang { color:var(--navy); border:2px solid var(--navy); border-radius:0; font-weight:600; font-family:inherit; font-size:15px; padding:7px 14px; }
+  .lang:hover { background:rgba(8,58,87,.08); }
+  .install-tip { text-align:left; border-radius:0; max-width:620px; margin:16px auto 0; }
+  .stripe { display:none; }
+
+  .wrap { max-width:960px; }
+  .tabs { margin-top:28px; gap:10px; }
+  .tab { border-radius:0; border:2px solid var(--navy); font-weight:600; padding:13px 16px; }
+  .tab-temp { border-color:var(--green); }
+  .tab-temp[aria-selected="false"] { background:var(--green); color:var(--navy); }
+  .guide, .filters, .job, .empty, .agency, .temp-hero, .temp-contact, .infobox, .ms-panel { border-radius:0; }
+  .guide { border:0; background:var(--sky-bg); padding:2px 20px; }
+  .filters { background:var(--bg); border:0; padding:18px; }
+  input[type=search], select, .ms-btn { border-radius:0; border-color:#b8c6d1; font-family:inherit; }
+  .ms-foot button, .csv, .empty button, .showmore { border-radius:0; font-family:inherit; }
+  .ms-done { outline:none; }
+  .chip { border-radius:0; font-family:inherit; }
+  .tag { border-radius:0; font-weight:600; }
+
+  .job { border:1px solid var(--line); border-top:5px solid var(--sky); border-left:1px solid var(--line); padding:18px 20px; margin-bottom:14px; }
+  .job.is-partner { border-top-color:var(--green); border-left-color:var(--line); }
+  .job h2 { font-size:19px; font-weight:700; }
+  .job h2 a { color:var(--navy); }
+  .co { color:var(--ink); font-weight:600; }
+  .apply { border-radius:0; outline:3px solid var(--green); outline-offset:3px; margin:6px; padding:9px 18px; }
+  .agency .apply { margin:auto 6px 6px; }
+  .showmore { background:var(--sky); border:0; color:var(--navy); font-weight:600; padding:13px; }
+  .showmore:hover { background:#5fc6ec; }
+  .temp-hero { border:0; background:var(--green-bg); border-left:6px solid var(--green); }
+  .temp-contact { border:0; }
+
+  button, input, select { font-family:inherit; }
+  .links a.btn-main { padding:8px 18px; border:0; }
+  .links a.btn-main:hover { color:#fff; }
+  .site-foot { background:var(--navy); color:#fff; margin-top:28px; padding:28px 0 36px; font-size:15px; }
+  .site-foot p { margin:0 0 8px; color:#d6e3ec; }
+  .site-foot a { color:var(--sky); }
+  .site-foot .foot-cta { margin:6px 0 18px; }
+  footer { padding:0; }
+  @media (max-width:560px) {
+    header.hero { padding:28px 0 24px; } .hero h1 { font-size:28px; } .hero p { font-size:15px; }
+    .topbar .wrap { flex-wrap:nowrap; align-items:center; }
+    .links { gap:6px 14px; justify-content:flex-end; }
+    .links a:not(.btn-main) { display:none; }
+    .links a.btn-main { font-size:14px; padding:7px 12px; white-space:nowrap; }
+    .logo img { height:44px; }
+  }
 </style>
 </head>
 <body>
@@ -170,6 +242,7 @@
     <nav class="links" aria-label="Entryway links">
       <a href="https://entrywaytalent.org" target="_blank" rel="noopener" data-t="linkEntryway"></a>
       <a href="https://entrywaytalent.org/program-partners/" target="_blank" rel="noopener" data-t="linkPartners"></a>
+      <a class="btn-main" href="https://entrywaytalent.org/apply/" target="_blank" rel="noopener" data-t="linkApply"></a>
     </nav>
   </div>
 </div>
@@ -254,13 +327,17 @@
 
   </div>
 
-  <footer>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-cta"><a class="btn-main" href="https://entrywaytalent.org/apply/" target="_blank" rel="noopener" data-t="footApply"></a></p>
     <p data-t="footer1"></p>
     <p data-t="partnerNote"></p>
+    <p><a href="https://entrywaytalent.org/program-partners/" target="_blank" rel="noopener" data-t="linkPartners"></a> · <a href="https://entrywaytalent.org" target="_blank" rel="noopener">entrywaytalent.org</a></p>
     <p id="updated"></p>
     <p><span data-t="questions"></span> <a href="mailto:nc@entrywaytalent.org">nc@entrywaytalent.org</a></p>
-  </footer>
-</main>
+  </div>
+</footer>
 
 <script>
 const T = {
@@ -268,7 +345,7 @@ const T = {
     title: "North Carolina Apartment Jobs",
     tagline: "Open jobs at apartment communities across North Carolina, straight from each company's career page. Updated daily.",
     langBtn: "Español",
-    linkEntryway: "entrywaytalent.org", linkPartners: "See Which Companies are Partners",
+    linkEntryway: "entrywaytalent.org", linkPartners: "See Which Companies are Partners", linkApply: "Apply to Entryway", footApply: "Apply For Our Program >",
     guideTitle: "New to apartment jobs? Start here",
     searchLabel: "Search", searchPh: "Search jobs, companies or communities",
     areaLabel: "Area", cityLabel: "City", typeLabel: "Job type", industryLabel: "Which jobs",
@@ -341,7 +418,7 @@ const T = {
     title: "Empleos en apartamentos de Carolina del Norte",
     tagline: "Empleos en comunidades de apartamentos en todo Carolina del Norte, directo de la página de empleo de cada empresa. Se actualiza a diario.",
     langBtn: "English",
-    linkEntryway: "entrywaytalent.org", linkPartners: "Ver qué empresas son socias",
+    linkEntryway: "entrywaytalent.org", linkPartners: "Ver qué empresas son socias", linkApply: "Aplica a Entryway", footApply: "Aplica a nuestro programa >",
     guideTitle: "¿Nuevo en trabajos de apartamentos? Empieza aquí",
     searchLabel: "Buscar", searchPh: "Buscar empleos, empresas o comunidades",
     areaLabel: "Zona", cityLabel: "Ciudad", typeLabel: "Tipo de empleo", industryLabel: "Qué empleos",

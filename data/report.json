@@ -19,7 +19,7 @@
    "status": "ok",
    "jobs": 4,
    "all_jobs_seen": 85,
-   "seconds": 7
+   "seconds": 9
   },
   {
    "employer": "Asset Living",
@@ -40,7 +40,7 @@
    "status": "ok",
    "jobs": 8,
    "all_jobs_seen": 282,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Bainbridge",
@@ -58,9 +58,10 @@
   },
   {
    "employer": "Bell Partners",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://bellpartnersinc.wd5.myworkdayjobs.com/wday/cxs/bellpartnersinc/Careers/jobs",
-   "jobs": 0,
-   "seconds": 238
+   "status": "ok",
+   "jobs": 36,
+   "all_jobs_seen": 43,
+   "seconds": 102
   },
   {
    "employer": "BGSF",
@@ -71,9 +72,10 @@
   },
   {
    "employer": "BH Management",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/wday/cxs/pretiumenterpriseservices/livebhcareers/jobs",
-   "jobs": 0,
-   "seconds": 201
+   "status": "ok",
+   "jobs": 8,
+   "all_jobs_seen": 123,
+   "seconds": 369
   },
   {
    "employer": "Birge & Held",
@@ -101,20 +103,20 @@
    "status": "ok",
    "jobs": 14,
    "all_jobs_seen": 117,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Bryten Real Estate Partners",
    "status": "ok",
    "jobs": 1,
-   "all_jobs_seen": 95,
-   "seconds": 7
+   "all_jobs_seen": 94,
+   "seconds": 8
   },
   {
    "employer": "Camden",
    "status": "ok",
-   "jobs": 4,
-   "all_jobs_seen": 4,
+   "jobs": 5,
+   "all_jobs_seen": 5,
    "seconds": 1
   },
   {
@@ -122,7 +124,7 @@
    "status": "ok",
    "jobs": 8,
    "all_jobs_seen": 264,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "employer": "Carter Haston",
@@ -150,7 +152,7 @@
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 16,
-   "seconds": 4
+   "seconds": 5
   },
   {
    "employer": "Comstock",
@@ -206,7 +208,7 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 3,
-   "seconds": 61
+   "seconds": 1
   },
   {
    "employer": "Dasmin REsidential",
@@ -220,7 +222,7 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 161,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Drucker and Falk",
@@ -252,16 +254,17 @@
   },
   {
    "employer": "Equity Residential",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://equitylifestyleproperties.wd5.myworkdayjobs.com/wday/cxs/equitylifestyleproperties/ELS/jobs",
-   "jobs": 0,
-   "seconds": 200
+   "status": "ok",
+   "jobs": 25,
+   "all_jobs_seen": 57,
+   "seconds": 105
   },
   {
    "employer": "Fogelman Properties",
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 52,
-   "seconds": 2
+   "seconds": 3
   },
   {
    "employer": "Fortis Property Management",
@@ -272,9 +275,10 @@
   },
   {
    "employer": "Gables Residential",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://gables.wd5.myworkdayjobs.com/wday/cxs/gables/Gables_Careers/jobs",
-   "jobs": 0,
-   "seconds": 200
+   "status": "ok",
+   "jobs": 4,
+   "all_jobs_seen": 4,
+   "seconds": 31
   },
   {
    "employer": "Gallery Residential",
@@ -288,7 +292,7 @@
    "status": "ok",
    "jobs": 12,
    "all_jobs_seen": 80,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -309,14 +313,14 @@
    "status": "ok",
    "jobs": 11,
    "all_jobs_seen": 12,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Harbor Group Management",
    "status": "ok",
    "jobs": 4,
    "all_jobs_seen": 111,
-   "seconds": 6
+   "seconds": 7
   },
   {
    "employer": "Hawthorne Residential Partners",
@@ -337,14 +341,14 @@
    "status": "ok",
    "jobs": 32,
    "all_jobs_seen": 32,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "IMT Residential",
    "status": "ok",
    "jobs": 0,
    "all_jobs_seen": 0,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "IRT Living",
@@ -358,7 +362,7 @@
    "status": "ok",
    "jobs": 0,
    "all_jobs_seen": 13,
-   "seconds": 321
+   "seconds": 201
   },
   {
    "employer": "Kettler",
@@ -370,9 +374,9 @@
   {
    "employer": "Lifestyle Communities",
    "status": "ok",
-   "jobs": 3,
-   "all_jobs_seen": 18,
-   "seconds": 413
+   "jobs": 6,
+   "all_jobs_seen": 20,
+   "seconds": 3
   },
   {
    "employer": "Lion Real Estate Group",
@@ -390,9 +394,9 @@
   },
   {
    "employer": "MAA",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://maa.wd1.myworkdayjobs.com/wday/cxs/maa/MAA/jobs",
+   "status": "error: 400 Client Error: Bad Request for url: https://maa.wd1.myworkdayjobs.com/wday/cxs/maa/MAA/jobs",
    "jobs": 0,
-   "seconds": 200
+   "seconds": 63
   },
   {
    "employer": "MAXX Properties",
@@ -406,7 +410,7 @@
    "status": "ok",
    "jobs": 13,
    "all_jobs_seen": 50,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Mission Rock Residential",
@@ -427,7 +431,7 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 98,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Monument Real Estate Services",
@@ -441,20 +445,21 @@
    "status": "ok",
    "jobs": 15,
    "all_jobs_seen": 152,
-   "seconds": 8
+   "seconds": 9
   },
   {
    "employer": "NHE",
    "status": "ok",
    "jobs": 10,
    "all_jobs_seen": 32,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "NRP Group",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://nrpgroup.wd1.myworkdayjobs.com/wday/cxs/nrpgroup/NRP/jobs",
-   "jobs": 0,
-   "seconds": 379
+   "status": "ok",
+   "jobs": 18,
+   "all_jobs_seen": 36,
+   "seconds": 5
   },
   {
    "employer": "Olympus Property Group",
@@ -482,7 +487,7 @@
    "status": "ok",
    "jobs": 18,
    "all_jobs_seen": 114,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "PRG Real Estate",
@@ -496,7 +501,7 @@
    "status": "ok",
    "jobs": 0,
    "all_jobs_seen": 11,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "RAM Partners",
@@ -507,23 +512,24 @@
   },
   {
    "employer": "RangeWater Real Estate",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://liverangewater.wd1.myworkdayjobs.com/wday/cxs/liverangewater/RangeWaterRealEstate/jobs",
-   "jobs": 0,
-   "seconds": 201
+   "status": "ok",
+   "jobs": 23,
+   "all_jobs_seen": 30,
+   "seconds": 66
   },
   {
    "employer": "Rasa Floors",
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 13,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Riverstone Communities LLC",
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 31,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "RMR",
@@ -537,7 +543,7 @@
    "status": "ok",
    "jobs": 20,
    "all_jobs_seen": 20,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "RR Living",
@@ -556,9 +562,9 @@
   {
    "employer": "Sherwin-Williams",
    "status": "ok",
-   "jobs": 128,
-   "all_jobs_seen": 130,
-   "seconds": 2
+   "jobs": 127,
+   "all_jobs_seen": 129,
+   "seconds": 3
   },
   {
    "employer": "Simpson Housing (Simpson Property Group)",
@@ -593,7 +599,7 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 3,
-   "seconds": 123
+   "seconds": 3
   },
   {
    "employer": "Tribridge Residential",
@@ -642,7 +648,7 @@
    "status": "ok",
    "jobs": 4,
    "all_jobs_seen": 78,
-   "seconds": 7
+   "seconds": 6
   },
   {
    "employer": "Weinstein Properties",
@@ -656,7 +662,7 @@
    "status": "ok",
    "jobs": 32,
    "all_jobs_seen": 416,
-   "seconds": 15
+   "seconds": 17
   },
   {
    "employer": "Willow Bridge",
@@ -670,20 +676,21 @@
    "status": "ok",
    "jobs": 8,
    "all_jobs_seen": 296,
-   "seconds": 13
+   "seconds": 14
   },
   {
    "employer": "Woda Cooper",
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 84,
-   "seconds": 6
+   "seconds": 8
   },
   {
    "employer": "ZRS Management",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://zrsmanagement.wd5.myworkdayjobs.com/wday/cxs/zrsmanagement/ZRS_Careers/jobs",
-   "jobs": 0,
-   "seconds": 268
+   "status": "ok",
+   "jobs": 1,
+   "all_jobs_seen": 3,
+   "seconds": 61
   },
   {
    "employer": "(added by hand in manual_jobs.csv)",
@@ -691,7 +698,22 @@
    "jobs": 0
   }
  ],
- "placed_by_guess": [],
+ "placed_by_guess": [
+  {
+   "employer": "Equity Residential",
+   "title": "RV Positions Carolina Shores",
+   "location": "Carolina Shores RV",
+   "placed_in": "Carolina Shores",
+   "how": "city name inside location"
+  },
+  {
+   "employer": "Equity Residential",
+   "title": "Property Manager",
+   "location": "Emerald Isle RV Resort",
+   "placed_in": "Emerald Isle",
+   "how": "city name inside location"
+  }
+ ],
  "no_state_not_placed": [
   {
    "employer": "Arlington Properties",
@@ -826,6 +848,18 @@
    "url": "https://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?jid=737658&cid=7997&locvalue=3297"
   },
   {
+   "employer": "Bell Partners",
+   "title": "Leasing Consultant - Preston Ridge",
+   "location": "Preston Ridge",
+   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Preston-Ridge/Leasing-Consultant---Preston-Ridge_R17027"
+  },
+  {
+   "employer": "Bell Partners",
+   "title": "Leasing Consultant - Abode at Wendell Falls",
+   "location": "Wendell",
+   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Wendell/Leasing-Consultant---Abode-at-Wendell-Falls_R16971-1"
+  },
+  {
    "employer": "BGSF",
    "title": "Senior Property Manager",
    "location": "White River Junction",
@@ -842,6 +876,126 @@
    "title": "Apartment Maintenance Technician",
    "location": "Juneau",
    "url": "https://jobs.bgsf.com/JobBoard/JobDetails/531952"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Manager - BTR",
+   "location": "Gilberts. IL",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Service-Manager_JR117682"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Leasing Consultant",
+   "location": "The Avant at Pembroke Pines Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Pembroke-Pines-FL/Leasing-Consultant_JR117580"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Community Manager - BTR",
+   "location": "Gilberts. IL",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Community-Manager---BTR_JR117680"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Regional Accounting Supervisor",
+   "location": "Remote - Open",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Remote---Open/Regional-Accounting-Supervisor_JR117483"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Regional Manager",
+   "location": "Remote - Arizona",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Remote---Arizona/Regional-Manager_JR117657"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Manager",
+   "location": "The Oasis at Pavilion Park Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Oasis-at-Pavilion-Park-Apartments-BH/Service-Manager_JR117632"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Underwriter - Multifamily Housing",
+   "location": "Des Moines, Iowa - BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Underwriter - Multifamily Housing",
+   "location": "New York",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Underwriter - Multifamily Housing",
+   "location": "Atlanta Executive Office",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Regional Manager",
+   "location": "Remote - Tennessee",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Remote---Tennessee/Regional-Manager_JR117553-1"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Technician I",
+   "location": "Oaks of Lewisville Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Oaks-of-Lewisville-Apartments-BH/Service-Technician-I_JR116226"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Leasing Consultant (part-time)",
+   "location": "The Crossing at Barry Road Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Crossing-at-Barry-Road-Apartments-BH/Leasing-Consultant--part-time-_JR116392"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Technician",
+   "location": "The Crossing at Barry Road Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Crossing-at-Barry-Road-Apartments-BH/Service-Technician_JR115544"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Technician I",
+   "location": "The Crossing at Barry Road Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Crossing-at-Barry-Road-Apartments-BH/Service-Technician-I_JR115904"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Make Ready Technician II",
+   "location": "Reserve at Haverwood-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Reserve-at-Haverwood-BH/Make-Ready-Technician-II_JR116169"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Make Ready Technician II",
+   "location": "Trailside at Haverwood-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Reserve-at-Haverwood-BH/Make-Ready-Technician-II_JR116169"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Leasing Consultant",
+   "location": "Willeo Creek at Roswell Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Willeo-Creek-at-Roswell-Apartments-BH/Leasing-Consultant_JR116269"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Technician",
+   "location": "Sedona at Lone Mountain Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Sedona-at-Lone-Mountain-Apartments-BH/Service-Technician_JR116209-1"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Technician",
+   "location": "Preslee Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Preslee-Apartments-BH/Service-Technician_JR116414-1"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Technician II",
+   "location": "The Champion at Bluegrass Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Champion-at-Bluegrass-Apartments-BH/Service-Technician-II_JR115516"
   },
   {
    "employer": "Bozzuto",
@@ -932,6 +1086,12 @@
    "title": "Affordable Regional Manager - Knoxville",
    "location": "Knoxville",
    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09a31ed69019a54e9bbda09e5&id=8a7883a8a184746e01a18ea4fead00c9&source=&lang=en"
+  },
+  {
+   "employer": "Equity Residential",
+   "title": "Membership Specialist",
+   "location": "Wells",
+   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Rochester-MA/Membership-Specialist_R21178"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -1128,14 +1288,14 @@
   {
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Supervisor",
-   "location": "Montgomery AL",
-   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544780009"
+   "location": "Montgomery AL; Pike Road AL",
+   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544778009"
   },
   {
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Supervisor",
-   "location": "Montgomery AL; Pike Road AL",
-   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544778009"
+   "location": "Montgomery AL",
+   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544780009"
   },
   {
    "employer": "Hawthorne Residential Partners",
@@ -1222,24 +1382,6 @@
    "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Dallas-Office/Lead-Assistant-Superintendent_JR100780"
   },
   {
-   "employer": "Lifestyle Communities",
-   "title": "Barista",
-   "location": "2 Locations",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Nashville-TN/Barista_R-101026"
-  },
-  {
-   "employer": "Lifestyle Communities",
-   "title": "Lead Barista",
-   "location": "LC Germantown",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/LC-Germantown/Lead-Barista_R-101060-1"
-  },
-  {
-   "employer": "Lifestyle Communities",
-   "title": "Accounting Controller, Construction",
-   "location": "2 Locations",
-   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Columbus-OH/Accounting-Controller--Construction_R-101045"
-  },
-  {
    "employer": "Monarch Investment & Management Group",
    "title": "Jr. Multifamily Maintenance/Management Apprentice",
    "location": "Williston",
@@ -1274,6 +1416,24 @@
    "title": "Leasing Consultant - Apartment Community",
    "location": "Bismarck",
    "url": "https://www.mimginvestment.com/jobs?eid=oFy3AfwA"
+  },
+  {
+   "employer": "NRP Group",
+   "title": "Construction Intern | Summer 2027",
+   "location": "Las Vegas Office",
+   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Construction-Intern---Summer-2027_R3750"
+  },
+  {
+   "employer": "NRP Group",
+   "title": "Construction Intern | Summer 2027",
+   "location": "San Antonio Office",
+   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Construction-Intern---Summer-2027_R3750"
+  },
+  {
+   "employer": "NRP Group",
+   "title": "Construction Intern | Summer 2027",
+   "location": "Phoenix Office",
+   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Construction-Intern---Summer-2027_R3750"
   },
   {
    "employer": "RADCO",
@@ -1577,6 +1737,11 @@
    "url": "https://bridge-property-management.oasisrecruit.com/job/968278/floating-leasing-agent"
   },
   {
+   "employer": "Equity Residential",
+   "title": "Reservation Clerk",
+   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Ocean-Isle-NC/Reservation-Clerk_R263485"
+  },
+  {
    "employer": "Greystar Real Estate Partners",
    "title": "Director of Corporate Compliance, Data Privacy & Cybersecurity",
    "url": "https://jobs.greystar.com/job/texas/director-of-corporate-compliance-data-privacy-and-cybersecurity/35302/103186025280"
@@ -1599,12 +1764,13 @@
  ],
  "debug": {
   "asset_living_requests": [
+   "https://olivia.paradox.ai/api/widget/init/xjcvxlvnuhdsprzwagcf?entry=static",
+   "https://vc.hotjar.io/sessions/2986221?s=0.25&r=0.002114329854142394",
    "https://p.conversion.ai/api/v1/code-changes?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://p.conversion.ai/api/v1/bd?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
-   "https://olivia.paradox.ai/api/widget/init/xjcvxlvnuhdsprzwagcf?entry=static",
+   "https://asset-jobs-api.onrender.com/jobs",
    "https://p.conversion.ai/api/v1/e/t",
    "https://api.paradox.ai/",
-   "https://asset-jobs-api.onrender.com/jobs",
    "https://api.paradox.ai/api/v3/widget/xjcvxlvnuhdsprzwagcf/w/rules?widget_page_url=https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://api.paradox.ai/api/v3/widget/xjcvxlvnuhdsprzwagcf/w/init?widget_page_url=https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions&source=2&conversation_id=0&widget_apply_type=0&init_widget=1&catch_all_on=1&kb_on=1&ec_on=0&job_search_on=1&start_interaction_type=2&widget_target_id=159586&widget_label_external_data=%5B%7B%22label_id%22:141361,%22label_name%22:%22Page+URL%22,%22default_value%22:%22%22,%22token%22:%22%23widget-page-url%22,%22mapping_value%22:%22https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions%22%7D,%7B%22label_id%22:141362,%22label_name%22:%22Referring+URL%22,%22default_value%22:%22%22,%22token%22:%22%23widget-referring-url%22,%22mapping_value%22:%22%22%7D%5D"
   ],

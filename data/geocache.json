@@ -172,6 +172,7 @@
   }
  ],
  "abode at carolina forrest": [],
+ "abode at wendell falls": [],
  "abrazo at waterway hills": [],
  "anchorage": [
   {
@@ -191,6 +192,13 @@
    "city": "Ann Arbor",
    "name": "Ann Arbor",
    "state": "MI"
+  }
+ ],
+ "arizona": [
+  {
+   "city": "",
+   "name": "Arizona",
+   "state": "AZ"
   }
  ],
  "asher": [
@@ -215,6 +223,7 @@
    "state": "AR"
   }
  ],
+ "atlanta executive office": [],
  "atlantic at grand oaks": [],
  "augusta": [
   {
@@ -625,6 +634,18 @@
    "state": "MO"
   }
  ],
+ "des moines iowa": [
+  {
+   "city": "Des Moines",
+   "name": "Des Moines",
+   "state": "IA"
+  },
+  {
+   "city": "",
+   "name": "Des Moines County",
+   "state": "IA"
+  }
+ ],
  "dickinson": [
   {
    "city": "",
@@ -885,6 +906,13 @@
    "city": "Atlanta",
    "name": "Gibson by Radius",
    "state": "GA"
+  }
+ ],
+ "gilberts il": [
+  {
+   "city": "Gilberts",
+   "name": "Gilberts",
+   "state": "IL"
   }
  ],
  "goose creek": [
@@ -1433,6 +1461,7 @@
    "state": "AL"
   }
  ],
+ "multifamily housing": [],
  "multiple properties as assigned": [],
  "myrtle beach": [
   {
@@ -1505,6 +1534,18 @@
    "state": "MN"
   }
  ],
+ "new york": [
+  {
+   "city": "New York",
+   "name": "New York",
+   "state": "NY"
+  },
+  {
+   "city": "",
+   "name": "New York",
+   "state": "NY"
+  }
+ ],
  "north charleston": [
   {
    "city": "North Charleston",
@@ -1544,6 +1585,7 @@
    "state": "WV"
   }
  ],
+ "oaks of lewisville apartments bh": [],
  "ocean isle": [
   {
    "city": "Point Pleasant",
@@ -1581,6 +1623,48 @@
    "city": "Bluffton",
    "name": "Hampton Lake",
    "state": "SC"
+  }
+ ],
+ "open": [
+  {
+   "city": "",
+   "name": "Picchetti Ranch Open Space Preserve",
+   "state": "CA"
+  },
+  {
+   "city": "New York",
+   "name": "Lower East Side Playground",
+   "state": "NY"
+  },
+  {
+   "city": "Oakland",
+   "name": "Leona Canyon Regional Open Space Preserve",
+   "state": "CA"
+  },
+  {
+   "city": "Simi Hills",
+   "name": "Upper Las Virgenes Open Space Preserve",
+   "state": "CA"
+  },
+  {
+   "city": "San Carlos",
+   "name": "Pulgas Ridge Open Space Preserve",
+   "state": "CA"
+  },
+  {
+   "city": "",
+   "name": "Purisima Creek Redwoods Open Space Preserve",
+   "state": "CA"
+  },
+  {
+   "city": "Cupertino",
+   "name": "Fremont Older Open Space Preserve",
+   "state": "CA"
+  },
+  {
+   "city": "Palo Alto",
+   "name": "Monte Bello Open Space Preserve",
+   "state": "CA"
   }
  ],
  "overture greenville": [
@@ -1667,6 +1751,29 @@
    "city": "Portland",
    "name": "Portsmouth",
    "state": "OR"
+  }
+ ],
+ "preslee apartments bh": [],
+ "preston ridge": [
+  {
+   "city": "Tyler",
+   "name": "Preston Ridge",
+   "state": "TX"
+  },
+  {
+   "city": "Cary",
+   "name": "Preston Ridge",
+   "state": "NC"
+  },
+  {
+   "city": "Shelby Charter Township",
+   "name": "Preston Ridge (Future Development)",
+   "state": "MI"
+  },
+  {
+   "city": "Alpharetta",
+   "name": "Preston Ridge",
+   "state": "GA"
   }
  ],
  "rapid city": [
@@ -1824,6 +1931,7 @@
    "state": "TX"
   }
  ],
+ "reserve at haverwood bh": [],
  "residential remodeling": [],
  "rivers edge": [
   {
@@ -1942,6 +2050,7 @@
   }
  ],
  "satori west ashley": [],
+ "sedona at lone mountain apartments bh": [],
  "selene at sayebrook": [],
  "skillbridge": [],
  "stoney trace": [
@@ -1998,6 +2107,16 @@
    "state": "NV"
   }
  ],
+ "tennessee": [
+  {
+   "city": "",
+   "name": "Tennessee",
+   "state": "TN"
+  }
+ ],
+ "the avant at pembroke pines apartments bh": [],
+ "the champion at bluegrass apartments bh": [],
+ "the crossing at barry road apartments bh": [],
  "the isley at windsor hill": [
   {
    "city": "Stratton Capers",
@@ -2015,6 +2134,13 @@
    "city": "Franklin Township",
    "name": "The Marigold",
    "state": "NJ"
+  }
+ ],
+ "the oasis at pavilion park apartments bh": [
+  {
+   "city": "Midland",
+   "name": "The Oasis at Pavilion Park Apartments",
+   "state": "TX"
   }
  ],
  "the scottie": [
@@ -2109,6 +2235,7 @@
    "state": "CO"
   }
  ],
+ "trailside at haverwood bh": [],
  "travelers rest": [
   {
    "city": "Travelers Rest",
@@ -2217,6 +2344,7 @@
    "state": ""
   }
  ],
+ "willeo creek at roswell apartments bh": [],
  "woodland falls": [
   {
    "city": "Reston",

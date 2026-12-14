@@ -1,46 +1,69 @@
+=== jibe https://careers.sunriseseniorliving.com/
+64 jobs in 1s; states: [('MD', 9), ('VA', 8), ('IL', 6), ('MA', 4), ('NY', 4), ('CA', 4), ('NJ', 4), ('MI', 4), ('GA', 3), ('?', 3), ('FL', 3), ('NC', 2)]
+  Terrace Club Coordinator | Richmond | Virginia | https://careers.sunriseseniorliving.com/jobs/242701
+  Dishwasher | Baton Rouge | Louisiana | https://careers.sunriseseniorliving.com/jobs/242300
+  Activities & Volunteer Coord. | Oakton | Virginia | https://careers.sunriseseniorliving.com/jobs/241880
+  Maintenance Coordinator | Chevy Chase | Maryland | https://careers.sunriseseniorliving.com/jobs/240638
+  Care Manager | Arlington | Massachusetts | https://careers.sunriseseniorliving.com/jobs/242208
+  Chef Manager | Morris Plains | New Jersey | https://careers.sunriseseniorliving.com/jobs/228507
+  Activities Assistant | Oceanside | California | https://careers.sunriseseniorliving.com/jobs/229599
+  Care Manager | Wilmington | Delaware | https://careers.sunriseseniorliving.com/jobs/228449
+=== icims https://careers-epsii.icims.com/
+4 jobs in 0s; states: [('?', 4)]
+  Program Administrator - Learning Management System |  |  | https://careers-epsii.icims.com/jobs/7877/program-administrator---learning-management-system/job
+  Business Development Manager - U.S. Market Expansion |  |  | https://careers-epsii.icims.com/jobs/6994/business-development-manager---u.s.-market-expansion/job
+  Inside Sales Representative |  |  | https://careers-epsii.icims.com/jobs/8716/inside-sales-representative/job
+  CRM Administration & Optimization Specialist |  |  | https://careers-epsii.icims.com/jobs/7819/crm-administration-%26-optimization-specialist/job
+  Business Development Manager - U.S. Market Expansion |  |  | https://careers-epsii.icims.com/jobs/6994/business-development-manager---u.s.-market-expansion/job
+  Inside Sales Representative |  |  | https://careers-epsii.icims.com/jobs/8716/inside-sales-representative/job
+  CRM Administration & Optimization Specialist |  |  | https://careers-epsii.icims.com/jobs/7819/crm-administration-%26-optimization-specialist/job
+=== workday https://uhaul.wd1.myworkdayjobs.com/UhaulJobs
+  (stopped at 4 min)
+160 jobs in 265s; states: [('AZ', 18), ('AL', 14), ('TX', 13), ('FL', 13), ('CA', 11), ('PA', 9), ('MI', 7), ('CO', 6), ('OH', 5), ('IL', 4), ('VA', 4), ('UT', 4)]
+  Customer Service Representative | Bellwood | IL | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Bellwood-Illinois/Customer-Service-Representative_R261370-1
+  Mechanical Express Specialist | Norfolk | VA | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Norfolk-Virginia/Mechanical-Express-Specialist_R261365
+  Assistant Moving Center Manager | Huntsville | AL | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Huntsville-Alabama/Assistant-Moving-Center-Manager_R261367
+  Customer Service Representative | Florence | SC | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Florence-South-Carolina/Customer-Service-Representative_R261
+  Facility Housekeeper | Oklahoma City | OK | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Oklahoma-City-Oklahoma/Facility-Housekeeper_R261361
+  Area Field Manager | Yuba City | CA | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Yuba-City-California/Area-Field-Manager_R261138
+  Customer Service Representative | Long Beach | CA | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Long-Beach-California/Customer-Service-Representative_R26113
+  Customer Service Representative | Athens | GA | https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Athens-Georgia/Customer-Service-Representative_R261136
+=== workday https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced
+  (stopped at 4 min)
+187 jobs in 301s; states: [('TX', 19), ('NC', 16), ('CA', 12), ('FL', 11), ('VA', 10), ('MI', 10), ('?', 9), ('OH', 8), ('TN', 8), ('WA', 7), ('OR', 6), ('WI', 6)]
+  Counter Sales Associate | Charlottesville | VA | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Charlottesville-VA/Counter-Sales-Associate_R-1
+  Counter Sales Associate | Princeton | WV | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Princeton-WV/Counter-Sales-Associate_R-143013
+  Non-CDL Driver + Safe Driver Incentive | Roswell | NM | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Roswell-NM/Non-CDL-Driver---Safe-Driver-Incent
+  Inside Sales Representative-HVAC & Plumbing | Killeen | TX | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Killeen-TX/Inside-Sales-Representative-HVAC---
+  Non-CDL Driver + Safe Driver Incentive | Oyster Creek | TX | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Oyster-Creek-TX/Non-CDL-Driver---Safe-Driver-I
+  Technical Specification Specialist - Plumbing and Mechanical (Remote Eastern US) | Remote |  | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/Technical-Specification-Specialist---Pl
+  Picking Manager - 2nd Shift | Waterloo | IA | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Waterloo-IA/Picking-Manager---2nd-Shift_R-1401
+  DC Order Picker/Equipment Operator 2:30p-11:00p | Bloomingdale | GA | https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Bloomingdale-GA/DC-Order-Picker-Equipment-Oper
 === oracle https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
 ERROR HTTPError: 503 Server Error: Service Unavailable for url: https://ejpe.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D200%2Coffset%3D0
-=== oracle https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
-1543 jobs in 20s; states: [('FL', 411), ('CA', 215), ('AZ', 137), ('TX', 132), ('MD', 101), ('CO', 64), ('HI', 61), ('GA', 43), ('TN', 38), ('?', 35), ('LA', 32), ('NY', 32)]
-  Senior Manager, Technical Lead Oracle Reporting & Analytics | Bethesda | MD | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26129751
-  Senior Manager, Category Management - Marketing | Bethesda | MD | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137064
-  Senior Manager, Category Management - Marketing | United States |  | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137064
-  Director, Midscale Brand Management | Bethesda | MD | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137133
-  Senior Director, Global Technology Programs | Bethesda | MD | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137603
-  Pastry Senior Sous Chef | Kissimmee | FL | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26129924
-  Cook II-Main Kitchen | Key Biscayne | FL | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26129945
-  Sous Chef - Pastry | Charlotte | NC | https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26129970
-=== paradox https://careers.kbs-services.com/jobs
-10 jobs in 2s; states: [('CA', 3), ('VA', 2), ('NV', 1), ('AZ', 1), ('IL', 1), ('OK', 1), ('ID', 1)]
-  Janitorial Zone Manager | Las Vegas | NV | https://careers.kbs-services.com/janitorial-zone-manager/job/P1-4489977-1
-  Janitorial Zone Manager | Mesa | AZ | https://careers.kbs-services.com/janitorial-zone-manager/job/P1-7914624-1
-  Janitorial Porter | Los Angeles | CA | https://careers.kbs-services.com/janitorial-porter/job/P1-2469513-2
-  Janitorial Zone Manager | Niles | IL | https://careers.kbs-services.com/janitorial-zone-manager/job/P1-7912967-1
-  Janitorial Crew Member | Northridge | CA | https://careers.kbs-services.com/janitorial-crew-member/job/P1-2465287-2
-  Warehouse Janitorial Associate | MERIDIAN | ID | https://careers.kbs-services.com/warehouse-janitorial-associate/job/P1-2277850-10
-  Janitorial Crew Member | ALEXANDRIA | VA | https://careers.kbs-services.com/janitorial-crew-member/job/P1-2463551-1
-  Janitorial Crew Member | Woodbridge | VA | https://careers.kbs-services.com/janitorial-crew-member/job/P1-2464615-1
-=== paradox https://careers.sunbeltrentals.com/jobs
-8 jobs in 2s; states: [('TX', 2), ('NC', 1), ('FL', 1), ('NY', 1), ('CA', 1), ('IN', 1), ('VA', 1)]
-  ***Sign-On Bonus $1,500.00*** Technician - Level 3 | Raleigh | NC | https://careers.sunbeltrentals.com/sign-on-bonus-1500-00-technician-level-3/job/P1-7236239-0
-  ***Sign-On Bonus $2,500.00*** Road Technician 2 | Odessa | TX | https://careers.sunbeltrentals.com/sign-on-bonus-2500-00-road-technician-2/job/P1-7806394-0
-  2026-10412 Lead Scaffold Erector | Orlando | FL | https://careers.sunbeltrentals.com/2026-10412-lead-scaffold-erector/job/P1-6022637-0
-  AP Processing Analyst | Midland | TX | https://careers.sunbeltrentals.com/ap-processing-analyst/job/P1-7928524-0
-  Account Manager - Trench Safety | Corfu | NY | https://careers.sunbeltrentals.com/account-manager-trench-safety/job/P1-7761497-0
-  Administrative assistant | Orange | CA | https://careers.sunbeltrentals.com/administrative-assistant/job/P1-7803709-0
-  Assistant Foreman | Fishers | IN | https://careers.sunbeltrentals.com/assistant-foreman/job/P1-6167545-0
-  Assistant Foreman | NORTH CHESTERFIELD | VA | https://careers.sunbeltrentals.com/assistant-foreman/job/P1-6675626-0
-=== paradox https://www.trugreenjobs.com/
-9 jobs in 2s; states: [('TN', 2), ('OH', 2), ('MD', 1), ('VA', 1), ('PA', 1), ('NC', 1), ('MN', 1)]
-  Assistant General Counsel- Employment | Nashville | TN | https://www.trugreenjobs.com/assistant-general-counsel-employment/job/P1-7375133-0
-  Associate Experience Coach | Nashville | TN | https://www.trugreenjobs.com/associate-experience-coach/job/P1-7789292-0
-  Branch Operations Manager | HAGERSTOWN | MD | https://www.trugreenjobs.com/branch-operations-manager/job/P1-7821077-0
-  Branch Sales Manager | Salem | VA | https://www.trugreenjobs.com/branch-sales-manager/job/P1-7618707-0
-  Branch Sales Manager | Groveport | OH | https://www.trugreenjobs.com/branch-sales-manager/job/P1-7891806-0
-  Branch Sales Manager | CANDLER | NC | https://www.trugreenjobs.com/branch-sales-manager/job/P1-7618711-0
-  Branch Sales Manager | Vadnais Heights | MN | https://www.trugreenjobs.com/branch-sales-manager/job/P1-7670179-0
-  Branch Sales Manager | Walton Hills | OH | https://www.trugreenjobs.com/branch-sales-manager/job/P1-7845310-0
-=== raw https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=12781--&in_iframe=1|class="row"
+=== raw https://careers.kbs-services.com/jobs|pagination
+status 200 final https://careers.kbs-services.com/jobs len 169534
+  application/ld\+json: 0 []
+  /api/[a-z0-9/_-]+: 0 []
+  "jobs?"\s*:: 1 ['"jobs":']
+  /job[s]?/[A-Za-z0-9_-]{4,}: 42 ['/job/P1-2277692-10', '/job/P1-2277850-10', '/job/P1-2463551-1', '/job/P1-2464615-1', '/job/P1-2465287-2', '/job/P1-2466236-5', '/job/P1-2469513-2', '/job/P1-4489977-1']
+  href="[^"]*(?:job|career|apply)[^"]*": 37 ['href="/janitor/job/P1-2466236-5"', 'href="/janitorial-crew-member/job/P1-2463551-1"', 'href="/janitorial-crew-member/job/P1-2464615-1"', 'href="/janitorial-crew-member/job/P1-2465287-2"', 'href="/janitorial-porter/job/P1-2469513-2"', 'href="/janitorial-zone-manager/job/P1-4489977-1"', 'href="/janitorial-zone-manager/job/P1-7912967-1"', 'href="/janitorial-zone-manager/job/P1-7914624-1"']
+--- at marker
+,"component_search_input_commute_time_label":"Commute Time Search Location Starting Point","component_first_page_button_label":"First page","component_previous_page_button_label":"Previous Page","component_next_page_button_label":"Next Page","component_last_page_button_label":"Last page","component_pagination_announcement":"Showing {start_job}-{end_job} of {total} jobs","component_pagination_navigation_label":"Pagination","component_pagination_navigation_control_label":"Page Navigation Controls","component_page_number_label":"Page {page_number}","component_page_size_label":"Page Size","component_first_label":"first","component_previous_label":"prev","component_next_label":"next","component_last_label":"last","component_radius_label":"Radius","component_radius_km":"KM","component_radius_miles":"Miles","component_sort_by_label":"Sort by","component_search_input_keyword_label":"Keyword Search","component_clear_keyword_search_label":"Clear keyword search","component_search_input_location_label":"Location Search","component_remove_location_label":"Remove your selection","component_no_jobs_announcement":"No open jobs meet your search criteria","component_jobs_related_announcement":"{total_job} related jobs displayed","component_remove_filter_announcement":"filter removed and jobs are refreshed","component_clear_all_filters_announcement":"All filters cleared. {total_job} related jobs displayed","component_filter_announcement":"Jobs related to {option_title} are displayed","component_go_to_first_page_icon_title":"Go to first page","component_go_to_last_page_icon_title":"Go to last page","component_go_to_previous_page_icon_title":"Go to previous page","component_go_to_next_page_icon_title":"Go to next page","component_remove_filter_selection_title":"Remove {filter_title} search filter selection","component_use_your_location_title":"Use your location","component_filter_header_title":"Filter by {filter_name}","component_filter_search_input_label":"Search {filter_name} options","component_filter_search_clear_label":"Clear {filter_name} search","component_filter_search_results_announcement":"{total} {filter_name} options found","component_jobs_list_only_apply_button_ats_label":"{button_text}, {job_title} (Opens in new tab)","component_location_denied_alert_close_button_label":"Close location permission modal","shared_icons_employment_type_svg_label":"Employment Type","shared_icons_brand_svg_label":"Brand","shared_icons_pin_svg_label":"Job Location","component_jobs_current_searches_no_job":"No open jobs meet your search options","component_hiring_event_list_label":"Hiring Events List","component_hiring_event_search_label":"Search Hiring Events","component_hiring_event_search_keyword_label":"Keyword Hiring Event Search","component_hiring_event_search_location_label
+--- at marker
+Point","component_first_page_button_label":"First page","component_previous_page_button_label":"Previous Page","component_next_page_button_label":"Next Page","component_last_page_button_label":"Last page","component_pagination_announcement":"Showing {start_job}-{end_job} of {total} jobs","component_pagination_navigation_label":"Pagination","component_pagination_navigation_control_label":"Page Navigation Controls","component_page_number_label":"Page {page_number}","component_page_size_label":"Page Size","component_first_label":"first","component_previous_label":"prev","component_next_label":"next","component_last_label":"last","component_radius_label":"Radius","component_radius_km":"KM","component_radius_miles":"Miles","component_sort_by_label":"Sort by","component_search_input_keyword_label":"Keyword Search","component_clear_keyword_search_label":"Clear keyword search","component_search_input_location_label":"Location Search","component_remove_location_label":"Remove your selection","component_no_jobs_announcement":"No open jobs meet your search criteria","component_jobs_related_announcement":"{total_job} related jobs displayed","component_remove_filter_announcement":"filter removed and jobs are refreshed","component_clear_all_filters_announcement":"All filters cleared. {total_job} related jobs displayed","component_filter_announcement":"Jobs related to {option_title} are displayed","component_go_to_first_page_icon_title":"Go to first page","component_go_to_last_page_icon_title":"Go to last page","component_go_to_previous_page_icon_title":"Go to previous page","component_go_to_next_page_icon_title":"Go to next page","component_remove_filter_selection_title":"Remove {filter_title} search filter selection","component_use_your_location_title":"Use your location","component_filter_header_title":"Filter by {filter_name}","component_filter_search_input_label":"Search {filter_name} options","component_filter_search_clear_label":"Clear {filter_name} search","component_filter_search_results_announcement":"{total} {filter_name} options found","component_jobs_list_only_apply_button_ats_label":"{button_text}, {job_title} (Opens in new tab)","component_location_denied_alert_close_button_label":"Close location permission modal","shared_icons_employment_type_svg_label":"Employment Type","shared_icons_brand_svg_label":"Brand","shared_icons_pin_svg_label":"Job Location","component_jobs_current_searches_no_job":"No open jobs meet your search options","component_hiring_event_list_label":"Hiring Events List","component_hiring_event_search_label":"Search Hiring Events","component_hiring_event_search_keyword_label":"Keyword Hiring Event Search","component_hiring_event_search_location_label":"Location Hiring Event Search","component_hiring_event_list_view_card_register_but
+=== raw https://careers.kbs-services.com/jobs|"totalJob"
+status 200 final https://careers.kbs-services.com/jobs len 169534
+  application/ld\+json: 0 []
+  /api/[a-z0-9/_-]+: 0 []
+  "jobs?"\s*:: 1 ['"jobs":']
+  /job[s]?/[A-Za-z0-9_-]{4,}: 42 ['/job/P1-2277692-10', '/job/P1-2277850-10', '/job/P1-2463551-1', '/job/P1-2464615-1', '/job/P1-2465287-2', '/job/P1-2466236-5', '/job/P1-2469513-2', '/job/P1-4489977-1']
+  href="[^"]*(?:job|career|apply)[^"]*": 37 ['href="/janitor/job/P1-2466236-5"', 'href="/janitorial-crew-member/job/P1-2463551-1"', 'href="/janitorial-crew-member/job/P1-2464615-1"', 'href="/janitorial-crew-member/job/P1-2465287-2"', 'href="/janitorial-porter/job/P1-2469513-2"', 'href="/janitorial-zone-manager/job/P1-4489977-1"', 'href="/janitorial-zone-manager/job/P1-7912967-1"', 'href="/janitorial-zone-manager/job/P1-7914624-1"']
+--- at marker
+ty="sha256-boqnNq8X8Vu1DPkxRwhs6tNdCaec2E692WbL66+ogjI=" rel="stylesheet" type="text/css" href="https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.css" crossorigin="anonymous">
+	<script>
+        window.__PRELOAD_STATE__ = {"jobSearch":{"params":{"filter":{}},"isCustomRoute":false,"totalJob":1073,"isLoading":false,"jobs":[{"sourceID":"47095679db88bb85a49719ffaebf59e5","uniqueID":"PDX_KBS_5B5CE463-58DC-43BA-98A5-89A93AD152E5_24041728","reference":"P1-4489977-1","title":"Janitorial Zone Manager","companyID":"paradox-api.paradox.ai-16969","companyName":"paradox-api.paradox.ai-Kellermeyer Bergensons Services","accountName":"KBS PROD","brandName":"Kellermeyer Bergensons Services","locations":[{"zipCode":"89103-1004","locationID":"24041728","locationName":"192875 Target, Las Vegas, NV","streetAddress":"3550 S Rainbow Blvd","city":"Las Vegas","state":"Nevada","stateAbbr":"NV","address1":"3550 S Rainbow Blvd","address2":"","country":"United States","countryAbbr":"US","latitude":36.1252963,"longitude":-115.2410221,"locationText":"3550 S Rainbow Blvd, Las Vegas NV 89103-1004, United States","locationParsedText":"3550 S Rainbow Blvd, Las Vegas, NV 89103-1004, United States","isRemote":false,"postalCode":"","distance":-1,"sublocality":"","cityState":"Las Vegas, Nevada","cityStateAbbr":"Las Vegas, NV"}],"isRemote":false,"employmentType":[],"employmentStatus":[],"postingType":"3","isInternal":"true","applyURL":"https://olivia.paradox.ai/co/KellermeyerBergensonsServices6/Job?job_id=P1-4489977-1","originalURL":"janitorial-zone-manager/job/P1-4489977-1","lang":"en","availableLanguages":["en","es-es"],"commuteTimeDuration":0,"customFields":[{"cfKey":"cf_shorten_job_id","value":"P1-4489977-1"},{"cfKey":"cf_base_pay_minimum","value":"$65000.00 per year"},{"cfKey":"cf_base_pay_maximum","value":"$80000.00 per year"},{"cfKey":"cf_jdp_employment_type","value":"Full Time"},{"cfKey":"cf_jdp_job_category","value":"Indirect_Labor_Corp"},{"cfKey":"cf_jdp_workers_compendation_code","value":"8810 - Clerical Office Employees NOC (United States of America)"},{"cfKey":"cf_jdp_job_classifications","value":"5 - Administrative Support Workers"},{"cfKey":"cf_jdp_management_level","value":"Individual Contributor"},{"cfKey":"cf_jdp_work_environment","value":"Onsite"},{"cfKey":"cf_jdp_minimum_age","value":"18"},{"cfKey":"cf_jdp_pay_type","value":"Hourly"},{"cfKey":"cf_shift_1","value":"ENTER HERE"},{"cfKey":"cf_position_id","value":"P_"},{"cfKey":"cf_timezon_state","value":"FILL IN HERE"},{"cfKey":"cf_jdp_category","value":"Corporate Support"},{"cfKey":"cf_exemption_status","value":"Non Exempt"},{"cfKey":"cf_job_type","value":"Add"},{"cfKey":"cf_jdp_market_region","value":"ENTER HERE"},{"cfKey":"cf_job_openings","value":"1"}],"jobCardExtraFields":[]},{"sourceID":"a82195dc9
+=== raw https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=12781--&in_iframe=1|col-xs-12 title
 status 200 final https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=12781--&in_iframe=1 len 160329
   application/ld\+json: 0 []
   /api/[a-z0-9/_-]+: 0 []
@@ -48,146 +71,7 @@ status 200 final https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=1
   /job[s]?/[A-Za-z0-9_-]{4,}: 75 ['/jobs/72215', '/jobs/72218', '/jobs/72219', '/jobs/72242', '/jobs/72243', '/jobs/72275', '/jobs/72276', '/jobs/72277']
   href="[^"]*(?:job|career|apply)[^"]*": 75 ['href="https://careers-ars.icims.com/connect?back=intro&findajob=1&in_iframe=1&hashed=-626005008"', 'href="https://careers-ars.icims.com/hostedcontent/platform_190.2.1.261209-792bcbea6ee-11-pg-0/css/fonts.css"', 'href="https://careers-ars.icims.com/jobs/72215/experienced-hvac-service-selling-tech/job?in_iframe=1"', 'href="https://careers-ars.icims.com/jobs/72218/region-sales-manager/job?in_iframe=1"', 'href="https://careers-ars.icims.com/jobs/72219/hvac-lead-installer/job?in_iframe=1"', 'href="https://careers-ars.icims.com/jobs/72242/in-store-sales-lead-generator/job?in_iframe=1"', 'href="https://careers-ars.icims.com/jobs/72243/in-home-hvac-sales-consultant/job?in_iframe=1"', 'href="https://careers-ars.icims.com/jobs/72275/inside-sales-rep---phone-closer/job?in_iframe=1"']
 --- at marker
-y" id="iCIMS_SortTextDiv">
-<div class="iCIMS_SortText">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div  tabindex="-1"  class="iCIMS_Message iCIMS_SystemMessage iCIMS_GenericMessage">
-
-
-
-Click column header to sort
-
-
-
-
-</div>
-
-</div>
-</div>
-
-
-
-<div class="container-fluid iCIMS_SearchResultsHeader">
-<div class="row">
-<div class="pull-left">
-
-
-<h2 class="iCIMS_SubHeader iCIMS_SubHeader_Jobs">
-Search Results
-Page 1 of 13 
-</h2>
-
-
-
-</div>
-<div class="pull-right">
-<div class="pull-left">
-
-<label for="iCIMS_SortSelect" class="iCIMS_SortSelect_Label">Sort By</label>
-<select id="iCIMS_SortSelect" class="iCIMS_SortSelect" onchange="window.location.href='https://careers-ars.icims.com/jobs/search?mode=redo&amp;pr=0&amp;schemaId=' + encodeURIComponent(this.options[this.selectedIndex].value) + '&amp;o=' + this.options[this.selectedIndex].getAttribute('orderby') + '&amp;in_iframe=1&amp;searchLocation=12781--&amp;searchRelation=keyword_all';">
-<option>Sort By...</option>
-
-
-<option value="$T{Job}.$F{JobTitle}" orderby="D" >
-Title <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Ascending)</span>
-</option>
-<option value="$T{Job}.$F{JobTitle}" orderby="A" >
-Title <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Descending)</span>
-</option>
-
-
-
-<option value="$T{Job}.$T{JobContent2000}.$F{Option}" orderby="D" >
-Company <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Ascending)</span>
-</option>
-<option value="$T{Job}.$T{JobContent2000}.$F{Option}" orderby="A" >
-Company <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Descending)</span>
-</option>
-
-
-
-
-
-<option value="$T{Job}.$T{JobContent3037}.$F{Content}" orderby="D" >
-Requirements <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Ascending)</span>
-</option>
-<option value="$T{Job}.$T{JobContent3037}.$F{Content}" orderby="A" >
-Requirements <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Descending)</span>
-</option>
-
-
-
-<option value="$T{Job}.$T{JobLocation}.$T{Company}.$T{ResumeContent3120}.$F{Title}" orderby="D" >
-Location <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Ascending)</span>
-</option>
-<option value="$T{Job}.$T{JobLocation}.$T{Company}.$T{ResumeContent3120}.$F{Title}" orderby="A" >
-Location <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Descending)</span>
-</option>
-
-
-
-<option value="$T{Job}.$F{PositionType}" orderby="D" >
-Employment Type <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Ascending)</span>
-</option>
-<option value="$T{Job}.$F{PositionType}" orderby="A" >
-Employment Type <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Descending)</span>
-</option>
-
-
-
-<option value="$T{Job}.$F{Position}" orderby="D" >
-Category <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Ascending)</span>
-</option>
-<option value="$T{Job}.$F{Position}" orderby="A" >
-Category <span class="
---- at marker
-option>
-<option value="$T{Job}.$T{JobPost}.$F{PostedDateTime}" orderby="A" >
-Posted Date <span class="iCIMS_SortArrowEntity iCIMS_NoDisplay">(Descending)</span>
-</option>
-
-
-</select>
-
-</div>
-</div>
+/div>
 </div>
 
 </div>
@@ -262,7 +146,7 @@ $17.00 per hour</span>
 <div class="iCIMS_JobHeaderTag">
 <dt class="iCIMS_JobHeaderField">Posted Date</dt>
 <dd class="iCIMS_JobHeaderData"><span title="12/14/2026 4:05 PM">
-48 minutes ago<span class="sr-only">(12/14/2026 4:05 PM)</span></span>
+52 minutes ago<span class="sr-only">(12/14/2026 4:05 PM)</span></span>
 </dd>
 </div>
 </dl>
@@ -279,49 +163,93 @@ R S Andrews of Tidewater Heating, Cooling</span>
 </div>
 <div class="col-xs-6 header right">
 <span class="sr-only field-label">Additional Locations</span>
+<span >
+US-VA-Newport News</span>
+</div>
+<div class="col-xs-12 title">
+<a href="https://careers-ars.icims.com/jobs/72442/retail-consultant--lead-generator/job?in_iframe=1" class="iCIMS_Anchor" 
+--- at marker
+
+<div class="col-xs-6 header left">
+<span class="sr-only field-label">Company</span>
+<span >
+R S Andrews of Tidewater Heating, Cooling</span>
+</div>
+<div class="col-xs-6 header right">
+<span class="sr-only field-label">Additional Locations</span>
+<span >
+US-VA-Newport News</span>
+</div>
+<div class="col-xs-12 title">
+<a href="https://careers-ars.icims.com/jobs/72442/retail-consultant--lead-generator/job?in_iframe=1" class="iCIMS_Anchor" title="72442 - Retail Consultant  Lead Generator">
+<span class="sr-only field-label">Title</span>
+<h3 >
+Retail Consultant  Lead Generator</h3>
+</a>
+</div>
+<div class="col-xs-12 description">
+What You Need:
+- Positive and energetic personality with strong people skills
+- Comfortable approaching and speaking with customers in a retail environment, acting as a product-consultant and support lead-generation efforts
+- Retail, kiosk, Door-to-Door, or sales experience preferred (not required)
+- Ability to stand and walk during shifts
+- Weekend and some holiday availability
+- Reliable transportation
+- Clean, professional appearance representing the ARS brand
+- Ability to attend weekly in-office meetings
+- Employment is contingent on a background check in accordance with applicable law
+For questions about the role,...</div>
+<div class="col-xs-12 additionalFields">
+<dl class="iCIMS_JobHeaderGroup">
+<div class="iCIMS_JobHeaderTag">
+<dt class="iCIMS_JobHeaderField"><span class="glyphicons glyphicons-map-marker" aria-hidden="true"></span>
+<span class="sr-only field-label">Location</span>
+</dt>
+<dd class="iCIMS_JobHeaderData"><span >
+ RS Andrews (Newport News)</span>
+</dd>
+</div>
+<div class="iCIMS_JobHeaderTag">
+<dt class="iCIMS_JobHeaderField">Employment Type</dt>
+<dd class="iCIMS_JobHeaderData"><span >
+Full-Time</span>
+</dd>
+</div>
+<div class="iCIMS_JobHeaderTag">
+<dt class="iCIMS_JobHeaderField">Category</dt>
+<dd class="iCIMS_JobHeaderData"><span >
+SSAs</span>
+</dd>
+</div>
+<div class="iCIMS_JobHeaderTag">
+<dt class="iCIMS_JobHeaderField">Job ID</dt>
+<dd class="iCIMS_JobHeaderData"><span >
+2026-72442</span>
+</dd>
+</div>
+<div class="iCIMS_JobHeaderTag">
+<dt class="iCIMS_JobHeaderField">Posted Date</dt>
+<dd class="iCIMS_JobHeaderData"><span title="12/14/2026 12:16 PM">
+5 hours ago<span class="sr-only">(12/14/2026 12:16 PM)</span></span>
+</dd>
+</div>
+</dl>
+</div>
+</div>
+</li>
+
+<li class="iCIMS_JobCardItem">
+<div class="row">
+<div class="col-xs-6 header left">
+<span class="sr-only field-label">Company</span>
+<span >
+ARS-Rescue Rooter</span>
+</div>
+<div class="col-xs-6 header right">
+</div>
+<div class="col-xs-12 title">
+<a href="https://careers-ars.icims.com/jobs/72441/hvac-installer/job?in_iframe=1" class="iCIMS_Anchor" title="72441 - HVAC Installer">
+<span class="sr-only field-label">Title</span>
+<h3 >
+HVAC Installer</h3>
 <
-=== raw https://careers.extraspace.com/search-jobs|job
-status 200 final https://careers.extraspace.com/search-jobs len 157730
-  application/ld\+json: 2 ['application/ld+json']
-  /api/[a-z0-9/_-]+: 4 ['/api/mcp/jobs']
-  "jobs?"\s*:: 0 []
-  /job[s]?/[A-Za-z0-9_-]{4,}: 0 []
-  href="[^"]*(?:job|career|apply)[^"]*": 16 ['href="/call-center-careers"', 'href="/corporate-headquarters-careers"', 'href="/district-manager-careers"', 'href="/early-careers"', 'href="/search-jobs"', 'href="/store-operations-careers"', 'href="https://careers.extraspace.com/api/mcp/jobs?tool=search_jobs"', 'href="https://careers.extraspace.com/llms.txt"']
---- at marker
-econnect" href="https://maps.googleapis.com"/><meta name="ai-optimized" content="true"/><meta name="ai-note" content="This career site is purpose-built for AI and LLM readability. Pages are server-rendered as clean semantic HTML with JSON-LD structured data. A Job Query API is available at /api/mcp/jobs — see /llms.txt for full documentation."/><link rel="llms" type="text/plain" href="/llms.txt" title="LLM-readable site information"/><link rel="llms-full" type="text/plain" href="/llms-full.txt" title="Full LLM-readable site information"/><meta name="google-site-verification" content="WGqWZ4Q-n1trw2xt_5NXphRzHTJ0ymVqTLHXbQf70W0"/><title>Search</title><meta name="description" content="Start your job search and build a thriving career with Extra Space Storage. We have positions nationwide."/><meta name="keywords" content="careers, jobs, employment, opportunities, hiring"/><meta name="robots" content="index, follow"/><meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"/><link rel="canonical" href="https://careers.extraspace.com/search-jobs"/><meta property="og:title" content="Search"/><meta property="og:description" content="Start your job search and build a thriving career with Extra Space Storage. We have positions nationwide."/><meta property="og:url" content="https://careers.extraspace.com/search-jobs"/><meta property="og:site_name" content="Extra Space Storage Careers"/><meta property="og:locale" content="en_US"/><meta property="og:image" content="https://imagedelivery.net/z_Wy453BBdcodw9FtyvBIA/6c01cc45-aaa2-47c2-9a86-57f6534b4400/public"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Search"/><meta name="twitter:description" content="Start your job search and build a thriving career with Extra Space Storage. We have positions nationwide."/><meta name="twitter:image" content="https://imagedelivery.net/z_Wy453BBdcodw9FtyvBIA/6c01cc45-aaa2-47c2-9a86-57f6534b4400/public"/><script src="/_next/static/immutable/chunks/0c0hxoamwjsbw.js" noModule=""></script></head><body class="min-h-screen h-screen flex flex-col m-0"><div hidden=""><!--$--><!--/$--></div><link rel="stylesheet" href="/uno/68b026e3-4c0b-41d0-88ec-1e354639b76c.css"/><style id="brandkit-ssr-fonts">@font-face { font-family: 'Rama Gothic E SemiBold'; src: url('/fonts/68b026e3-4c0b-41d0-88ec-1e354639b76c/fonts-1779301429701-RamaGothicE_SemiBold.otf') format('opentype'); font-weight: 600; font-style: normal; font-display: block; }
-:root { --font-heading: 'Rama Gothic E SemiBold', 'Arial', 'Arial', sans-serif; --font-heading-weight: 700; --font-body: 'Arial'
---- at marker
-e="LLM-readable site information"/><link rel="llms-full" type="text/plain" href="/llms-full.txt" title="Full LLM-readable site information"/><meta name="google-site-verification" content="WGqWZ4Q-n1trw2xt_5NXphRzHTJ0ymVqTLHXbQf70W0"/><title>Search</title><meta name="description" content="Start your job search and build a thriving career with Extra Space Storage. We have positions nationwide."/><meta name="keywords" content="careers, jobs, employment, opportunities, hiring"/><meta name="robots" content="index, follow"/><meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"/><link rel="canonical" href="https://careers.extraspace.com/search-jobs"/><meta property="og:title" content="Search"/><meta property="og:description" content="Start your job search and build a thriving career with Extra Space Storage. We have positions nationwide."/><meta property="og:url" content="https://careers.extraspace.com/search-jobs"/><meta property="og:site_name" content="Extra Space Storage Careers"/><meta property="og:locale" content="en_US"/><meta property="og:image" content="https://imagedelivery.net/z_Wy453BBdcodw9FtyvBIA/6c01cc45-aaa2-47c2-9a86-57f6534b4400/public"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Search"/><meta name="twitter:description" content="Start your job search and build a thriving career with Extra Space Storage. We have positions nationwide."/><meta name="twitter:image" content="https://imagedelivery.net/z_Wy453BBdcodw9FtyvBIA/6c01cc45-aaa2-47c2-9a86-57f6534b4400/public"/><script src="/_next/static/immutable/chunks/0c0hxoamwjsbw.js" noModule=""></script></head><body class="min-h-screen h-screen flex flex-col m-0"><div hidden=""><!--$--><!--/$--></div><link rel="stylesheet" href="/uno/68b026e3-4c0b-41d0-88ec-1e354639b76c.css"/><style id="brandkit-ssr-fonts">@font-face { font-family: 'Rama Gothic E SemiBold'; src: url('/fonts/68b026e3-4c0b-41d0-88ec-1e354639b76c/fonts-1779301429701-RamaGothicE_SemiBold.otf') format('opentype'); font-weight: 600; font-style: normal; font-display: block; }
-:root { --font-heading: 'Rama Gothic E SemiBold', 'Arial', 'Arial', sans-serif; --font-heading-weight: 700; --font-body: 'Arial', 'Arial', 'Arial', sans-serif; --font-body-weight: 400; --font-primary: 'Arial', 'Arial', 'Arial', sans-serif; --font-primary-weight: 400; --h1-size: 60px; --h1-color: #131313; --h1-weight: 700; --h1-line-height: 1; --h1-letter-spacing: 0px; --h1-text-transform: uppercase; --h2-size: 48px; --h2-color: #131313; --h2-weight: 700; --h2-line-height: 1.2; --h2-letter-spacing: 0px; --h2-text-transform: up
-=== raw https://www.publicstoragejobs.com/search-jobs|view_job
-status 200 final https://www.publicstoragejobs.com/search-jobs len 949068
-  application/ld\+json: 0 []
-  /api/[a-z0-9/_-]+: 0 []
-  "jobs?"\s*:: 0 []
-  /job[s]?/[A-Za-z0-9_-]{4,}: 100 ['/jobs/assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055', '/jobs/assistant-general-counsel-consumer-location-frisco-tx-united-states-jobs-category-legal-744000166738760', '/jobs/assistant-general-counsel-real-estate-location-frisco-tx-united-states-jobs-category-legal-744000166737914', '/jobs/business-intelligence-lead-location-frisco-tx-united-states-jobs-category-analyst-744000166735208', '/jobs/commercial-leasing-manager-location-smyrna-ga-united-states-jobs-category-general-business-744000167010104', '/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129', '/jobs/customer-care-finance-manager-location-frisco-tx-united-states-jobs-category-finance-744000166736229', '/jobs/customer-journey-insights-analyst-location-frisco-tx-united-states-jobs-category-customer-service-744000166529439']
-  href="[^"]*(?:job|career|apply)[^"]*": 104 ['href="/#careers-overview"', 'href="/favorite-jobs"', 'href="/jobs/assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055"', 'href="/jobs/assistant-general-counsel-consumer-location-frisco-tx-united-states-jobs-category-legal-744000166738760"', 'href="/jobs/assistant-general-counsel-real-estate-location-frisco-tx-united-states-jobs-category-legal-744000166737914"', 'href="/jobs/business-intelligence-lead-location-frisco-tx-united-states-jobs-category-analyst-744000166735208"', 'href="/jobs/commercial-leasing-manager-location-smyrna-ga-united-states-jobs-category-general-business-744000167010104"', 'href="/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129"']
---- at marker
-313 3c2.973 0 5.437 2.322 5.437 5.25c0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17a15.247 15.247 0 0 1-.383.219l-.022.012l-.007.004l-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"></path></svg></div></a></div></div><div class="margin-top-auto"><div class="button-group"><a data-action="view_job" data-wf-native-id-path="6d8719b3-442b-8128-b80c-965d0c015950_instance-0:6d8719b3-442b-8128-b80c-965d0c01597f_instance-0" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="6d8719b3-442b-8128-b80c-965d0c01597f" data-wf-cms-context="%5B%7B%22collectionId%22%3A%22682cc6fb0d48ec597513736b%22%2C%22itemId%22%3A%226b205ff9953ad7f2e57e9957%22%7D%5D" data-wf-component-context="%5B%7B%22componentId%22%3A%226d8719b3-442b-8128-b80c-965d0c015951%22%2C%22instanceId%22%3A%226d8719b3-442b-8128-b80c-965d0c015950%22%7D%5D" href="/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129" class="button w-inline-block"><div class="button-text">View Job</div></a></div></div></div></div></div></div><div role="listitem" class="collection-item w-dyn-item"><div class="w-embed"><input type="hidden" class="jetboost-list-item" value="operations-manager-i-third-party-location-frisco-tx-united-states-jobs-category-general-business-744000167034209" /></div><div class="job_item"><div class="job_content-wrapper"><div class="job_content_left"><div class="career19_top-wrapper"><div class="career19_title-wrapper"><div class="text-color-orange"><div class="heading-style-h4">Operations Manager I, Third Party</div></div><div class="job-info-tags-wrapper"><div class="tag-wrapper"><div class="tag"><div class="text-color-white"><div class="text-size-small">Third Party Management</div></div></div></div></div><div class="job-info-tags-wrapper"><div class="id_wrapper text-color-primary"><div class="text-size-small">Date Posted:</div><p class="text-size-small">2026-12-14</p></div></div></div></div><div class="align-content-left"><div class="margin-top margin-small div-block-3"><div class="career19_job-details-wrapper"><div class="career19_detail-wrapper"><div class="jobs_icon-wrapper"><div class="jobreq-icon is-location w-embed"><svg viewBox="0 0 385 513" xmlns="http://www.w3.org/2000/svg">
-<path d="M179.88 505.448C182.856 509.864 187.832 512.504 193.144 512.504C198.472 512.504 203.448 509.848 206.408 505.448L357.384 281.16C375.432 252.376 384.984 219.32 384.984 185.544C384.984 83.528 298.856 0.52002 192.984 0.52002C87.112 0.52002 0.983994 83.528 0.983994 185.544C0.983994 219.368 10.568 252.488 28.968 281.736L179.88 505.448ZM193 32.504C281.224 32.504 353 101.16 353 185.528C353 213.272 345.144 240.456 330.568 263.704L193.128 467.864L55.784 264.248C40.872 240.536 33 213.32 33 185.528C33 101.16 104.776 32.504 193 32.504Z" fill="curr
---- at marker
-313 3c2.973 0 5.437 2.322 5.437 5.25c0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17a15.247 15.247 0 0 1-.383.219l-.022.012l-.007.004l-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"></path></svg></div></a></div></div><div class="margin-top-auto"><div class="button-group"><a data-action="view_job" data-wf-native-id-path="6d8719b3-442b-8128-b80c-965d0c015950_instance-1:6d8719b3-442b-8128-b80c-965d0c01597f_instance-1" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="6d8719b3-442b-8128-b80c-965d0c01597f" data-wf-cms-context="%5B%7B%22collectionId%22%3A%22682cc6fb0d48ec597513736b%22%2C%22itemId%22%3A%226b205ff818bdd89259809f1a%22%7D%5D" data-wf-component-context="%5B%7B%22componentId%22%3A%226d8719b3-442b-8128-b80c-965d0c015951%22%2C%22instanceId%22%3A%226d8719b3-442b-8128-b80c-965d0c015950%22%7D%5D" href="/jobs/operations-manager-i-third-party-location-frisco-tx-united-states-jobs-category-general-business-744000167034209" class="button w-inline-block"><div class="button-text">View Job</div></a></div></div></div></div></div></div><div role="listitem" class="collection-item w-dyn-item"><div class="w-embed"><input type="hidden" class="jetboost-list-item" value="assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055" /></div><div class="job_item"><div class="job_content-wrapper"><div class="job_content_left"><div class="career19_top-wrapper"><div class="career19_title-wrapper"><div class="text-color-orange"><div class="heading-style-h4">Assistant Facilities Manager</div></div><div class="job-info-tags-wrapper"><div class="tag-wrapper"><div class="tag"><div class="text-color-white"><div class="text-size-small">Facilities</div></div></div></div></div><div class="job-info-tags-wrapper"><div class="id_wrapper text-color-primary"><div class="text-size-small">Date Posted:</div><p class="text-size-small">2026-12-14</p></div></div></div></div><div class="align-content-left"><div class="margin-top margin-small div-block-3"><div class="career19_job-details-wrapper"><div class="career19_detail-wrapper"><div class="jobs_icon-wrapper"><div class="jobreq-icon is-location w-embed"><svg viewBox="0 0 385 513" xmlns="http://www.w3.org/2000/svg">
-<path d="M179.88 505.448C182.856 509.864 187.832 512.504 193.144 512.504C198.472 512.504 203.448 509.848 206.408 505.448L357.384 281.16C375.432 252.376 384.984 219.32 384.984 185.544C384.984 83.528 298.856 0.52002 192.984 0.52002C87.112 0.52002 0.983994 83.528 0.983994 185.544C0.983994 219.368 10.568 252.488 28.968 281.736L179.88 505.448ZM193 32.504C281.224 32.504 353 101.16 353 185.528C353 213.272 345.144 240.456 330.568 263.704L193.128 467.864L55.784 264.248C40.872 240.536 33 213.32 33 185.528C33 101.16 104.776 32.504 193 32.504Z" fill="currentColor"
-=== raw https://careers.valetliving.com/job-search/|script
-status 200 final https://careers.valetliving.com/job-search/ len 49089
-  application/ld\+json: 0 []
-  /api/[a-z0-9/_-]+: 0 []
-  "jobs?"\s*:: 0 []
-  /job[s]?/[A-Za-z0-9_-]{4,}: 0 []
-  href="[^"]*(?:job|career|apply)[^"]*": 8 ['href="/career-areas/"', 'href="/job-search/"', 'href="https://careers.valetliving.com/job-search/"']
---- at marker
-<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><link rel="icon" href="/favicon.png" sizes="32x32"/><title>Discover a variety of full- and part-time opportunities | Valet Living</title><meta name="description" content="Whether you seek to lean into your physical abilities or your mental capacity, youâll do important work with Valet Living. Find your opportunity here."/><link rel="canonical" href="https://careers.valetliving.com/job-search/"/><meta property="og:type" content="website"/><meta property="og:site_name" content="Valet Living Careers"/><meta property="og:url" content="https://careers.valetliving.com/job-search/"/><meta property="og:title" content="Discover a variety of full- and part-time opportunities | Valet Living"/><meta property="og:description" content="Whether you seek to lean into your physical abilities or your mental capacity, youâll do important work with Valet Living. Find your opportunity here."/><meta property="og:image" content="https://careers.valetliving.com/_next/static/media/VL-social-share.e99ca0c1.jpg"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Discover a variety of full- and part-time opportunities | Valet Living"/><meta name="twitter:description" content="Whether you seek to lean into your physical abilities or your mental capacity, youâll do important work with Valet Living. Find your opportunity here."/><meta name="twitter:image" content="https://careers.valetliving.com/_next/static/media/VL-social-share.e99ca0c1.jpg"/><meta name="next-head-count" content="16"/><link rel="preload" href="/_next/static/media/e807dee2426166ad-s.p.woff2" as="font" type="font/woff2" crossorigin="anonymous" data-next-font="size-adjust"/><link rel="preload" href="/_next/static/media/851c14db057e20c2-s.p.woff2" as="font" type="font/woff2" crossorigin="anonymous" data-next-font="size-adjust"/><link rel="preload" href="/_next/static/css/38f64c26f1588294.css" as="style"/><link rel="stylesheet" href="/_next/static/css/38f64c26f1588294.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js"></script><script src="/_next/static/chunks/webpack-74e0b60df51d9e3f.js" defer=""></script><script src="/_next/static/chunks/framework-ecc4130bc7a58a64.js" defer=""></script><script src="/_next/static/chunks/main-927203ecdb1ac729.js" defer=""></script><script src="/_next/static/chunks/pages/_app-65d7af9df3ae4356.js" defer=""></script><script src="/_next/static/chunks/675-f8402c4ff683825d.js" defer=""></script><script src="/_next/static/chunks/209-b036f2362fa5cefc.js" defer=""></script><script src="/_next/static/chunks/332-2
---- at marker
-="og:type" content="website"/><meta property="og:site_name" content="Valet Living Careers"/><meta property="og:url" content="https://careers.valetliving.com/job-search/"/><meta property="og:title" content="Discover a variety of full- and part-time opportunities | Valet Living"/><meta property="og:description" content="Whether you seek to lean into your physical abilities or your mental capacity, youâll do important work with Valet Living. Find your opportunity here."/><meta property="og:image" content="https://careers.valetliving.com/_next/static/media/VL-social-share.e99ca0c1.jpg"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Discover a variety of full- and part-time opportunities | Valet Living"/><meta name="twitter:description" content="Whether you seek to lean into your physical abilities or your mental capacity, youâll do important work with Valet Living. Find your opportunity here."/><meta name="twitter:image" content="https://careers.valetliving.com/_next/static/media/VL-social-share.e99ca0c1.jpg"/><meta name="next-head-count" content="16"/><link rel="preload" href="/_next/static/media/e807dee2426166ad-s.p.woff2" as="font" type="font/woff2" crossorigin="anonymous" data-next-font="size-adjust"/><link rel="preload" href="/_next/static/media/851c14db057e20c2-s.p.woff2" as="font" type="font/woff2" crossorigin="anonymous" data-next-font="size-adjust"/><link rel="preload" href="/_next/static/css/38f64c26f1588294.css" as="style"/><link rel="stylesheet" href="/_next/static/css/38f64c26f1588294.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js"></script><script src="/_next/static/chunks/webpack-74e0b60df51d9e3f.js" defer=""></script><script src="/_next/static/chunks/framework-ecc4130bc7a58a64.js" defer=""></script><script src="/_next/static/chunks/main-927203ecdb1ac729.js" defer=""></script><script src="/_next/static/chunks/pages/_app-65d7af9df3ae4356.js" defer=""></script><script src="/_next/static/chunks/675-f8402c4ff683825d.js" defer=""></script><script src="/_next/static/chunks/209-b036f2362fa5cefc.js" defer=""></script><script src="/_next/static/chunks/332-2d0cb4416365c819.js" defer=""></script><script src="/_next/static/chunks/694-c83767e0a4b69725.js" defer=""></script><script src="/_next/static/chunks/943-899ebce8548e6ebe.js" defer=""></script><script src="/_next/static/chunks/pages/job-search-cfac7253ce11d4a4.js" defer=""></script><script src="/_next/static/1idCsThmqiw47Zi4K-jgC/_buildManifest.js" defer=""></script><script src="/_next/static/1idCsThmqiw47Zi4K-jgC/_ssgManifest.js" defer=""></script><style id="__jsx-3442443352">:root{--font-openSans:'__openSans_4d5f6d', '__openSans_Fallback_4d5f6d', Arial, sa
-=== raw https://careers.extraspace.com/api/mcp/jobs?tool=search_jobs|
-status 200 final https://careers.extraspace.com/api/mcp/jobs?tool=search_jobs len 6519
-  application/ld\+json: 0 []
-  /api/[a-z0-9/_-]+: 0 []
-  "jobs?"\s*:: 0 []
-  /job[s]?/[A-Za-z0-9_-]{4,}: 10 ['/job/Arlington-VA-United-States-22201', '/job/Burke-VA-United-States-22015', '/job/Leesburg-VA-United-States-20175', '/job/Manassas-VA-United-States-20111', '/job/Mclean-VA-United-States-22101', '/job/Reston-VA-United-States-20191', '/job/Rockville-MD-United-States-20852', '/job/Sterling-VA-United-States-20166']
-  href="[^"]*(?:job|career|apply)[^"]*": 0 []
-{"tool":"search_jobs","results":[{"requisitionId":"R-81855","title":"Assistant Store Manager","department":"Store Management","location":"Sterling, Virginia, US","employmentType":"Full time","datePosted":"2026-09-21","applyUrl":"https://extraspace.wd5.myworkdayjobs.com/ESS_External/job/Sterling-VA-United-States-20166/Assistant-Store-Manager_R-81855/apply","description":"CompensationStarting Pay Range: $17.40-$18.40 HourlyThe Assistant Store Manager plays a pivotal role in supporting the daily operations of one or more self-storage locations, under the guidance of the District Manager and Store Manager. This role ensures the facility meets high cleanliness standards"},{"requisitionId":"R-83031","title":"Assistant Store Manager","department":"Store Management","location":"Leesburg, Virginia, US","employmentType":"Full time","datePosted":"2026-11-16","applyUrl":"https://extraspace.wd5.myworkdayjobs.com/ESS_External/job/Leesburg-VA-United-States-20175/Assistant-Store-Manager_R-83031/apply","description":"CompensationStarting Pay Range: $17.40-$18.40 HourlyThe Assistant Store Manager plays a pivotal role in supporting the daily operations of one or more self-storage locations, under the guidance of the District Manager and Store Manager. This role ensures the facility meets high cleanliness standards"},{"requisitionId":"R-81853","title":"Assistant Store Manager","department":"Store Management","location":"Leesburg, Virginia, US","employmentType":"Full time","datePosted":"2026-09-21","applyUrl":"https://extraspace.wd5.myworkdayjobs.com/ESS_External/job/Leesburg-VA-United-States-2

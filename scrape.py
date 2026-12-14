@@ -405,13 +405,24 @@ def icims(url):
             link = re.sub(r"[?&]in_iframe=1", "", m.group(1).replace("&amp;", "&"))
             title = strip_html(m.group(2)).strip()
             header = strip_html((re.search(r'class="col-xs-6 header left">(.*?)</div>', row, re.S) or [None, ""])[1])
-            locs = re.findall(r"[A-Z]{2}-[A-Z]{2}-[^|]+", header) or [header.split(":")[-1]]
-            prop = strip_html((re.search(r'(?:Property|Property Name|Community|Community Name)</span>\s*</dt>\s*<dd[^>]*>(.*?)</dd>',
-                                         row, re.S) or [None, ""])[1]).strip()
+            locs = re.findall(r"[A-Z]{2}-[A-Z]{2}-[^|]+", header)
+            field = lambda name: strip_html((re.search(r'(?:%s)(?:</span>)?\s*</dt>\s*<dd[^>]*>(.*?)</dd>' % name, row, re.S)
+                                             or [None, ""])[1]).strip()
+            prop = field("Property|Property Name|Community|Community Name")
+            pay = field("Compensation Range|Pay Range|Salary Range|Pay Rate") or None
+            posted = re.search(r'Posted Date</dt>\s*<dd[^>]*><span title="(\d+)/(\d+)/(\d{4})', row)
+            posted = f"{posted.group(3)}-{int(posted.group(1)):02d}-{int(posted.group(2)):02d}" if posted else None
+            if not locs:  # some boards only fill in a Location field, e.g. "ARS of Myrtle Beach (Florence, SC)"
+                where = field("Location|Job Locations?") or header.split(":")[-1]
+                got = us_loc(where)
+                if got:
+                    yield job(title, link, got[0], got[1], posted, pay, extra=where)
+                    continue
+                locs = [where]
             for loc in [l.strip() for l in locs if l.strip()] or [""]:
                 parts = loc.split("-", 2)  # US-NC-Charlotte
                 st, city = (parts[1], parts[2]) if len(parts) == 3 else ("", loc)
-                yield job(title, link, f"{prop} - {city}" if prop and city else city, st, extra=prop)
+                yield job(title, link, f"{prop} - {city}" if prop and city else city, st, posted, pay, extra=prop)
         if not found or "Next page of results" not in r.text:
             break
         pr += 1

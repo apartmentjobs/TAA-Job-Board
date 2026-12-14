@@ -15,15 +15,20 @@ def run(line):
     out = [f"=== {system} {url}\n"]
     try:
         if system == "raw":
+            url, _, marker = url.partition("|")
             r = scrape.S.get(url, timeout=30, headers=scrape.HTML)
             b = r.text
             out.append(f"status {r.status_code} final {r.url} len {len(b)}\n")
             for pat in [r'application/ld\+json', r'/api/[a-z0-9/_-]+', r'"jobs?"\s*:', r'/job[s]?/[A-Za-z0-9_-]{4,}', r'href="[^"]*(?:job|career|apply)[^"]*"']:
                 ms = list(re.finditer(pat, b, re.I))
                 out.append(f"  {pat}: {len(ms)} {sorted(set(m.group(0) for m in ms))[:8]}\n")
-            m = re.search(r'/jobs?/[A-Za-z0-9_-]{4,}|"title"\s*:', b)
-            i = max(0, (m.start() if m else len(b)//3) - 600)
-            out.append(b[i:i + 1600] + "\n")
+            if marker:
+                for m in list(re.finditer(re.escape(marker), b))[:2]:
+                    out.append("--- at marker\n" + b[max(0, m.start() - 300):m.start() + 2500] + "\n")
+            else:
+                m = re.search(r'/jobs?/[A-Za-z0-9_-]{4,}|"title"\s*:', b)
+                i = max(0, (m.start() if m else len(b)//3) - 600)
+                out.append(b[i:i + 1600] + "\n")
             return "".join(out)
         got = []
         for j in scrape.ADAPTERS[system](url):

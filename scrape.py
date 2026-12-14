@@ -203,6 +203,9 @@ def workday(url):
             if got:
                 yield job(j["title"], link, got[0], got[1], posted_on(j.get("postedOn")), extra=loc)
                 continue
+            if NOT_FOR_BOARD.search(j.get("title") or ""):  # office job: don't spend time opening it
+                yield job(j["title"], link, loc, "", posted_on(j.get("postedOn")))
+                continue
             # No "City, ST": open the posting to see every location and the text.
             try:
                 info = call("GET", f"https://{u.netloc}/wday/cxs/{tenant}/{site}{j['externalPath']}",
@@ -720,10 +723,10 @@ def paradox(url):
     seen = set()
     for pg in range(1, 120):
         html = call("GET", f"{base}/jobs", headers=HTML, params={"page": pg} if pg > 1 else None).text
-        m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*(\{.*?\});?\s*</script>", html, re.S)
+        m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*", html)
         if not m:
             break
-        data = json.loads(m.group(1)).get("jobSearch") or {}
+        data = (json.JSONDecoder().raw_decode(html, m.end())[0] or {}).get("jobSearch") or {}
         hrefs = dict((ref, href) for href, ref in re.findall(r'href="(/[^"]*/job/([A-Za-z0-9-]+))"', html))
         new = 0
         for j in data.get("jobs") or []:
@@ -1041,8 +1044,17 @@ def main():
     old, tracking_since, _, states_since = load_old()
     placer = Placer(geocode=True)
     jobs, report = [], []
+    # Workday limits how fast one visitor can read each of its servers (wd1, wd5...), so companies on
+    # the same Workday server are read one after another; everything else runs 8 at a time.
+    emps = employers()
+    groups = {}
+    for i, e in enumerate(emps):
+        host = urlparse(e["careers_url"]).netloc.split(".", 1)[-1] if e["system"] == "workday" else f"solo{i}"
+        groups.setdefault(host, []).append(e)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(fetch, employers()))
+        done = list(pool.map(lambda g: [fetch(e) for e in g], groups.values()))
+    by_name = {r[0]["employer"]: r for g in done for r in g}
+    results = [by_name[e["employer"]] for e in emps]
     for e, raw, status, secs in results:  # placing runs one at a time (map lookups are rate-limited)
         if raw is None:
             report.append({"employer": e["employer"], "status": status, "jobs": 0})

@@ -1,10 +1,8 @@
+jibe,https://careers.sunriseseniorliving.com/
+icims,https://careers-epsii.icims.com/
+workday,https://uhaul.wd1.myworkdayjobs.com/UhaulJobs
+workday,https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced
 oracle,https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
-oracle,https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
-paradox,https://careers.kbs-services.com/jobs
-paradox,https://careers.sunbeltrentals.com/jobs
-paradox,https://www.trugreenjobs.com/
-raw,https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=12781--&in_iframe=1|class="row"
-raw,https://careers.extraspace.com/search-jobs|job
-raw,https://www.publicstoragejobs.com/search-jobs|view_job
-raw,https://careers.valetliving.com/job-search/|script
-raw,https://careers.extraspace.com/api/mcp/jobs?tool=search_jobs|
+raw,https://careers.kbs-services.com/jobs|pagination
+raw,https://careers.kbs-services.com/jobs|"totalJob"
+raw,https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=12781--&in_iframe=1|col-xs-12 title

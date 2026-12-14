@@ -1,6 +1,5 @@
-pxtest,https://careers.kbs-services.com/jobs
-phenom,https://careers.wasteconnections.com/us/en
-lever,https://jobs.lever.co/ableserve
-raw,https://www.wash.com/careers|Browse
-raw,https://atriacareers.com/careers/|job
-raw,https://www.publicstoragejobs.com/search-jobs|view_job
+paradox,https://careers.kbs-services.com/jobs
+icims,https://securitycareers-aus.icims.com/
+workday,https://wash.wd5.myworkdayjobs.com/wash
+phenom,https://jobs.us.sodexo.com/
+raw,https://www.atriacareers.com/careers/|icims.com/jobs

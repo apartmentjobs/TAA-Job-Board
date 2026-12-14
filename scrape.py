@@ -721,8 +721,8 @@ def paradox(url):
     u = urlparse(url)
     base = f"https://{u.netloc}"
     seen = set()
-    for pg in range(1, 120):
-        html = call("GET", f"{base}/jobs", headers=HTML, params={"page": pg} if pg > 1 else None).text
+    for pg in range(1, 300):
+        html = call("GET", f"{base}/jobs" + (f"/page/{pg}" if pg > 1 else ""), headers=HTML).text
         m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*", html)
         if not m:
             break

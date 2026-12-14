@@ -14,6 +14,18 @@ def run(line):
     t = time.time()
     out = [f"=== {system} {url}\n"]
     try:
+        if system == "pxtest":
+            import json as _j
+            def first(u):
+                b = scrape.S.get(u, timeout=30, headers=scrape.HTML).text
+                m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*", b)
+                if not m: return "no state"
+                d = _j.JSONDecoder().raw_decode(b, m.end())[0].get("jobSearch") or {}
+                js = d.get("jobs") or []
+                return f"{len(js)} jobs, first {js[0].get('reference') if js else None}, params {d.get('params')}"
+            for v in ["", "?page=2", "?p=2", "?pg=2", "?pageNumber=2", "?from=10", "?start=10", "?offset=10", "/page/2", "?page=1&size=100", "?limit=100", "?perPage=100"]:
+                out.append(f"  {v or '(base)'}: {first(url.rstrip('/') + v)}\n")
+            return "".join(out)
         if system == "raw":
             url, _, marker = url.partition("|")
             r = scrape.S.get(url, timeout=30, headers=scrape.HTML)

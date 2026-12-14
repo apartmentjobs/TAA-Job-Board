@@ -39,15 +39,15 @@ TIMEOUT = 30
 HTML = {"Accept": "text/html,application/xhtml+xml,*/*;q=0.8"}  # some sites send JSON unless asked for HTML
 
 
-def call(method, url, tries=5, **kw):
+def call(method, url, tries=6, **kw):
     """GET/POST with polite retries when a site says 'too many requests'."""
     for i in range(tries):
         r = S.request(method, url, timeout=TIMEOUT, **kw)
         if r.status_code not in (429, 503) or i == tries - 1:
             r.raise_for_status()
             return r
-        wait = int(r.headers.get("Retry-After", 0) or 0) or 10 * (i + 1)
-        time.sleep(min(wait, 60))
+        wait = int(r.headers.get("Retry-After", 0) or 0) or 15 * (i + 1)
+        time.sleep(min(wait, 90))
 
 # Companies outside the apartment industry ("similar" in employers.csv) post lots of
 # office and professional jobs. Leave those out so the board stays about jobs
@@ -155,7 +155,9 @@ def posted_on(s):
     return (date.today() - timedelta(days=int(m.group(1)))).isoformat() if m and "+" not in s else None
 
 
-def workday(url):
+def workday(url, details=True):
+    """details=False skips opening postings that don't list a "City, ST" (used for big non-apartment
+    companies, so they don't use up Workday's limit on how fast we can read)."""
     u = urlparse(url)
     tenant = u.netloc.split(".")[0]
     parts = [p for p in u.path.split("/") if p and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]
@@ -203,7 +205,7 @@ def workday(url):
             if got:
                 yield job(j["title"], link, got[0], got[1], posted_on(j.get("postedOn")), extra=loc)
                 continue
-            if NOT_FOR_BOARD.search(j.get("title") or ""):  # office job: don't spend time opening it
+            if not details or NOT_FOR_BOARD.search(j.get("title") or ""):  # don't spend time opening it
                 yield job(j["title"], link, loc, "", posted_on(j.get("postedOn")))
                 continue
             # No "City, ST": open the posting to see every location and the text.
@@ -733,8 +735,12 @@ def paradox(url):
     base = f"https://{u.netloc}"
     seen = set()
     for pg in range(1, 300):
-        html = call("GET", f"{base}/jobs" + (f"/page/{pg}" if pg > 1 else ""), headers=HTML).text
-        m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*", html)
+        for attempt in range(3):  # the site sometimes sends an empty page; wait and try again
+            html = call("GET", f"{base}/jobs" + (f"/page/{pg}" if pg > 1 else ""), headers=HTML).text
+            m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*", html)
+            if m:
+                break
+            time.sleep(10)
         if not m:
             break
         data = (json.JSONDecoder().raw_decode(html, m.end())[0] or {}).get("jobSearch") or {}
@@ -1037,11 +1043,14 @@ def fetch(e):
         return e, None, "no adapter", 0
     started = time.time()
     raw = []
+    apartment = (e.get("industry") or "apartment").strip().lower() == "apartment"
+    limit = LIMIT_SECONDS if apartment or e["system"] != "workday" else 300
     try:
-        for item in fn(e["careers_url"]):
+        items = fn(e["careers_url"], details=False) if e["system"] == "workday" and not apartment else fn(e["careers_url"])
+        for item in items:
             raw.append(item)
-            if time.time() - started > LIMIT_SECONDS:
-                print(f"SLOW  {e['employer']}: stopped after {LIMIT_SECONDS // 60} minutes", file=sys.stderr)
+            if time.time() - started > limit:
+                print(f"SLOW  {e['employer']}: stopped after {limit // 60} minutes", file=sys.stderr)
                 break
         return e, raw, "ok", time.time() - started
     except Exception as ex:  # one broken site shouldn't stop the run
@@ -1055,13 +1064,14 @@ def main():
     old, tracking_since, _, states_since = load_old()
     placer = Placer(geocode=True)
     jobs, report = [], []
-    # Workday limits how fast one visitor can read each of its servers (wd1, wd5...), so companies on
-    # the same Workday server are read one after another; everything else runs 8 at a time.
+    # Workday limits how fast one visitor can read its sites (across all its servers), so Workday
+    # companies are read one after another, apartment companies first; everything else runs 8 at a time.
     emps = employers()
-    groups = {}
+    groups = {"workday": sorted([e for e in emps if e["system"] == "workday"],
+                                key=lambda e: (e.get("industry") or "apartment").strip().lower() != "apartment")}
     for i, e in enumerate(emps):
-        host = urlparse(e["careers_url"]).netloc.split(".", 1)[-1] if e["system"] == "workday" else f"solo{i}"
-        groups.setdefault(host, []).append(e)
+        if e["system"] != "workday":
+            groups[f"solo{i}"] = [e]
     with ThreadPoolExecutor(max_workers=8) as pool:
         done = list(pool.map(lambda g: [fetch(e) for e in g], groups.values()))
     by_name = {r[0]["employer"]: r for g in done for r in g}

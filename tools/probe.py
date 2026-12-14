@@ -1,23 +1,45 @@
-"""Run a scraper adapter on each line of tools/probe.txt (system,url) and report how many jobs and sample locations."""
-import sys, time, traceback, itertools
+"""Run a scraper adapter on each line of tools/probe.txt (system,url) and report how many jobs, how many
+place in the US, and samples. system 'raw' saves what the page sends instead."""
+import re, sys, time, json
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import scrape
+from places import Placer, norm_state
 root = Path(__file__).resolve().parent.parent
-src = root / "tools" / "probe.txt"
-out = []
-if src.exists():
-    for line in src.read_text().splitlines():
-        if not line.strip() or line.startswith("#"): continue
-        system, url = line.split(",", 1)
-        t = time.time()
-        try:
-            got = []
-            for j in scrape.ADAPTERS[system](url.strip()):
-                got.append(j)
-                if len(got) >= 300 or time.time() - t > 120: break
-            out.append(f"=== {system} {url}\n{len(got)} jobs in {time.time()-t:.0f}s\n")
-            for j in got[:6]: out.append(f"  {j['title']} | {j['_loc']} | {j['_st']}\n")
-        except Exception as e:
-            out.append(f"=== {system} {url}\nERROR {type(e).__name__}: {str(e)[:300]}\n")
-(root / "data" / "probe.txt").write_text("".join(out))
+lines = [l for l in (root / "tools" / "probe.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
+
+def run(line):
+    system, url = [x.strip() for x in line.split(",", 1)]
+    t = time.time()
+    out = [f"=== {system} {url}\n"]
+    try:
+        if system == "raw":
+            r = scrape.S.get(url, timeout=30, headers=scrape.HTML)
+            b = r.text
+            out.append(f"status {r.status_code} final {r.url} len {len(b)}\n")
+            for pat in [r'application/ld\+json', r'/api/[a-z0-9/_-]+', r'"jobs?"\s*:', r'/job[s]?/[A-Za-z0-9_-]{4,}', r'href="[^"]*(?:job|career|apply)[^"]*"']:
+                ms = list(re.finditer(pat, b, re.I))
+                out.append(f"  {pat}: {len(ms)} {sorted(set(m.group(0) for m in ms))[:8]}\n")
+            m = re.search(r'/jobs?/[A-Za-z0-9_-]{4,}|"title"\s*:', b)
+            i = max(0, (m.start() if m else len(b)//3) - 600)
+            out.append(b[i:i + 1600] + "\n")
+            return "".join(out)
+        got = []
+        for j in scrape.ADAPTERS[system](url):
+            got.append(j)
+            if time.time() - t > 240: out.append("  (stopped at 4 min)\n"); break
+        sts = {}
+        for j in got:
+            s = norm_state(j["_st"]) or "?"
+            sts[s] = sts.get(s, 0) + 1
+        out.append(f"{len(got)} jobs in {time.time()-t:.0f}s; states: {sorted(sts.items(), key=lambda x:-x[1])[:12]}\n")
+        for j in got[:5] + got[-3:]:
+            out.append(f"  {j['title']} | {j['_loc']} | {j['_st']} | {j['url'][:110]}\n")
+    except Exception as e:
+        out.append(f"ERROR {type(e).__name__}: {str(e)[:300]}\n")
+    return "".join(out)
+
+with ThreadPoolExecutor(8) as pool:
+    res = list(pool.map(run, lines))
+(root / "data" / "probe.txt").write_text("".join(res))

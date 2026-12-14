@@ -1,0 +1,22 @@
+{
+ "generated_at": "2026-12-14T21:37:17Z",
+ "tracking_since": "2026-12-11",
+ "state_tracking_since": {
+  "NC": "2026-12-11",
+  "SC": "2026-12-11"
+ },
+ "counts": {
+  "jobs": 865,
+  "employers": 80
+ },
+ "states": {
+  "NC": {
+   "jobs": 847,
+   "apartment": 666
+  },
+  "SC": {
+   "jobs": 18,
+   "apartment": 16
+  }
+ }
+}

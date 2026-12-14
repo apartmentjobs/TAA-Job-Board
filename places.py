@@ -1,4 +1,4 @@
-"""Works out which NC city (and county) a job is in, even when the hiring site
+"""Works out which city and state a job is in (with extra care for NC), even when the hiring site
 only gives a property name like "Ascent Apartment Homes" or "Cielo".
 
 Steps, strongest signal first:
@@ -14,6 +14,10 @@ Steps, strongest signal first:
 A job with no state is only counted as NC when the evidence points there and the
 city name isn't one that's common in other states the employer works in
 (there's a Charlotte in Michigan and a Jacksonville in Florida).
+
+Jobs in other states (the board is national) keep their state, and their city when
+it's a real town in that state (place_other). The NC steps above still run for NC
+and Charlotte-area SC jobs so the NC area filters keep working.
 """
 import csv
 import json
@@ -41,7 +45,10 @@ STATE_NAMES = {"north carolina": "NC", "south carolina": "SC", "georgia": "GA", 
                "nevada": "NV", "utah": "UT", "california": "CA", "washington": "WA",
                "oregon": "OR", "delaware": "DE", "west virginia": "WV", "kansas": "KS",
                "nebraska": "NE", "iowa": "IA", "minnesota": "MN", "wisconsin": "WI",
-               "massachusetts": "MA", "connecticut": "CT", "new mexico": "NM", "idaho": "ID"}
+               "massachusetts": "MA", "connecticut": "CT", "new mexico": "NM", "idaho": "ID",
+               "montana": "MT", "wyoming": "WY", "north dakota": "ND", "south dakota": "SD",
+               "new hampshire": "NH", "vermont": "VT", "maine": "ME", "rhode island": "RI",
+               "hawaii": "HI", "alaska": "AK", "washington dc": "DC", "washington, d.c.": "DC"}
 US_CODES = set(STATE_NAMES.values())
 
 # Neighborhoods and nicknames -> the city people would search for.
@@ -105,6 +112,7 @@ def _build():
     county = defaultdict(Counter)       # (state, city key) -> Counter(county)
     zips_by_name = defaultdict(Counter)  # city key -> Counter(state) (how many ZIPs per state)
     zip_city = {}
+    zip_any = {}  # every US ZIP -> (state, city key)
     for z in zipcodes.list_all():
         st = z["state"]
         if st not in US_CODES or z.get("zip_code_type") == "MILITARY":
@@ -117,11 +125,17 @@ def _build():
                 county[(st, k)][(z.get("county") or "").replace(" County", "")] += 1 if i == 0 else 0.25
         if st in ("NC", "SC"):
             zip_city[z["zip_code"]] = (st, key(z["city"]))
+        zip_any[z["zip_code"]] = (st, key(z["city"]))
     city_county = {k: c.most_common(1)[0][0] for k, c in county.items()}
-    return city_county, zips_by_name, zip_city
+    return city_county, zips_by_name, zip_city, zip_any
 
 
-CITY_COUNTY, ZIPS_BY_NAME, ZIP_CITY = _build()
+CITY_COUNTY, ZIPS_BY_NAME, ZIP_CITY, ZIP_ANY = _build()
+
+
+def real_city(st, city_key):
+    """True if this is a postal city name in that state."""
+    return ZIPS_BY_NAME.get(ALIASES.get(city_key, city_key), Counter()).get(st, 0) > 0
 NC_NAMES = sorted({c for (s, c) in CITY_COUNTY if s == "NC"} | {a for a, c in ALIASES.items()
                    if ("NC", c) in CITY_COUNTY}, key=len, reverse=True)
 
@@ -139,7 +153,7 @@ def norm_state(s):
         return ""
     m = re.search(r"\b([A-Z]{2})\b", s)
     low = s.lower()
-    for name, code in STATE_NAMES.items():
+    for name, code in sorted(STATE_NAMES.items(), key=lambda kv: -len(kv[0])):
         if low.startswith(name):
             return code
     if m and m.group(1) in US_CODES:
@@ -223,13 +237,13 @@ class Placer:
         raw_loc, raw_st, extra = j.pop("_loc", ""), j.pop("_st", ""), j.pop("_extra", "")
         title = j["title"]
         st = norm_state(raw_st)
-        if st and st not in ("NC", "SC"):
-            return False
         city_txt, prop = split_location(raw_loc)
-        if st == "SC":  # only the Charlotte-area SC towns count
+        if st and st not in ("NC", "SC"):
+            return self.place_other(j, st, city_txt, prop, raw_loc, title, extra)
+        if st == "SC":  # Charlotte-area SC towns go through the NC steps (for the area filter); the rest are placed simply
             k = ALIASES.get(key(city_txt), key(city_txt))
             if ("SC", k) in CITY_COUNTY and CITY_COUNTY[("SC", k)] not in SC_CHARLOTTE_COUNTIES:
-                return False
+                return self.place_other(j, st, city_txt, prop, raw_loc, title, extra)
         if not prop and city_txt and not _nc_place("", key(city_txt)) and not re.search(r"\d", city_txt) \
                 and key(city_txt) not in ("corporate", "corporate office", "headquarters", "remote"):
             prop = city_txt  # the "city" is really a property name
@@ -298,10 +312,48 @@ class Placer:
                 return done(*p, "map lookup", guess=True)
         if st == "NC":  # NC for sure, town unknown: still show it under All of NC
             return done("NC", "", "", "state only")
-        if not st:
-            self.unplaced.append({"employer": j.get("employer"), "title": title, "location": raw_loc,
-                                  "url": j.get("url")})
+        if st == "SC":
+            return self.place_other(j, st, city_txt, prop, raw_loc, title, extra)
+        # Not NC. Look for any other state: a "City, ST" or a ZIP code in the text.
+        for t in texts:
+            for m in re.finditer(r"([A-Za-z][A-Za-z .'-]{1,30}?),\s*([A-Z]{2})\b(?:\s+\d{5})?", t or ""):
+                mst = m.group(2)
+                if mst not in US_CODES or mst == "NC":
+                    continue
+                words = key(m.group(1)).split()
+                for n in range(min(4, len(words)), 0, -1):
+                    c = " ".join(words[-n:])
+                    if real_city(mst, c):
+                        return self.place_other(j, mst, c, prop, raw_loc, title, extra, how="city, state in text")
+        for t in texts[:2]:
+            for z in re.findall(r"\b(\d{5})(?:-\d{4})?\b", t or ""):
+                if z in ZIP_ANY and ZIP_ANY[z][0] != "NC":
+                    zst, zk = ZIP_ANY[z]
+                    return self.place_other(j, zst, zk, prop, raw_loc, title, extra, how="zip")
+        self.unplaced.append({"employer": j.get("employer"), "title": title, "location": raw_loc,
+                              "url": j.get("url")})
         return False
+
+    def place_other(self, j, st, city_txt, prop, raw_loc, title, extra, how="city"):
+        """Jobs outside NC: keep the state, and the city when it's a real town there."""
+        k = ALIASES.get(key(city_txt), key(city_txt))
+        city, county = "", ""
+        if k and real_city(st, k):
+            city = display(k)
+            if (st, k) in CITY_COUNTY:
+                county = CITY_COUNTY[(st, k)]
+        else:
+            if city_txt and not prop and not re.search(r"\d", city_txt) and k not in (
+                    "corporate", "corporate office", "headquarters", "remote", "multiple locations"):
+                prop = city_txt
+            for z in re.findall(r"\b(\d{5})(?:-\d{4})?\b", f"{raw_loc} {extra}"):
+                if ZIP_ANY.get(z, ("",))[0] == st:
+                    city, how = display(ZIP_ANY[z][1]), "zip"
+                    break
+            else:
+                how = "state only"
+        j.update(state=st, city=city, county=county, property=j.get("property") or prop, placed_by=how)
+        return True
 
     def geocode(self, name, st):
         k = key(name)
@@ -339,7 +391,7 @@ def _osm_lookup(name):
     try:
         r = requests.get("https://nominatim.openstreetmap.org/search",
                          params={"q": name, "countrycodes": "us", "format": "jsonv2", "addressdetails": 1, "limit": 8},
-                         headers={"User-Agent": "nc-apartment-job-board/1.0 (github.com/entrywaync/TAA-Job-Board)"},
+                         headers={"User-Agent": "entryway-job-board/1.0"},
                          timeout=20)
         r.raise_for_status()
         out = []

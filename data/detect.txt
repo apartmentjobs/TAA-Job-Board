@@ -1,101 +1,43 @@
-=== Main Street Renewal
-url https://www.msrenewal.com/join-our-team
-status 200 final https://www.msrenewal.com/join-our-team len 75500
-  ats: https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers
-=== Fetch Package
-url https://www.fetchpackage.com/careers
-status 200 final https://www.fetchpackage.com/careers len 383139
-  link: https://fetchpackage.com/careers/
-=== RealPage
-url https://www.realpage.com/careers/
-status 200 final https://www.realpage.com/careers/ len 243842
-  ats: https://careers-international-realpagepms.icims.com/
-  ats: https://careers-international-realpagepms.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchLocation=13499--Manila%2C+Pasig
-  ats: https://careers-realpagepms.icims.com/jobs/search?hashed=-625856947
-  ats: https://employees-realpagepms.icims.com/jobs/search?hashed=-625856947
-=== SavATree
-url https://www.savatree.com/careers/
-status 200 final https://www.savatreecareers.com/ len 56275
-  link: https://www.savatreecareers.com/career-paths.html
-  link: https://www.savatreecareers.com/jobs/
-  link: https://www.savatreecareers.com/jobs/?remote=1
-  link: https://www.savatreecareers.com/jobs/?search_term=arborist&zipcode=&radius=25
-  link: https://www.savatreecareers.com/jobs/administrative-office-and-sales-support/
-  link: https://www.savatreecareers.com/jobs/cdl-drivers/
-  link: https://www.savatreecareers.com/jobs/consulting/
-  link: https://www.savatreecareers.com/jobs/corporate-hq/
-  link: https://www.savatreecareers.com/jobs/crane-operators/
-  link: https://www.savatreecareers.com/jobs/diesel-mechanics/
-  link: https://www.savatreecareers.com/jobs/finance-payroll-and-risk/
-  link: https://www.savatreecareers.com/jobs/general-managers-and-operation-managers/
-  link: https://www.savatreecareers.com/jobs/human-resources-talent-acquisition/
-  link: https://www.savatreecareers.com/jobs/lawn-care-and-landscaping/
-  link: https://www.savatreecareers.com/jobs/plant-health-care/
-=== Bartlett Tree Experts
-url https://www.bartlett.com/careers
-status 200 final https://www.bartlett.com/careers len 1398
-=== GDI
-url https://www.gdi.com/careers
-status 200 final https://gdi.com/join-us/ len 365310
-  link: https://gdi.com/career/housekeeping-attendant/
-  link: https://gdi.com/career/room-attendants-for-quebec-centre-ville/
-  link: https://gdi.com/career/room-attendants/
-  link: https://gdi.com/join-us/
-  link: https://gdi.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgdi.com%2Fjoin-us%2F
-  link: https://gdi.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgdi.com%2Fjoin-us%2F&#038;format=xml
-  link: https://recruiting.ultipro.ca/GDI5000GDFS/JobBoard/3afe5771-0bd0-401e-b3e7-55f7d6aad783/?q=&#038;o=postedDateDesc
-  link: https://recruiting.ultipro.ca/GDI5000GDFS/JobBoard/b2c47b9f-5e35-4296-a397-8ef4f9597822/?q=&#038;o=postedDateDesc
-=== SBM Management
-url https://sbmcorp.com/careers/
-ERROR HTTPSConnectionPool(host='sbmcorp.com', port=443): Max retries exceeded with url: /careers/ (Caused by NameResolutionError("HTTPSConnection(host='sbmcorp.com', port=443): Failed to resolve 'sbmcorp.co
-=== EMCOR Facilities
-url https://www.emcorfacilities.com/careers
-status 200 final https://emcorfacilities.com/careers len 34616
-  ats: https://careers-emcorgroup.icims.com/jobs/search?ss=1&amp;searchKeyword=%23efs
-=== Holiday Retirement
-url https://www.holidayseniorliving.com/careers
-status 200 final https://www.holidayseniorliving.com/error len 71277
-  link: https://atriacareers.com/careers/
+=== Healthcare Services Group
+url https://www.hcsgcorp.com/careers/
+status 200 final https://hcsgcareers.com/home len 35256
+  ats: https://internal-hcsgcorp.icims.com
+=== Securitas
+url https://www.securitasinc.com/careers/
+status 200 final https://www.securitasinc.com:443/career/ len 185912
+  ats: https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
+=== Aimbridge Hospitality
+url https://www.aimbridgehospitality.com/careers
+status 404 final https://www.aimbridgehospitality.com/careers len 888116
+=== Marsden Services
+url https://www.marsden.com/careers/
+status 200 final https://careers.marsden.com/ len 22623
+  link: https://careers.marsden.com/jobs/open-positions
+  link: https://careers.marsden.com/your-career-at-marsden
+  link: https://careers.marsden.com/
+  link: https://cdn.prod.website-files.com/6087649596387052f7cb5d06/css/marsden-careers.shared.a54fa8bb5.min.css
 === Kastle
-url https://careers.kastle.com/careers-home
-status 200 final https://careers.kastle.com/careers-home len 378160
-SIGNS: jibe
-  ats: https://careers-kastle.icims.com/connect
-  ats: https://careers-kastle.icims.com/jobs/login?loginOnly=1&mobile=false&width=1140&height=500&bga=true&needsRedirect=false&jan1offset=-420&jun1offset=-360
-  ats: https://internal-kastle.icims.com/jobs/login?loginOnly=1&redirect=&hashed=-435715493
-  ats: https://www.icims.com/legal/privacy-notice-website
-  ats: https://www.icims.com/legal/privacy-notice-website/
-  ats: https://{{client.display.name}}.jibeapply.com/
-=== Entrata
-url https://www.entrata.com/careers
-status 200 final https://www.entrata.com/careers len 325929
-  ats: https://jobs.lever.co/entrata
-=== Yardi
-url https://www.yardi.com/careers/
-status 403 final https://www.yardi.com/careers/ len 5333
-=== Rent Manager
-url https://www.rentmanager.com/careers/
-status 404 final https://www.rentmanager.com/careers/ len 145138
-  link: https://www.lcs.com/careers/
-=== Belfor USA
-url https://www.belfor.com/en/us/about-us/careers
-status 200 final https://www.belfor.com/us/en/careers/ len 182266
-  ats: https://myjobs.adp.com/belforusa/cx
-=== Mr. Handyman
-url https://www.mrhandyman.com/careers/
-status 200 final https://jobs.mrhandyman.com/ len 124879
-  ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome-6.2.1/css/solid.min.css
-  ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome/css/all.css
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-current-location.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-current-searches.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-filter.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-list-header.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-list-only.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-pagination.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-radius.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-sort-by.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.css
-=== Extra Space Storage
-url https://careers.extraspace.com/llms.txt
-status 200 final https://careers.extraspace.com/llms.txt len 2813
+url https://careers.kastle.com/api/jobs?page=1&limit=2
+status 200 final https://careers.kastle.com/api/jobs?page=1&limit=2 len 90389
+  ats: https://careers-kastle.icims.com/jobs/5753/login
+  ats: https://careers-kastle.icims.com/jobs/5850/login
+  ats: https://kastle.icims.com/icims2/servlet/icims2?module=AppInert&action=download&id=25269&hashed=-1200
+  ats: https://kastle.icims.com/icims2/servlet/icims2?module=AppInert&action=download&id=36933&hashed=766549494
+=== Public Storage
+url https://www.publicstoragejobs.com/search-jobs
+status 200 final https://www.publicstoragejobs.com/search-jobs len 949068
+  link: https://www.publicstoragejobs.com/#careers-overview
+  link: https://www.publicstoragejobs.com/favorite-jobs
+  link: https://www.publicstoragejobs.com/jobs/assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055
+  link: https://www.publicstoragejobs.com/jobs/assistant-general-counsel-consumer-location-frisco-tx-united-states-jobs-category-legal-744000166738760
+  link: https://www.publicstoragejobs.com/jobs/assistant-general-counsel-real-estate-location-frisco-tx-united-states-jobs-category-legal-744000166737914
+  link: https://www.publicstoragejobs.com/jobs/business-intelligence-lead-location-frisco-tx-united-states-jobs-category-analyst-744000166735208
+  link: https://www.publicstoragejobs.com/jobs/commercial-leasing-manager-location-smyrna-ga-united-states-jobs-category-general-business-744000167010104
+  link: https://www.publicstoragejobs.com/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129
+  link: https://www.publicstoragejobs.com/jobs/customer-care-finance-manager-location-frisco-tx-united-states-jobs-category-finance-744000166736229
+  link: https://www.publicstoragejobs.com/jobs/customer-journey-insights-analyst-location-frisco-tx-united-states-jobs-category-customer-service-744000166529439
+  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-aiea-hi-united-states-jobs-category-customer-service-744000166521110
+  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-allen-park-mi-united-states-jobs-category-customer-service-744000167011795
+  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-boynton-beach-fl-united-states-jobs-category-customer-service-744000166573319
+  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-brockton-ma-united-states-jobs-category-customer-service-744000166687209
+  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-brownsburg-in-united-states-jobs-category-customer-service-744000166987015

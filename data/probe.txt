@@ -1,78 +1,33 @@
+=== jibe https://careers.kastle.com/
+252 jobs in 2s; states: [('VA', 60), ('TX', 29), ('PA', 17), ('MI', 15), ('FL', 13), ('CA', 12), ('NC', 11), ('NY', 10), ('?', 9), ('GA', 9), ('IN', 9), ('MD', 8)]
+  Strategic Sales Development Representative | Falls Church | Virginia | https://careers.kastle.com/jobs/5753
+  Strategic Sales Development Representative | New York | New York | https://careers.kastle.com/jobs/5753
+  Strategic Sales Development Representative | Houston | Texas | https://careers.kastle.com/jobs/5753
+  Business Development Manager | New York | New York | https://careers.kastle.com/jobs/5850
+  Service Dispatcher | Falls Church | Virginia | https://careers.kastle.com/jobs/5917
+  Account Director | Houston | Texas | https://careers.kastle.com/jobs/4522
+  Account Director | Chicago | Illinois | https://careers.kastle.com/jobs/4522
+  Account Director | Falls Church | Virginia | https://careers.kastle.com/jobs/4522
 === paradox https://careers.kbs-services.com/jobs
-240 jobs in 31s; states: [('CA', 30), ('FL', 22), ('TN', 14), ('TX', 14), ('OH', 11), ('VA', 9), ('GA', 9), ('AZ', 8), ('PA', 8), ('MI', 8), ('MO', 7), ('NV', 7)]
+1070 jobs in 134s; states: [('CA', 122), ('TX', 73), ('FL', 69), ('PA', 50), ('IL', 45), ('GA', 43), ('VA', 42), ('MI', 39), ('TN', 38), ('MA', 38), ('CO', 35), ('MO', 34)]
+  Janitorial Crew Member | Columbia | SC | https://careers.kbs-services.com/janitorial-crew-member/job/P1-2461046-6
+  Floor Technician | Columbia | SC | https://careers.kbs-services.com/floor-technician/job/P1-2326627-3
+  Corrugate Warehouse Associate | Coppell | TX | https://careers.kbs-services.com/corrugate-warehouse-associate/job/P1-2252404-3
+  Janitorial Crew Lead | Clackamas | OR | https://careers.kbs-services.com/janitorial-crew-lead/job/P1-5644042-2
   Janitorial Crew Lead | Eugene | OR | https://careers.kbs-services.com/janitorial-crew-lead/job/P1-5644116-2
-  Corrugate Warehouse Associate | St. Peters | MO | https://careers.kbs-services.com/corrugate-warehouse-associate/job/P1-2252569-12
-  Janitorial Zone Manager | Las Vegas | NV | https://careers.kbs-services.com/janitorial-zone-manager/job/P1-4489977-1
-  Janitorial Zone Manager | Mesa | AZ | https://careers.kbs-services.com/janitorial-zone-manager/job/P1-7914624-1
-  Janitorial Porter | Los Angeles | CA | https://careers.kbs-services.com/janitorial-porter/job/P1-2469513-2
-  Zone Supervisor | Rowlett | TX | https://careers.kbs-services.com/zone-supervisor/job/P1-2283209-2
-  Bilingual Warehouse Janitorial Site Supervisor | Fargo | ND | https://careers.kbs-services.com/bilingual-warehouse-janitorial-site-supervisor/job/P1-5340500-3
-  Project Crew Member | Mount Pleasant | SC | https://careers.kbs-services.com/project-crew-member/job/P1-2430275-1
-=== icims https://securitycareers-aus.icims.com/
-  (stopped at 4 min)
-2061 jobs in 241s; states: [('CA', 307), ('TX', 164), ('NY', 147), ('FL', 139), ('PA', 113), ('OH', 112), ('NC', 104), ('VA', 83), ('IN', 79), ('SC', 74), ('IL', 66), ('GA', 51)]
-  Security Guard - Multiple Shifts | Waterloo | IA | https://securitycareers-aus.icims.com/jobs/1778732/security-guard---multiple-shifts/job
-  Security Officer Full Time Overnights | Libertyville | IL | https://securitycareers-aus.icims.com/jobs/1778731/security-officer-full-time-overnights/job
-  Security Guard Flex Schedule | Saint Louis | MO | https://securitycareers-aus.icims.com/jobs/1778717/security-guard-flex-schedule/job
-  Security Officer Unarmed Patrol | Pensacola | FL | https://securitycareers-aus.icims.com/jobs/1778705/security-officer-unarmed-patrol/job
-  Security Officer Downtown Miami | Miami | FL | https://securitycareers-aus.icims.com/jobs/1778704/security-officer-downtown-miami/job
-  Security Officer Access Screening | Englewood | CO | https://securitycareers-aus.icims.com/jobs/1774617/security-officer-access-screening/job
-  Security Officer Unarmed Patrol Risk Recognition | Milpitas | CA | https://securitycareers-aus.icims.com/jobs/1774612/security-officer-unarmed-patrol-risk-recognition/job
-  Security Officer Unarmed Patrol Ambassador PT | Washington | DC | https://securitycareers-aus.icims.com/jobs/1774611/security-officer-unarmed-patrol-ambassador-pt/job
-=== workday https://wash.wd5.myworkdayjobs.com/wash
-42 jobs in 170s; states: [('CA', 16), ('NY', 6), ('MI', 4), ('?', 4), ('TN', 4), ('TX', 2), ('IL', 2), ('WA', 2), ('FL', 1), ('KY', 1)]
-  Installation Technician | Detroit | MI | https://wash.wd5.myworkdayjobs.com/wash/job/US---MI---Detroit/Installation-Technician_R-2026-22
-  Production Technician | Canada - Toronto |  | https://wash.wd5.myworkdayjobs.com/wash/job/Canada---Toronto/Production-Technician_R-2026-258
-  WASH Pros Service Technician - San Jose | Hayward | CA | https://wash.wd5.myworkdayjobs.com/wash/job/US---CA---Hayward/WASH-Pros-Service-Technician---San-Jose_R-2026-3
-  WASH Pros Service Technician - San Jose | Hayward | CA | https://wash.wd5.myworkdayjobs.com/wash/job/US---CA---Hayward/WASH-Pros-Service-Technician---San-Jose_R-2026-3
-  WASH Pros - Service Technician | Miami | FL | https://wash.wd5.myworkdayjobs.com/wash/job/US---FL---Miami/WASH-Pros---Service-Technician_R-2026-387
-  Service Technician | Seattle | WA | https://wash.wd5.myworkdayjobs.com/wash/job/US---WA---Seattle/Service-Technician_R-2023-466
-  Customer Service Representative | Hicksville | NY | https://wash.wd5.myworkdayjobs.com/wash/job/US-NY---Hicksville/Customer-Service-Representative_R-2024-35
-  Service Technician | Hicksville Home Office | NY | https://wash.wd5.myworkdayjobs.com/wash/job/US-NY---Hicksville-Home-Office/Service-Technician_R-2023-312-1
-=== phenom https://jobs.us.sodexo.com/
-ERROR HTTPError: 404 Client Error: Not Found for url: https://jobs.us.sodexo.com/widgets
-=== raw https://www.atriacareers.com/careers/|icims.com/jobs
-status 200 final https://www.atriacareers.com/careers/ len 305785
-  application/ld\+json: 1 ['application/ld+json']
+  Project Supervisor | ROCHESTER HILLS | MI | https://careers.kbs-services.com/project-supervisor/job/P1-4154144-1
+  Janitorial Site Supervisor | Canton | MI | https://careers.kbs-services.com/janitorial-site-supervisor/job/P1-2806486-1
+  Project Supervisor | Independence | MO | https://careers.kbs-services.com/project-supervisor/job/P1-2423267-1
+=== raw https://www.publicstoragejobs.com/search-jobs|view_job
+status 200 final https://www.publicstoragejobs.com/search-jobs len 949068
+  application/ld\+json: 0 []
   /api/[a-z0-9/_-]+: 0 []
   "jobs?"\s*:: 0 []
-  /job[s]?/[A-Za-z0-9_-]{4,}: 1 ['/jobs/login']
-  href="[^"]*(?:job|career|apply)[^"]*": 46 ['href="/careers/"', 'href="https://supportcenter-atria.icims.com/jobs/login?loginOnly=1&#038;hashed=-435742461&#038;mobile=false&#038;width=1140&#038;height=500&#038;bga=true&#038;needsRedirect=false&#038;jan1offset=-300&#038;jun1offset=-240"', 'href="https://www.atriacareers.com"', 'href="https://www.atriacareers.com/benefits/"', 'href="https://www.atriacareers.com/blog/"', 'href="https://www.atriacareers.com/careers/"', 'href="https://www.atriacareers.com/careers/brand/atria-park"', 'href="https://www.atriacareers.com/careers/brand/atria-retirement-canada"']
+  /job[s]?/[A-Za-z0-9_-]{4,}: 100 ['/jobs/assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055', '/jobs/assistant-general-counsel-consumer-location-frisco-tx-united-states-jobs-category-legal-744000166738760', '/jobs/assistant-general-counsel-real-estate-location-frisco-tx-united-states-jobs-category-legal-744000166737914', '/jobs/business-intelligence-lead-location-frisco-tx-united-states-jobs-category-analyst-744000166735208', '/jobs/commercial-leasing-manager-location-smyrna-ga-united-states-jobs-category-general-business-744000167010104', '/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129', '/jobs/customer-care-finance-manager-location-frisco-tx-united-states-jobs-category-finance-744000166736229', '/jobs/customer-journey-insights-analyst-location-frisco-tx-united-states-jobs-category-customer-service-744000166529439']
+  href="[^"]*(?:job|career|apply)[^"]*": 104 ['href="/#careers-overview"', 'href="/favorite-jobs"', 'href="/jobs/assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055"', 'href="/jobs/assistant-general-counsel-consumer-location-frisco-tx-united-states-jobs-category-legal-744000166738760"', 'href="/jobs/assistant-general-counsel-real-estate-location-frisco-tx-united-states-jobs-category-legal-744000166737914"', 'href="/jobs/business-intelligence-lead-location-frisco-tx-united-states-jobs-category-analyst-744000166735208"', 'href="/jobs/commercial-leasing-manager-location-smyrna-ga-united-states-jobs-category-general-business-744000167010104"', 'href="/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129"']
 --- at marker
-em-type-post_type menu-item-object-page current_page_parent menu-item-2211"><a href="https://www.atriacareers.com/blog/">Stories</a></li>
-<li id="menu-item-27648" class="a-header-menu-hover menu-item menu-item-type-custom menu-item-object-custom menu-item-27648"><a href="https://supportcenter-atria.icims.com/jobs/login?loginOnly=1&#038;hashed=-435742461&#038;mobile=false&#038;width=1140&#038;height=500&#038;bga=true&#038;needsRedirect=false&#038;jan1offset=-300&#038;jun1offset=-240">Login</a></li>
-</ul>                <svg class="hamburger" viewBox="0 0 100 80">
-                  <rect width="100" height="15"></rect>
-                  <rect y="30" width="100" height="15"></rect>
-                  <rect y="60" width="100" height="15"></rect>
-                </svg>
-                <svg class="close-mob-menu" viewBox="0 0 329.26933 329">
-                    <path d="m194.800781 164.769531 128.210938-128.214843c8.34375-8.339844 8.34375-21.824219 0-30.164063-8.339844-8.339844-21.824219-8.339844-30.164063 0l-128.214844 128.214844-128.210937-128.214844c-8.34375-8.339844-21.824219-8.339844-30.164063 0-8.34375 8.339844-8.34375 21.824219 0 30.164063l128.210938 128.214843-128.210938 128.214844c-8.34375 8.339844-8.34375 21.824219 0 30.164063 4.15625 4.160156 9.621094 6.25 15.082032 6.25 5.460937 0 10.921875-2.089844 15.082031-6.25l128.210937-128.214844 128.214844 128.214844c4.160156 4.160156 9.621094 6.25 15.082032 6.25 5.460937 0 10.921874-2.089844 15.082031-6.25 8.34375-8.339844 8.34375-21.824219 0-30.164063zm0 0"/>
-                </svg>
-                <ul class="a-header-menu mobile-logo">
-                <li class="a-header-menu-hover mobile-logo menu-item-type-custom menu-item-object-custom menu-item">
-                    <a href="https://www.atriacareers.com" class="a-logo" aria-label="Logo" title="Logo">
-                        <img src="/wp-content/themes/atria/assets/img/logo.svg" alt="Atria Logo" width="180px" height="44px" loading="lazy">
-                    </a>
-                </li> 
-                </ul>
-            </div>
-        </div>
-    </div>
-</header>
-
-
-
-<form id="career-search" class="career-search" role="search" action="https://www.atriacareers.com/careers/" method="GET" >
-    
-    <div class="container">
-        <div class="row align-items-center justify-content-center">
-            <input type="hidden" name="search_filter" value="true">
-            <div class="col col-12 col-title">
-                <span>Search for a Career:</span>
-            </div>
-            <div class="col col-12 col-inputs">
-                <div class="row">
-                    <div class="col-12 col-md-4">
-                        <div class="search-wrapper search-wrapper--keywords" for="keywords">
-                            <input type="text" aria-label="keywor
+313 3c2.973 0 5.437 2.322 5.437 5.25c0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17a15.247 15.247 0 0 1-.383.219l-.022.012l-.007.004l-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"></path></svg></div></a></div></div><div class="margin-top-auto"><div class="button-group"><a data-action="view_job" data-wf-native-id-path="6d8719b3-442b-8128-b80c-965d0c015950_instance-0:6d8719b3-442b-8128-b80c-965d0c01597f_instance-0" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="6d8719b3-442b-8128-b80c-965d0c01597f" data-wf-cms-context="%5B%7B%22collectionId%22%3A%22682cc6fb0d48ec597513736b%22%2C%22itemId%22%3A%226b205ff9953ad7f2e57e9957%22%7D%5D" data-wf-component-context="%5B%7B%22componentId%22%3A%226d8719b3-442b-8128-b80c-965d0c015951%22%2C%22instanceId%22%3A%226d8719b3-442b-8128-b80c-965d0c015950%22%7D%5D" href="/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129" class="button w-inline-block"><div class="button-text">View Job</div></a></div></div></div></div></div></div><div role="listitem" class="collection-item w-dyn-item"><div class="w-embed"><input type="hidden" class="jetboost-list-item" value="operations-manager-i-third-party-location-frisco-tx-united-states-jobs-category-general-business-744000167034209" /></div><div class="job_item"><div class="job_content-wrapper"><div class="job_content_left"><div class="career19_top-wrapper"><div class="career19_title-wrapper"><div class="text-color-orange"><div class="heading-style-h4">Operations Manager I, Third Party</div></div><div class="job-info-tags-wrapper"><div class="tag-wrapper"><div class="tag"><div class="text-color-white"><div class="text-size-small">Third Party Management</div></div></div></div></div><div class="job-info-tags-wrapper"><div class="id_wrapper text-color-primary"><div class="text-size-small">Date Posted:</div><p class="text-size-small">2026-12-14</p></div></div></div></div><div class="align-content-left"><div class="margin-top margin-small div-block-3"><div class="career19_job-details-wrapper"><div class="career19_detail-wrapper"><div class="jobs_icon-wrapper"><div class="jobreq-icon is-location w-embed"><svg viewBox="0 0 385 513" xmlns="http://www.w3.org/2000/svg">
+<path d="M179.88 505.448C182.856 509.864 187.832 512.504 193.144 512.504C198.472 512.504 203.448 509.848 206.408 505.448L357.384 281.16C375.432 252.376 384.984 219.32 384.984 185.544C384.984 83.528 298.856 0.52002 192.984 0.52002C87.112 0.52002 0.983994 83.528 0.983994 185.544C0.983994 219.368 10.568 252.488 28.968 281.736L179.88 505.448ZM193 32.504C281.224 32.504 353 101.16 353 185.528C353 213.272 345.144 240.456 330.568 263.704L193.128 467.864L55.784 264.248C40.872 240.536 33 213.32 33 185.528C33 101.16 104.776 32.504 193 32.504Z" fill="curr
+--- at marker
+313 3c2.973 0 5.437 2.322 5.437 5.25c0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17a15.247 15.247 0 0 1-.383.219l-.022.012l-.007.004l-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"></path></svg></div></a></div></div><div class="margin-top-auto"><div class="button-group"><a data-action="view_job" data-wf-native-id-path="6d8719b3-442b-8128-b80c-965d0c015950_instance-1:6d8719b3-442b-8128-b80c-965d0c01597f_instance-1" data-wf-ao-click-engagement-tracking="true" data-wf-element-id="6d8719b3-442b-8128-b80c-965d0c01597f" data-wf-cms-context="%5B%7B%22collectionId%22%3A%22682cc6fb0d48ec597513736b%22%2C%22itemId%22%3A%226b205ff818bdd89259809f1a%22%7D%5D" data-wf-component-context="%5B%7B%22componentId%22%3A%226d8719b3-442b-8128-b80c-965d0c015951%22%2C%22instanceId%22%3A%226d8719b3-442b-8128-b80c-965d0c015950%22%7D%5D" href="/jobs/operations-manager-i-third-party-location-frisco-tx-united-states-jobs-category-general-business-744000167034209" class="button w-inline-block"><div class="button-text">View Job</div></a></div></div></div></div></div></div><div role="listitem" class="collection-item w-dyn-item"><div class="w-embed"><input type="hidden" class="jetboost-list-item" value="assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055" /></div><div class="job_item"><div class="job_content-wrapper"><div class="job_content_left"><div class="career19_top-wrapper"><div class="career19_title-wrapper"><div class="text-color-orange"><div class="heading-style-h4">Assistant Facilities Manager</div></div><div class="job-info-tags-wrapper"><div class="tag-wrapper"><div class="tag"><div class="text-color-white"><div class="text-size-small">Facilities</div></div></div></div></div><div class="job-info-tags-wrapper"><div class="id_wrapper text-color-primary"><div class="text-size-small">Date Posted:</div><p class="text-size-small">2026-12-14</p></div></div></div></div><div class="align-content-left"><div class="margin-top margin-small div-block-3"><div class="career19_job-details-wrapper"><div class="career19_detail-wrapper"><div class="jobs_icon-wrapper"><div class="jobreq-icon is-location w-embed"><svg viewBox="0 0 385 513" xmlns="http://www.w3.org/2000/svg">
+<path d="M179.88 505.448C182.856 509.864 187.832 512.504 193.144 512.504C198.472 512.504 203.448 509.848 206.408 505.448L357.384 281.16C375.432 252.376 384.984 219.32 384.984 185.544C384.984 83.528 298.856 0.52002 192.984 0.52002C87.112 0.52002 0.983994 83.528 0.983994 185.544C0.983994 219.368 10.568 252.488 28.968 281.736L179.88 505.448ZM193 32.504C281.224 32.504 353 101.16 353 185.528C353 213.272 345.144 240.456 330.568 263.704L193.128 467.864L55.784 264.248C40.872 240.536 33 213.32 33 185.528C33 101.16 104.776 32.504 193 32.504Z" fill="currentColor"

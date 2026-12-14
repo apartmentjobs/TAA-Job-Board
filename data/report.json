@@ -5,7 +5,7 @@
    "status": "ok",
    "jobs": 0,
    "all_jobs_seen": 19,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Alliance Residential Company",
@@ -19,7 +19,7 @@
    "status": "ok",
    "jobs": 4,
    "all_jobs_seen": 85,
-   "seconds": 7
+   "seconds": 9
   },
   {
    "employer": "Asset Living",
@@ -40,7 +40,7 @@
    "status": "ok",
    "jobs": 8,
    "all_jobs_seen": 282,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Bainbridge",
@@ -58,9 +58,10 @@
   },
   {
    "employer": "Bell Partners",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://bellpartnersinc.wd5.myworkdayjobs.com/wday/cxs/bellpartnersinc/Careers/jobs",
-   "jobs": 0,
-   "seconds": 314
+   "status": "ok",
+   "jobs": 36,
+   "all_jobs_seen": 43,
+   "seconds": 189
   },
   {
    "employer": "BGSF",
@@ -71,9 +72,10 @@
   },
   {
    "employer": "BH Management",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://pretiumenterpriseservices.wd1.myworkdayjobs.com/wday/cxs/pretiumenterpriseservices/livebhcareers/jobs",
-   "jobs": 0,
-   "seconds": 434
+   "status": "ok",
+   "jobs": 8,
+   "all_jobs_seen": 95,
+   "seconds": 453
   },
   {
    "employer": "Birge & Held",
@@ -84,9 +86,8 @@
   },
   {
    "employer": "BlueCore Residential",
-   "status": "ok",
-   "jobs": 4,
-   "all_jobs_seen": 5,
+   "status": "error: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/bluecoreresidential/jobs",
+   "jobs": 0,
    "seconds": 0
   },
   {
@@ -108,7 +109,7 @@
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 94,
-   "seconds": 6
+   "seconds": 8
   },
   {
    "employer": "Camden",
@@ -150,7 +151,7 @@
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 16,
-   "seconds": 4
+   "seconds": 5
   },
   {
    "employer": "Comstock",
@@ -178,7 +179,7 @@
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 4,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Cortland Partners",
@@ -206,14 +207,14 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 3,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "employer": "Dasmin REsidential",
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 28,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Dominium",
@@ -255,7 +256,7 @@
    "status": "ok",
    "jobs": 25,
    "all_jobs_seen": 57,
-   "seconds": 77
+   "seconds": 106
   },
   {
    "employer": "Fogelman Properties",
@@ -273,17 +274,16 @@
   },
   {
    "employer": "Gables Residential",
-   "status": "ok",
-   "jobs": 4,
-   "all_jobs_seen": 4,
-   "seconds": 61
+   "status": "error: 429 Client Error: Too Many Requests for url: https://gables.wd5.myworkdayjobs.com/wday/cxs/gables/Gables_Careers/jobs",
+   "jobs": 0,
+   "seconds": 201
   },
   {
    "employer": "Gallery Residential",
    "status": "ok",
    "jobs": 8,
    "all_jobs_seen": 78,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Gateway Management Company",
@@ -311,7 +311,7 @@
    "status": "ok",
    "jobs": 11,
    "all_jobs_seen": 12,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Harbor Group Management",
@@ -353,13 +353,13 @@
    "status": "ok",
    "jobs": 5,
    "all_jobs_seen": 57,
-   "seconds": 5
+   "seconds": 7
   },
   {
    "employer": "JPI",
    "status": "error: 429 Client Error: Too Many Requests for url: https://jpi.wd1.myworkdayjobs.com/wday/cxs/jpi/JPIcareers/jobs",
    "jobs": 0,
-   "seconds": 101
+   "seconds": 201
   },
   {
    "employer": "Kettler",
@@ -370,10 +370,9 @@
   },
   {
    "employer": "Lifestyle Communities",
-   "status": "ok",
-   "jobs": 6,
-   "all_jobs_seen": 20,
-   "seconds": 62
+   "status": "error: 429 Client Error: Too Many Requests for url: https://lifestylecommunities.wd1.myworkdayjobs.com/wday/cxs/lifestylecommunities/Lifestyle_Communities_Careers/jobs",
+   "jobs": 0,
+   "seconds": 201
   },
   {
    "employer": "Lion Real Estate Group",
@@ -384,15 +383,16 @@
   },
   {
    "employer": "LSA Management",
-   "status": "error: 503 Server Error: Service Unavailable for url: https://lsamgmt.isolvedhire.com/jobs/",
-   "jobs": 0,
-   "seconds": 120
+   "status": "ok",
+   "jobs": 28,
+   "all_jobs_seen": 30,
+   "seconds": 0
   },
   {
    "employer": "MAA",
-   "status": "error: 400 Client Error: Bad Request for url: https://maa.wd1.myworkdayjobs.com/wday/cxs/maa/MAA/jobs",
+   "status": "error: 429 Client Error: Too Many Requests for url: https://maa.wd1.myworkdayjobs.com/wday/cxs/maa/MAA/jobs",
    "jobs": 0,
-   "seconds": 23
+   "seconds": 201
   },
   {
    "employer": "MAXX Properties",
@@ -406,20 +406,21 @@
    "status": "ok",
    "jobs": 13,
    "all_jobs_seen": 50,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Mission Rock Residential",
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 62,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "ML Property Group",
-   "status": "error: 503 Server Error: Service Unavailable for url: https://mlpropgroup.isolvedhire.com/jobs/",
-   "jobs": 0,
-   "seconds": 117
+   "status": "ok",
+   "jobs": 10,
+   "all_jobs_seen": 12,
+   "seconds": 0
   },
   {
    "employer": "Monarch Investment & Management Group",
@@ -447,14 +448,14 @@
    "status": "ok",
    "jobs": 10,
    "all_jobs_seen": 32,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "NRP Group",
    "status": "ok",
-   "jobs": 18,
-   "all_jobs_seen": 36,
-   "seconds": 74
+   "jobs": 11,
+   "all_jobs_seen": 79,
+   "seconds": 386
   },
   {
    "employer": "Olympus Property Group",
@@ -465,10 +466,9 @@
   },
   {
    "employer": "Pedcor Homes Corporation",
-   "status": "ok",
+   "status": "error: HTTPSConnectionPool(host='workforcenow.adp.com', port=443): Read timed out. (read timeout=30)",
    "jobs": 0,
-   "all_jobs_seen": 7,
-   "seconds": 0
+   "seconds": 30
   },
   {
    "employer": "Pedcor Management Corp.",
@@ -482,7 +482,7 @@
    "status": "ok",
    "jobs": 18,
    "all_jobs_seen": 114,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "employer": "PRG Real Estate",
@@ -496,7 +496,7 @@
    "status": "ok",
    "jobs": 0,
    "all_jobs_seen": 11,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "RAM Partners",
@@ -507,10 +507,9 @@
   },
   {
    "employer": "RangeWater Real Estate",
-   "status": "ok",
-   "jobs": 23,
-   "all_jobs_seen": 30,
-   "seconds": 127
+   "status": "error: 429 Client Error: Too Many Requests for url: https://liverangewater.wd1.myworkdayjobs.com/wday/cxs/liverangewater/RangeWaterRealEstate/jobs",
+   "jobs": 0,
+   "seconds": 305
   },
   {
    "employer": "Rasa Floors",
@@ -545,7 +544,7 @@
    "status": "ok",
    "jobs": 8,
    "all_jobs_seen": 41,
-   "seconds": 5
+   "seconds": 7
   },
   {
    "employer": "Sentral",
@@ -557,16 +556,16 @@
   {
    "employer": "Sherwin-Williams",
    "status": "ok",
-   "jobs": 127,
-   "all_jobs_seen": 129,
-   "seconds": 3
+   "jobs": 111,
+   "all_jobs_seen": 113,
+   "seconds": 2
   },
   {
    "employer": "Simpson Housing (Simpson Property Group)",
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 1,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Southern Outdoor Restoration",
@@ -591,17 +590,16 @@
   },
   {
    "employer": "TRG Management Company",
-   "status": "ok",
-   "jobs": 3,
-   "all_jobs_seen": 3,
-   "seconds": 4
+   "status": "error: 429 Client Error: Too Many Requests for url: https://relatedgroup.wd503.myworkdayjobs.com/wday/cxs/relatedgroup/trgcareers/jobs",
+   "jobs": 0,
+   "seconds": 201
   },
   {
    "employer": "Tribridge Residential",
    "status": "ok",
    "jobs": 4,
    "all_jobs_seen": 10,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Tribute Companies",
@@ -622,7 +620,7 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 19,
-   "seconds": 2
+   "seconds": 0
   },
   {
    "employer": "Walton Communities",
@@ -643,7 +641,7 @@
    "status": "ok",
    "jobs": 4,
    "all_jobs_seen": 78,
-   "seconds": 6
+   "seconds": 7
   },
   {
    "employer": "Weinstein Properties",
@@ -677,15 +675,14 @@
    "employer": "Woda Cooper",
    "status": "ok",
    "jobs": 2,
-   "all_jobs_seen": 84,
-   "seconds": 6
+   "all_jobs_seen": 85,
+   "seconds": 7
   },
   {
    "employer": "ZRS Management",
-   "status": "ok",
-   "jobs": 3,
-   "all_jobs_seen": 144,
-   "seconds": 382
+   "status": "error: 429 Client Error: Too Many Requests for url: https://zrsmanagement.wd5.myworkdayjobs.com/wday/cxs/zrsmanagement/ZRS_Careers/jobs",
+   "jobs": 0,
+   "seconds": 101
   },
   {
    "employer": "(added by hand in manual_jobs.csv)",
@@ -699,6 +696,13 @@
    "title": "RV Positions Carolina Shores",
    "location": "Carolina Shores RV",
    "placed_in": "Carolina Shores",
+   "how": "city name inside location"
+  },
+  {
+   "employer": "Equity Residential",
+   "title": "Property Manager",
+   "location": "Emerald Isle RV Resort",
+   "placed_in": "Emerald Isle",
    "how": "city name inside location"
   }
  ],
@@ -836,10 +840,28 @@
    "url": "https://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?jid=737658&cid=7997&locvalue=3297"
   },
   {
+   "employer": "Bell Partners",
+   "title": "Leasing Consultant - Preston Ridge",
+   "location": "Preston Ridge",
+   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Preston-Ridge/Leasing-Consultant---Preston-Ridge_R17027"
+  },
+  {
+   "employer": "Bell Partners",
+   "title": "Leasing Consultant - Abode at Wendell Falls",
+   "location": "Wendell",
+   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Wendell/Leasing-Consultant---Abode-at-Wendell-Falls_R16971-1"
+  },
+  {
    "employer": "BGSF",
    "title": "Senior Property Manager",
    "location": "White River Junction",
    "url": "https://jobs.bgsf.com/JobBoard/JobDetails/533854"
+  },
+  {
+   "employer": "BGSF",
+   "title": "Apartment Maintenance Technician",
+   "location": "Juneau",
+   "url": "https://jobs.bgsf.com/JobBoard/JobDetails/531952"
   },
   {
    "employer": "BGSF",
@@ -848,10 +870,76 @@
    "url": "https://jobs.bgsf.com/JobBoard/JobDetails/532448"
   },
   {
-   "employer": "BGSF",
-   "title": "Apartment Maintenance Technician",
-   "location": "Juneau",
-   "url": "https://jobs.bgsf.com/JobBoard/JobDetails/531952"
+   "employer": "BH Management",
+   "title": "Service Manager - BTR",
+   "location": "Gilberts. IL",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Service-Manager_JR117682"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Leasing Consultant",
+   "location": "The Avant at Pembroke Pines Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Pembroke-Pines-FL/Leasing-Consultant_JR117580"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Community Manager - BTR",
+   "location": "Gilberts. IL",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Community-Manager---BTR_JR117680"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Regional Accounting Supervisor",
+   "location": "Remote - Open",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Remote---Open/Regional-Accounting-Supervisor_JR117483"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Regional Manager",
+   "location": "Remote - Arizona",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Remote---Arizona/Regional-Manager_JR117657"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Manager",
+   "location": "The Oasis at Pavilion Park Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Oasis-at-Pavilion-Park-Apartments-BH/Service-Manager_JR117632"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Underwriter - Multifamily Housing",
+   "location": "Des Moines, Iowa - BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Underwriter - Multifamily Housing",
+   "location": "New York",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Underwriter - Multifamily Housing",
+   "location": "Atlanta Executive Office",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Regional Manager",
+   "location": "Remote - Tennessee",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Remote---Tennessee/Regional-Manager_JR117553-1"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Technician I",
+   "location": "Oaks of Lewisville Apartments-BH",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Oaks-of-Lewisville-Apartments-BH/Service-Technician-I_JR116226"
+  },
+  {
+   "employer": "BH Management",
+   "title": "Service Manager - BTR",
+   "location": "2 Locations",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Moncks-Corner-SC/Service-Manager---BTR_JR117369"
   },
   {
    "employer": "Bozzuto",
@@ -1214,6 +1302,18 @@
    "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Construction-Intern---Summer-2027_R3750"
   },
   {
+   "employer": "NRP Group",
+   "title": "Project Manager - Multifamily Construction",
+   "location": "2 Locations",
+   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Bethesda-MD/Project-Manager---Multifamily-Construction_R4209-1"
+  },
+  {
+   "employer": "NRP Group",
+   "title": "Assistant Project Manager - Multifamily Construction",
+   "location": "2 Locations",
+   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Bethesda-MD/Assistant-Project-Manager---Multifamily-Construction_R4210"
+  },
+  {
    "employer": "RADCO",
    "title": "Floating Painter",
    "location": "Corporate",
@@ -1506,12 +1606,6 @@
    "title": "Cleaner (Fort Wainwright)",
    "location": "Fairbanks",
    "url": "https://jobs.dayforcehcm.com/en-US/winn/CANDIDATEPORTAL/jobs/69211"
-  },
-  {
-   "employer": "ZRS Management",
-   "title": "Maintenance Supervisor \u2013 Dual Site",
-   "location": "2 Locations",
-   "url": "https://zrsmanagement.wd5.myworkdayjobs.com/ZRS_Careers/job/Daytona-Beach-FL-32114/Dual-Site---Maintenance-Supervisor_R-108845"
   }
  ],
  "nc_city_unknown": [
@@ -1548,10 +1642,10 @@
  ],
  "debug": {
   "asset_living_requests": [
-   "https://olivia.paradox.ai/api/widget/init/xjcvxlvnuhdsprzwagcf?entry=static",
    "https://p.conversion.ai/api/v1/code-changes?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://p.conversion.ai/api/v1/bd?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://asset-jobs-api.onrender.com/jobs",
+   "https://olivia.paradox.ai/api/widget/init/xjcvxlvnuhdsprzwagcf?entry=static",
    "https://p.conversion.ai/api/v1/e/t",
    "https://api.paradox.ai/",
    "https://api.paradox.ai/api/v3/widget/xjcvxlvnuhdsprzwagcf/w/rules?widget_page_url=https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",

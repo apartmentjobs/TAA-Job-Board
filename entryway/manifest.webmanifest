@@ -1,7 +1,7 @@
 {
-  "name": "NC Apartment Jobs | Entryway NC",
-  "short_name": "NC Apt Jobs",
-  "description": "Open jobs at apartment communities across North Carolina, updated every day by Entryway North Carolina.",
+  "name": "Apartment Jobs | Entryway",
+  "short_name": "Entryway Jobs",
+  "description": "Open jobs at apartment communities and related companies across the U.S., updated every day by Entryway.",
   "id": "./",
   "start_url": "./?source=app",
   "scope": "./",

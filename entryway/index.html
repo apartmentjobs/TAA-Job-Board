@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>North Carolina Apartment Jobs | Entryway NC</title>
-<meta name="description" content="Open jobs at apartment communities across North Carolina: leasing, maintenance, grounds, porter and more. Updated every day by Entryway North Carolina.">
-<meta property="og:title" content="North Carolina Apartment Jobs | Entryway NC">
-<meta property="og:description" content="Open jobs at apartment communities across North Carolina, updated every day.">
+<title>Apartment Jobs | Entryway</title>
+<meta name="description" content="Open jobs at apartment communities and related companies across the U.S.: leasing, maintenance, grounds, porter and more. Updated every day by Entryway.">
+<meta property="og:title" content="Apartment Jobs | Entryway">
+<meta property="og:description" content="Open jobs at apartment communities and related companies across the U.S., updated every day.">
 <meta property="og:image" content="entryway-nc-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -292,7 +292,8 @@
     <label class="sr" for="q" data-t="searchLabel"></label>
     <input type="search" id="q" autocomplete="off">
     <div class="row">
-      <div><label class="field-label" for="area" data-t="areaLabel"></label><select id="area"></select></div>
+      <div><label class="field-label" for="state" data-t="stateLabel"></label><select id="state"></select></div>
+      <div id="areaBox"><label class="field-label" for="area" data-t="areaLabel"></label><select id="area"></select></div>
       <div><span class="field-label" id="cityLbl" data-t="cityLabel"></span><div class="ms" id="cityMs"></div></div>
       <div><span class="field-label" id="typeLbl" data-t="typeLabel"></span><div class="ms" id="typeMs"></div></div>
       <div>
@@ -342,13 +343,14 @@
 <script>
 const T = {
   en: {
-    title: "North Carolina Apartment Jobs",
-    tagline: "Open jobs at apartment communities across North Carolina, straight from each company's career page. Updated daily.",
+    title: "Apartment Jobs",
+    tagline: "Open jobs at apartment communities and related companies across the U.S., straight from each company's career page. Updated daily.",
     langBtn: "Español",
     linkEntryway: "entrywaytalent.org", linkPartners: "See Which Companies are Partners", linkApply: "Apply to Entryway", footApply: "Apply For Our Program >",
     guideTitle: "New to apartment jobs? Start here",
     searchLabel: "Search", searchPh: "Search jobs, companies or communities",
-    areaLabel: "Area", cityLabel: "City", typeLabel: "Job type", industryLabel: "Which jobs",
+    stateLabel: "State", allStates: "All states (slower)", loading: "Loading jobs…",
+    areaLabel: "Area (NC)", cityLabel: "City", typeLabel: "Job type", industryLabel: "Which jobs",
     areas: { nc: "All of NC", gclt: "Greater Charlotte", clt: "Charlotte", triad: "Greensboro / Winston-Salem", rdu: "Greater Raleigh (Triangle)" },
     anyCity: "Any city", anyType: "Any job type", noCity: "City not listed",
     citiesInArea: "In this area", citiesOther: "Other cities",
@@ -357,19 +359,19 @@ const T = {
              maint: "Maintenance", srmaint: "Sr. Maintenance", other: "Other" },
     industry: { apartment: "Apartment community jobs only", all: "Also show vendor & related jobs" },
     infoBtn: "What are vendor & related jobs?",
-    industryInfo: `<b>Vendor &amp; related jobs</b> are with companies that work for apartment communities: flooring, restoration, painting, supply, furniture rental and staffing companies.<br><br>These jobs <b>don't come with Entryway's housing benefits</b>, like rent discounts or help getting approved for a lease. They're a good fit if you can stay where you live now and mainly need a job.`,
+    industryInfo: `<b>Vendor &amp; related jobs</b> are with companies in industries close to apartments: heating and air, plumbing, pest control, landscaping, cleaning and facilities, valet trash and waste, laundry, self storage, single-family rental homes, hotels and senior living, plus flooring, restoration, painting, supply, furniture rental and staffing companies. We only show the hands-on, customer-facing and site jobs from these companies, not their office jobs.<br><br>These jobs <b>don't come with Entryway's housing benefits</b>, like rent discounts or help getting approved for a lease. They're a good fit if you can stay where you live now and mainly need a job.`,
     sortLabel: "Sort", newest: "Newest first", payFirst: "Jobs with pay first", az: "Job title A–Z",
     partnerOnly: "Entryway Partners only", entryOnly: "Good first job", payOnly: "Shows pay", newOnly: "New this week",
     moreFilters: "More filters", companyLabel: "Company", anyCompany: "Any company",
     jobsCount: n => `<b>${n.toLocaleString()}</b> ${n === 1 ? "job" : "jobs"} open`,
     partnerTag: "Entryway Partner*", partnerNote: "*Entryway Partner benefits subject to availability.",
-    similarTag: "Vendor job · no housing benefit",
+    similarTag: "Related job · no housing benefit",
     csv: "Download CSV",
     apply: "View & apply", newTag: "New", entryTag: "Good first job",
     today: "Posted today", yesterday: "Posted yesterday", daysAgo: n => `Posted ${n} days ago`, onDate: d => `Posted ${d}`,
-    empty: "No jobs match these filters right now.", clearAll: "Clear filters", widen: "Show all of NC",
+    empty: "No jobs match these filters right now.", clearAll: "Clear filters", widen: "Show all of NC", widenState: "Show all states",
     showMore: n => `Show ${n} more jobs`,
-    footer1: "Jobs are collected every day from apartment companies' own career pages. Always check the details on the company's page before you apply.",
+    footer1: "Jobs are collected every day from each company's own career page. Always check the details on the company's page before you apply.",
     updated: d => `Last updated ${d}.`,
     tabBoard: "Apartment jobs",
     tabTemp: "Need work now? Explore temp jobs →",
@@ -415,13 +417,14 @@ const T = {
       </ul>`
   },
   es: {
-    title: "Empleos en apartamentos de Carolina del Norte",
-    tagline: "Empleos en comunidades de apartamentos en todo Carolina del Norte, directo de la página de empleo de cada empresa. Se actualiza a diario.",
+    title: "Empleos en apartamentos",
+    tagline: "Empleos en comunidades de apartamentos y empresas relacionadas en todo Estados Unidos, directo de la página de empleo de cada empresa. Se actualiza a diario.",
     langBtn: "English",
     linkEntryway: "entrywaytalent.org", linkPartners: "Ver qué empresas son socias", linkApply: "Aplica a Entryway", footApply: "Aplica a nuestro programa >",
     guideTitle: "¿Nuevo en trabajos de apartamentos? Empieza aquí",
     searchLabel: "Buscar", searchPh: "Buscar empleos, empresas o comunidades",
-    areaLabel: "Zona", cityLabel: "Ciudad", typeLabel: "Tipo de empleo", industryLabel: "Qué empleos",
+    stateLabel: "Estado", allStates: "Todos los estados (más lento)", loading: "Cargando empleos…",
+    areaLabel: "Zona (NC)", cityLabel: "Ciudad", typeLabel: "Tipo de empleo", industryLabel: "Qué empleos",
     areas: { nc: "Todo Carolina del Norte", gclt: "Área de Charlotte", clt: "Charlotte", triad: "Greensboro / Winston-Salem", rdu: "Área de Raleigh (Triángulo)" },
     anyCity: "Cualquier ciudad", anyType: "Cualquier tipo de empleo", noCity: "Ciudad no indicada",
     citiesInArea: "En esta zona", citiesOther: "Otras ciudades",
@@ -430,19 +433,19 @@ const T = {
              maint: "Mantenimiento", srmaint: "Mantenimiento sénior", other: "Otros" },
     industry: { apartment: "Solo empleos en comunidades de apartamentos", all: "Incluir empleos con proveedores y relacionados" },
     infoBtn: "¿Qué son los empleos con proveedores?",
-    industryInfo: `<b>Los empleos con proveedores y relacionados</b> son con empresas que trabajan para comunidades de apartamentos: pisos, restauración, pintura, suministros, alquiler de muebles y agencias de empleo.<br><br>Estos empleos <b>no incluyen los beneficios de vivienda de Entryway</b>, como descuentos en la renta o ayuda para que aprueben un contrato de alquiler. Son una buena opción si puedes quedarte donde vives ahora y lo que más necesitas es un empleo.`,
+    industryInfo: `<b>Los empleos con proveedores y relacionados</b> son con empresas de industrias cercanas a los apartamentos: calefacción y aire acondicionado, plomería, control de plagas, jardinería, limpieza y mantenimiento de edificios, recolección de basura, lavanderías, almacenamiento (self storage), casas de alquiler, hoteles y residencias para personas mayores, además de pisos, restauración, pintura, suministros, alquiler de muebles y agencias de empleo. Solo mostramos los empleos prácticos, de atención al cliente y en sitio de estas empresas, no los de oficina.<br><br>Estos empleos <b>no incluyen los beneficios de vivienda de Entryway</b>, como descuentos en la renta o ayuda para que aprueben un contrato de alquiler. Son una buena opción si puedes quedarte donde vives ahora y lo que más necesitas es un empleo.`,
     sortLabel: "Ordenar", newest: "Más recientes primero", payFirst: "Con salario primero", az: "Puesto A–Z",
     partnerOnly: "Solo socios de Entryway", entryOnly: "Buen primer empleo", payOnly: "Muestra salario", newOnly: "Nuevos esta semana",
     moreFilters: "Más filtros", companyLabel: "Empresa", anyCompany: "Cualquier empresa",
     jobsCount: n => `<b>${n.toLocaleString("es")}</b> ${n === 1 ? "empleo disponible" : "empleos disponibles"}`,
     partnerTag: "Socio de Entryway*", partnerNote: "*Los beneficios de los socios de Entryway están sujetos a disponibilidad.",
-    similarTag: "Empleo con proveedor · sin beneficio de vivienda",
+    similarTag: "Empleo relacionado · sin beneficio de vivienda",
     csv: "Descargar CSV",
     apply: "Ver y aplicar", newTag: "Nuevo", entryTag: "Buen primer empleo",
     today: "Publicado hoy", yesterday: "Publicado ayer", daysAgo: n => `Publicado hace ${n} días`, onDate: d => `Publicado el ${d}`,
-    empty: "No hay empleos con estos filtros en este momento.", clearAll: "Borrar filtros", widen: "Ver todo Carolina del Norte",
+    empty: "No hay empleos con estos filtros en este momento.", clearAll: "Borrar filtros", widen: "Ver todo Carolina del Norte", widenState: "Ver todos los estados",
     showMore: n => `Ver ${n} empleos más`,
-    footer1: "Los empleos se recopilan todos los días de las páginas de empleo de cada empresa de apartamentos. Siempre revisa los detalles en la página de la empresa antes de aplicar.",
+    footer1: "Los empleos se recopilan todos los días de la página de empleo de cada empresa. Siempre revisa los detalles en la página de la empresa antes de aplicar.",
     updated: d => `Última actualización: ${d}.`,
     tabBoard: "Empleos en apartamentos",
     tabTemp: "¿Necesitas trabajo ya? Empleos temporales →",
@@ -489,7 +492,21 @@ const T = {
   }
 };
 
-// ---------- areas (by county, so every town lands in the right area) ----------
+// ---------- states ----------
+const STATE_NAMES = { AL:"Alabama", AK:"Alaska", AZ:"Arizona", AR:"Arkansas", CA:"California", CO:"Colorado", CT:"Connecticut",
+  DE:"Delaware", DC:"District of Columbia", FL:"Florida", GA:"Georgia", HI:"Hawaii", ID:"Idaho", IL:"Illinois", IN:"Indiana",
+  IA:"Iowa", KS:"Kansas", KY:"Kentucky", LA:"Louisiana", ME:"Maine", MD:"Maryland", MA:"Massachusetts", MI:"Michigan",
+  MN:"Minnesota", MS:"Mississippi", MO:"Missouri", MT:"Montana", NE:"Nebraska", NV:"Nevada", NH:"New Hampshire",
+  NJ:"New Jersey", NM:"New Mexico", NY:"New York", NC:"North Carolina", ND:"North Dakota", OH:"Ohio", OK:"Oklahoma",
+  OR:"Oregon", PA:"Pennsylvania", RI:"Rhode Island", SC:"South Carolina", SD:"South Dakota", TN:"Tennessee", TX:"Texas",
+  UT:"Utah", VT:"Vermont", VA:"Virginia", WA:"Washington", WV:"West Virginia", WI:"Wisconsin", WY:"Wyoming" };
+const ALL = "ALL";
+let INDEX = { states: {} };
+const LOADED = {}; // state code -> jobs
+let pickedState = "NC";
+try { pickedState = localStorage.getItem("state") || "NC"; } catch (e) {}
+
+// ---------- areas inside NC (by county, so every town lands in the right area) ----------
 const AREA_ORDER = ["nc", "gclt", "clt", "triad", "rdu"];
 const AREA_COUNTIES = {
   gclt: ["Mecklenburg", "Cabarrus", "Gaston", "Iredell", "Lincoln", "Rowan", "Union", "Anson", "Stanly", "York", "Lancaster"],
@@ -503,7 +520,7 @@ function areaOf(j) {
   return null;
 }
 function inArea(j, area) {
-  if (area === "nc") return true;
+  if (area === "nc" || pickedState !== "NC") return true;
   if (area === "clt") return j.city === "Charlotte";
   return j._area === area;
 }
@@ -546,7 +563,8 @@ const isEntry = j => ENTRY.test(j.title) && !NOT_ENTRY.test(j.title);
 
 function postedDate(j) {
   if (j.posted_at) return j.posted_at;
-  if (META.tracking_since && j.first_seen <= META.tracking_since) return null;
+  const since = (META.state_tracking_since || {})[j.state] || META.tracking_since;
+  if (since && j.first_seen <= since) return null;
   return j.first_seen;
 }
 const isNew = j => { const d = postedDate(j); return d && daysBetween(d) <= 7; };
@@ -620,6 +638,12 @@ function passes(j, skip) {
 }
 
 function buildMenus() {
+  const counts = INDEX.states || {};
+  const n = st => ($("industry").value === "all" ? counts[st]?.jobs : counts[st]?.apartment) || 0;
+  const codes = Object.keys(counts).filter(st => STATE_NAMES[st]).sort((a, b) => STATE_NAMES[a].localeCompare(STATE_NAMES[b]));
+  if (!codes.includes(pickedState) && pickedState !== ALL) codes.push(pickedState);
+  setOptions($("state"), [...codes.map(st => [st, `${STATE_NAMES[st] || st} (${n(st).toLocaleString()})`]), [ALL, t("allStates")]], pickedState);
+  $("areaBox").hidden = pickedState !== "NC";
   setOptions($("area"), AREA_ORDER.map(a => [a, t("areas")[a]]), $("area").value || "nc");
   setOptions($("industry"), [["apartment", t("industry").apartment], ["all", t("industry").all]], $("industry").value || "apartment");
   setOptions($("sort"), [["newest", t("newest")], ["pay", t("payFirst")], ["az", t("az")]], $("sort").value || "newest");
@@ -666,7 +690,7 @@ function filtered() {
 }
 
 function card(j) {
-  const where = [j.property, j.city ? (j.state && j.state !== "NC" ? `${j.city}, ${j.state}` : j.city) : t("noCity")].filter(Boolean).join(" · ");
+  const where = [j.property, j.city ? `${j.city}, ${j.state}` : `${t("noCity")} · ${STATE_NAMES[j.state] || j.state}`].filter(Boolean).join(" · ");
   const tags = [
     j._partner && `<span class="tag partner" title="${esc(t("partnerNote"))}">${t("partnerTag")}</span>`,
     isNew(j) && `<span class="tag new">${t("newTag")}</span>`,
@@ -691,10 +715,12 @@ function render() {
   const list = filtered();
   $("count").innerHTML = t("jobsCount")(list.length);
   if (!list.length) {
-    const widen = $("area").value !== "nc" ? `<button type="button" id="widen">${t("widen")}</button> ` : "";
+    const widen = pickedState === "NC" && $("area").value !== "nc" ? `<button type="button" id="widen">${t("widen")}</button> `
+      : pickedState !== ALL ? `<button type="button" id="widenState">${t("widenState")}</button> ` : "";
     $("list").innerHTML = `<div class="empty">${t("empty")}<br>${widen}<button type="button" id="clearAll">${t("clearAll")}</button></div>`;
     $("clearAll").onclick = clearFilters;
     if ($("widen")) $("widen").onclick = () => { $("area").value = "nc"; update(); };
+    if ($("widenState")) $("widenState").onclick = () => pickState(ALL);
   } else {
     $("list").innerHTML = list.slice(0, shown).map(card).join("");
   }
@@ -707,17 +733,17 @@ function update() { shown = PAGE; buildMenus(); render(); }
 
 // Download the jobs that match the current filters (for staff job scrubs).
 function downloadCSV() {
-  const areaName = j => j.city === "Charlotte" ? "Charlotte (Greater Charlotte)" : (j._area ? T.en.areas[j._area] : "");
+  const areaName = j => j.state !== "NC" ? "" : j.city === "Charlotte" ? "Charlotte (Greater Charlotte)" : (j._area ? T.en.areas[j._area] : "");
   const head = ["Job title", "Company", "Entryway partner", "Job type", "Property", "City", "State", "Area",
                 "Pay", "Posted", "Good first job", "Industry", "Link"];
   const rows = filtered().map(j => [j.title, j.employer, j._partner ? "Yes" : "", T.en.types[j._type], j.property || "",
-    j.city || "", j.state || "NC", areaName(j), j.pay_range || "", postedDate(j) || "", isEntry(j) ? "Yes" : "",
+    j.city || "", j.state || "", areaName(j), j.pay_range || "", postedDate(j) || "", isEntry(j) ? "Yes" : "",
     (j.industry || "apartment") === "apartment" ? "Apartment community" : "Vendor / related (no housing benefit)", j.url]);
   const cell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
   const csv = "\ufeff" + [head, ...rows].map(r => r.map(cell).join(",")).join("\r\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
-  a.download = `nc-apartment-jobs-${todayISO}.csv`;
+  a.download = `entryway-jobs-${pickedState === ALL ? "all-states" : pickedState}-${todayISO}.csv`;
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
@@ -731,7 +757,7 @@ function clearFilters() {
 
 function applyLang() {
   document.documentElement.lang = lang;
-  document.title = `${t("title")} | Entryway NC`;
+  document.title = `${t("title")} | Entryway`;
   document.querySelectorAll("[data-t]").forEach(el => el.textContent = t(el.dataset.t));
   $("guideBody").innerHTML = t("guide");
   $("industryInfo").innerHTML = t("industryInfo");
@@ -805,6 +831,7 @@ $("area").addEventListener("change", () => { // keep only picked cities that are
   [...MS.cityMs.sel].forEach(c => keep.has(c) || MS.cityMs.sel.delete(c));
 });
 ["area", "industry", "employer", "sort", "partnerOnly", "entryOnly", "payOnly", "newOnly"].forEach(id => $(id).addEventListener("change", update));
+$("state").addEventListener("change", () => pickState($("state").value));
 $("q").addEventListener("input", () => { shown = PAGE; render(); });
 $("showmore").onclick = () => { shown += PAGE; render(); };
 $("csv").onclick = downloadCSV;
@@ -815,14 +842,32 @@ $("industryInfoBtn").onclick = () => {
 
 applyLang();
 if (location.hash === "#temp") showTab("temp");
+// Jobs are saved one file per state, so the page only downloads the state you pick.
+const loadState = st => LOADED[st] ? Promise.resolve(LOADED[st])
+  : fetch(`../data/jobs/${st}.json`, { cache: "no-cache" }).then(r => r.ok ? r.json() : { jobs: [] })
+      .then(d => LOADED[st] = (d.jobs || []).map(j => ({ ...j, _type: jobType(j.title), _area: areaOf(j), _partner: isPartner(j.employer) })));
+let loadSeq = 0;
+function pickState(st) {
+  pickedState = st;
+  try { localStorage.setItem("state", st); } catch (e) {}
+  MS.cityMs.sel.clear(); $("employer").value = "";
+  const seq = ++loadSeq;
+  const codes = st === ALL ? Object.keys(INDEX.states || {}) : [st];
+  $("count").textContent = t("loading");
+  return Promise.all(codes.map(loadState)).then(lists => {
+    if (seq !== loadSeq) return;
+    JOBS = lists.flat();
+    update();
+  }).catch(() => { $("list").innerHTML = `<div class="empty">${t("loadErr")}</div>`; });
+}
 Promise.all([
-  fetch("../data/jobs.json", { cache: "no-cache" }).then(r => r.json()),
+  fetch("../data/jobs/index.json", { cache: "no-cache" }).then(r => r.json()),
   fetch("partners.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({ partners: [] })),
 ]).then(([d, p]) => {
   PARTNER_KEYS = new Set((p.partners || []).flatMap(nameKeys));
-  META = d;
-  JOBS = (d.jobs || []).map(j => ({ ...j, _type: jobType(j.title), _area: areaOf(j), _partner: isPartner(j.employer) }));
+  META = INDEX = d;
   applyLang();
+  return pickState(pickedState === ALL || (d.states || {})[pickedState] ? pickedState : "NC");
 }).catch(() => { $("list").innerHTML = `<div class="empty">${t("loadErr")}</div>`; });
 </script>
 </body>

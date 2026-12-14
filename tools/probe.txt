@@ -1,3 +1,2 @@
-jibe,https://careers.kastle.com/
-paradox,https://careers.kbs-services.com/jobs
-raw,https://www.publicstoragejobs.com/search-jobs|view_job
+webflow_jobs,https://www.publicstoragejobs.com/search-jobs
+raw,https://www.publicstoragejobs.com/search-jobs|_page=

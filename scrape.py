@@ -765,6 +765,34 @@ def paradox(url):
         time.sleep(1)
 
 
+def webflow_jobs(url):
+    """Job lists built as a Webflow collection whose links spell out the job, e.g. Public Storage:
+    /jobs/customer-service-self-storage-manager-location-aiea-hi-united-states-jobs-category-customer-service-744000166521110"""
+    u = urlparse(url)
+    base = f"https://{u.netloc}"
+    seen, page_url = set(), url
+    for _ in range(60):
+        html = call("GET", page_url, headers=HTML).text
+        new = 0
+        for href in dict.fromkeys(re.findall(r'href="(/jobs/[a-z0-9-]+)"', html)):
+            if href in seen:
+                continue
+            seen.add(href)
+            m = re.match(r"/jobs/(.+?)-location-(.+)-([a-z]{2})-united-states-jobs-category-.*?-?(\d{6,})$", href)
+            if not m:
+                continue
+            new += 1
+            title = " ".join(w.capitalize() for w in m.group(1).split("-"))
+            city = " ".join(w.capitalize() for w in m.group(2).split("-"))
+            yield job(title, base + href, city, m.group(3).upper())
+        nxt = re.search(r'href="(\?[A-Za-z0-9]+_page=\d+)"[^>]*(?:aria-label="Next|class="[^"]*w-pagination-next)', html) \
+            or re.search(r'class="[^"]*w-pagination-next[^"]*"[^>]*href="(\?[A-Za-z0-9]+_page=\d+)"', html)
+        if not new or not nxt:
+            break
+        page_url = url.split("?")[0] + nxt.group(1).replace("&amp;", "&")
+        time.sleep(1)
+
+
 # ---------- sites that only show jobs after their page runs JavaScript ----------
 # These open the page in a headless browser (Playwright), the same as a person would.
 
@@ -921,6 +949,7 @@ ADAPTERS = {
     "jobvite": jobvite, "mimg": mimg, "paycor": paycor, "jazzhr": jazzhr, "rippling": rippling,
     "oasis": oasis, "duda_gallery": duda_gallery, "oracle": oracle, "paycom": paycom,
     "asset_living": asset_living, "bgsf": bgsf, "lever": lever, "phenom": phenom, "paradox": paradox,
+    "webflow_jobs": webflow_jobs,
 }
 
 

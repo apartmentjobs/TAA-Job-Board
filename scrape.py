@@ -99,6 +99,26 @@ def strip_html(h, limit=4000):
     return re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", h or "")))[:limit]
 
 
+def us_loc(text):
+    """Pull (city, state code) out of location text like "Raleigh, NC", "Cincinnati, Ohio, USA",
+    "Milwaukee-Wisconsin-United States of America" or "CAM29: Site, 1 Main St, Landover, MD, 20785 USA"."""
+    from places import norm_state, US_CODES
+    text = text or ""
+    m = re.search(r"\bUSA?\s*-\s*([A-Z]{2})\s*-\s*([A-Za-z][A-Za-z .'-]*?)(?:\s+-\s+|$)", text)  # "Client Site - USA - FL - Tampa - ..."
+    if m and m.group(1) in US_CODES:
+        return m.group(2).strip(), m.group(1)
+    hits = [m for m in re.finditer(r"([A-Za-z][A-Za-z .'-]*?),\s*([A-Z]{2})\b(?:,?\s*\d{5}(?:-\d{4})?)?", text)
+            if m.group(2) in US_CODES]
+    if hits:
+        return hits[-1].group(1).strip(), hits[-1].group(2)
+    parts = [p.strip() for p in re.split(r"\s*[,|]\s*|\s+-\s+|(?<=[a-z])-(?=[A-Z])", text) if p.strip()]
+    for i, p in enumerate(parts):
+        st = norm_state(p) if len(p) > 2 and p.lower() not in ("usa", "us") else ""
+        if st and norm_state(p) and len(p.split()) <= 3 and i > 0:
+            return parts[i - 1], st
+    return None
+
+
 def fmt_pay(lo, hi, per=None):
     if not lo and not hi:
         return None
@@ -121,6 +141,18 @@ def greenhouse(url):
         # updated_at changes whenever a posting is edited, so only trust first_published
         yield job(j["title"], j["absolute_url"], loc if not st else city, st.strip(), j.get("first_published"),
                   extra=offices + " " + strip_html(j.get("content")))
+
+
+def posted_on(s):
+    """Workday's "Posted Today" / "Posted 3 Days Ago" -> a date."""
+    from datetime import timedelta
+    s = (s or "").lower()
+    if "today" in s:
+        return TODAY
+    if "yesterday" in s:
+        return (date.today() - timedelta(days=1)).isoformat()
+    m = re.search(r"(\d+)\+? days? ago", s)
+    return (date.today() - timedelta(days=int(m.group(1)))).isoformat() if m and "+" not in s else None
 
 
 def workday(url):
@@ -159,11 +191,17 @@ def workday(url):
         d = r.json()
         posts = d.get("jobPostings", [])
         for j in posts:
+            if not j.get("externalPath"):
+                continue
             loc = j.get("locationsText", "")  # e.g. "Raleigh, NC", "2 Locations" or just a property name
             link = f"https://{u.netloc}/{site}{j['externalPath']}"
             m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", loc)
             if m:
-                yield job(j["title"], link, m.group(1), m.group(2))
+                yield job(j["title"], link, m.group(1), m.group(2), posted_on(j.get("postedOn")))
+                continue
+            got = us_loc(loc) if not re.match(r"\d+ Locations", loc) else None
+            if got:
+                yield job(j["title"], link, got[0], got[1], posted_on(j.get("postedOn")), extra=loc)
                 continue
             # No "City, ST": open the posting to see every location and the text.
             try:
@@ -177,8 +215,8 @@ def workday(url):
             text = strip_html(info.get("jobDescription"))
             for l in locs:
                 m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", l)
-                yield job(j["title"], link, m.group(1) if m else l, m.group(2) if m else "",
-                          extra=text if len(locs) == 1 else "")
+                got = (m.group(1), m.group(2)) if m else us_loc(l) or (l, "")
+                yield job(j["title"], link, got[0], got[1], extra=text if len(locs) == 1 else "")
         offset += 20
         total = total or d.get("total", 0)  # Workday only reports the total on page 1
         if not posts or offset >= total or offset > 2000:
@@ -613,6 +651,100 @@ def oracle(url):
             break
 
 
+def lever(url):
+    """Lever boards: jobs.lever.co/<company>."""
+    acct = [p for p in urlparse(url).path.split("/") if p][0]
+    for j in call("GET", f"https://api.lever.co/v0/postings/{acct}", params={"mode": "json"}).json():
+        cats = j.get("categories") or {}
+        posted = datetime.fromtimestamp(j["createdAt"] / 1000, timezone.utc).date().isoformat() if j.get("createdAt") else None
+        for loc in cats.get("allLocations") or [cats.get("location") or ""]:
+            got = us_loc(loc) or (loc, "")
+            yield job(j.get("text"), j.get("hostedUrl"), got[0], got[1], posted)
+
+
+def phenom(url):
+    """Phenom career sites (e.g. jobs.republicservices.com/us/en). Reads its search widget, United States only."""
+    r = call("GET", url, headers=HTML)
+    u = urlparse(r.url)
+    base = f"https://{u.netloc}"
+    parts = [p for p in u.path.split("/") if p][:2]
+    country, lang_ = parts if len(parts) == 2 and len(parts[1]) == 2 else ("us", "en")
+    lp = f"/{country}/{lang_}"
+    html = r.text
+    csrf = (re.search(r'"csrfToken"\s*:\s*"([^"]+)"', html) or [None, ""])[1]
+    headers = {"Content-Type": "application/json", "Origin": base, "Referer": r.url}
+    if csrf:
+        headers["x-csrf-token"] = csrf
+
+    def page(frm, picked):
+        body = {"lang": f"{lang_}_{country}", "deviceType": "desktop", "country": country, "pageName": "search-results",
+                "ddoKey": "refineSearch", "sortBy": "", "subsearch": "", "from": frm, "jobs": True, "counts": True,
+                "all_fields": ["country", "state", "city", "category"], "size": 100, "clearAll": False,
+                "jdsource": "facets", "isSliderEnable": False, "pageId": "page20", "siteType": "external",
+                "keywords": "", "global": True, "selected_fields": picked, "locationData": {}}
+        d = call("POST", f"{base}/widgets", json=body, headers=headers).json().get("refineSearch") or {}
+        return (d.get("data") or {}).get("jobs") or [], d.get("totalHits") or 0
+
+    picked = {}
+    for name in ("United States of America", "United States", "USA"):
+        jobs_, total = page(0, {"country": [name]})
+        if jobs_:
+            picked = {"country": [name]}
+            break
+    else:
+        jobs_, total = page(0, {})
+    frm = 0
+    while jobs_ and frm < 6000:
+        for j in jobs_:
+            jid = j.get("jobId") or j.get("reqId") or j.get("jobSeqNo")
+            link = f"{base}{lp}/job/{jid}" if jid else j.get("applyUrl")
+            locs = j.get("multi_location") or []
+            if len(locs) <= 1:
+                yield job(j.get("title"), link, j.get("city") or "", j.get("state") or "", j.get("postedDate"),
+                          extra=f"{j.get('location') or ''} {j.get('postalCode') or ''}")
+            else:
+                for loc in locs:
+                    got = us_loc(str(loc)) or (str(loc).split(",")[0], "")
+                    yield job(j.get("title"), link, got[0], got[1], j.get("postedDate"))
+        frm += len(jobs_)
+        if frm >= total:
+            break
+        time.sleep(1)
+        jobs_, total = page(frm, picked)
+
+
+def paradox(url):
+    """Paradox career sites (careers.<company>.com/jobs), which put each page of jobs in window.__PRELOAD_STATE__."""
+    u = urlparse(url)
+    base = f"https://{u.netloc}"
+    seen = set()
+    for pg in range(1, 120):
+        html = call("GET", f"{base}/jobs", headers=HTML, params={"page": pg} if pg > 1 else None).text
+        m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*(\{.*?\});?\s*</script>", html, re.S)
+        if not m:
+            break
+        data = json.loads(m.group(1)).get("jobSearch") or {}
+        hrefs = dict((ref, href) for href, ref in re.findall(r'href="(/[^"]*/job/([A-Za-z0-9-]+))"', html))
+        new = 0
+        for j in data.get("jobs") or []:
+            ref = j.get("reference") or j.get("uniqueID")
+            if ref in seen:
+                continue
+            seen.add(ref)
+            new += 1
+            slug = re.sub(r"[^a-z0-9]+", "-", (j.get("title") or "").lower()).strip("-")
+            link = base + hrefs.get(ref, f"/{slug}/job/{ref}")
+            for loc in j.get("locations") or [{}]:
+                if (loc.get("countryAbbr") or "US") != "US":
+                    continue
+                yield job(j.get("title"), link, loc.get("city") or "", loc.get("stateAbbr") or loc.get("state") or "",
+                          (j.get("postedDate") or j.get("datePosted") or "")[:10] or None,
+                          extra=f"{loc.get('locationName') or ''} {loc.get('zipCode') or ''}")
+        if not new or len(seen) >= (data.get("totalJob") or 0):
+            break
+        time.sleep(1)
+
+
 # ---------- sites that only show jobs after their page runs JavaScript ----------
 # These open the page in a headless browser (Playwright), the same as a person would.
 
@@ -768,7 +900,7 @@ ADAPTERS = {
     "dayforce": dayforce, "hirebridge": hirebridge, "jibe": jibe, "isolvedhire": isolvedhire,
     "jobvite": jobvite, "mimg": mimg, "paycor": paycor, "jazzhr": jazzhr, "rippling": rippling,
     "oasis": oasis, "duda_gallery": duda_gallery, "oracle": oracle, "paycom": paycom,
-    "asset_living": asset_living, "bgsf": bgsf,
+    "asset_living": asset_living, "bgsf": bgsf, "lever": lever, "phenom": phenom, "paradox": paradox,
 }
 
 

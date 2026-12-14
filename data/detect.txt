@@ -1,129 +1,101 @@
-=== Sunrise Senior Living
-url https://careers.sunriseseniorliving.com/
-status 200 final https://careers.sunriseseniorliving.com/us-ca/talentcommunity/signup len 337318
+=== Main Street Renewal
+url https://www.msrenewal.com/join-our-team
+status 200 final https://www.msrenewal.com/join-our-team len 75500
+  ats: https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers
+=== Fetch Package
+url https://www.fetchpackage.com/careers
+status 200 final https://www.fetchpackage.com/careers len 383139
+  link: https://fetchpackage.com/careers/
+=== RealPage
+url https://www.realpage.com/careers/
+status 200 final https://www.realpage.com/careers/ len 243842
+  ats: https://careers-international-realpagepms.icims.com/
+  ats: https://careers-international-realpagepms.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchLocation=13499--Manila%2C+Pasig
+  ats: https://careers-realpagepms.icims.com/jobs/search?hashed=-625856947
+  ats: https://employees-realpagepms.icims.com/jobs/search?hashed=-625856947
+=== SavATree
+url https://www.savatree.com/careers/
+status 200 final https://www.savatreecareers.com/ len 56275
+  link: https://www.savatreecareers.com/career-paths.html
+  link: https://www.savatreecareers.com/jobs/
+  link: https://www.savatreecareers.com/jobs/?remote=1
+  link: https://www.savatreecareers.com/jobs/?search_term=arborist&zipcode=&radius=25
+  link: https://www.savatreecareers.com/jobs/administrative-office-and-sales-support/
+  link: https://www.savatreecareers.com/jobs/cdl-drivers/
+  link: https://www.savatreecareers.com/jobs/consulting/
+  link: https://www.savatreecareers.com/jobs/corporate-hq/
+  link: https://www.savatreecareers.com/jobs/crane-operators/
+  link: https://www.savatreecareers.com/jobs/diesel-mechanics/
+  link: https://www.savatreecareers.com/jobs/finance-payroll-and-risk/
+  link: https://www.savatreecareers.com/jobs/general-managers-and-operation-managers/
+  link: https://www.savatreecareers.com/jobs/human-resources-talent-acquisition/
+  link: https://www.savatreecareers.com/jobs/lawn-care-and-landscaping/
+  link: https://www.savatreecareers.com/jobs/plant-health-care/
+=== Bartlett Tree Experts
+url https://www.bartlett.com/careers
+status 200 final https://www.bartlett.com/careers len 1398
+=== GDI
+url https://www.gdi.com/careers
+status 200 final https://gdi.com/join-us/ len 365310
+  link: https://gdi.com/career/housekeeping-attendant/
+  link: https://gdi.com/career/room-attendants-for-quebec-centre-ville/
+  link: https://gdi.com/career/room-attendants/
+  link: https://gdi.com/join-us/
+  link: https://gdi.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgdi.com%2Fjoin-us%2F
+  link: https://gdi.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgdi.com%2Fjoin-us%2F&#038;format=xml
+  link: https://recruiting.ultipro.ca/GDI5000GDFS/JobBoard/3afe5771-0bd0-401e-b3e7-55f7d6aad783/?q=&#038;o=postedDateDesc
+  link: https://recruiting.ultipro.ca/GDI5000GDFS/JobBoard/b2c47b9f-5e35-4296-a397-8ef4f9597822/?q=&#038;o=postedDateDesc
+=== SBM Management
+url https://sbmcorp.com/careers/
+ERROR HTTPSConnectionPool(host='sbmcorp.com', port=443): Max retries exceeded with url: /careers/ (Caused by NameResolutionError("HTTPSConnection(host='sbmcorp.com', port=443): Failed to resolve 'sbmcorp.co
+=== EMCOR Facilities
+url https://www.emcorfacilities.com/careers
+status 200 final https://emcorfacilities.com/careers len 34616
+  ats: https://careers-emcorgroup.icims.com/jobs/search?ss=1&amp;searchKeyword=%23efs
+=== Holiday Retirement
+url https://www.holidayseniorliving.com/careers
+status 200 final https://www.holidayseniorliving.com/error len 71277
+  link: https://atriacareers.com/careers/
+=== Kastle
+url https://careers.kastle.com/careers-home
+status 200 final https://careers.kastle.com/careers-home len 378160
 SIGNS: jibe
-SIGNS: /api/jobs
+  ats: https://careers-kastle.icims.com/connect
+  ats: https://careers-kastle.icims.com/jobs/login?loginOnly=1&mobile=false&width=1140&height=500&bga=true&needsRedirect=false&jan1offset=-420&jun1offset=-360
+  ats: https://internal-kastle.icims.com/jobs/login?loginOnly=1&redirect=&hashed=-435715493
   ats: https://www.icims.com/legal/privacy-notice-website
   ats: https://www.icims.com/legal/privacy-notice-website/
   ats: https://{{client.display.name}}.jibeapply.com/
-=== Atria Senior Living
-url https://www.atriaseniorliving.com/careers/
-status 200 final https://www.atriaseniorliving.com/error len 77719
-  link: https://atriacareers.com/careers/
-=== Extended Stay America
-url https://www.esa.com/careers
-status 403 final https://www.esa.com/careers len 767
-=== Waste Connections
-url https://www.wasteconnections.com/join-our-team/
-status 404 final https://www.wasteconnections.com/join-our-team len 10442
-=== Main Street Renewal
-url https://www.msrenewal.com/careers
-status 404 final https://www.msrenewal.com/careers len 38509
-  link: https://www.msrenewal.com/join-our-team
-=== Pye-Barker Fire & Safety
-url https://pyebarkerfs.com/careers/
-status 403 final https://pyebarkerfs.com/careers/ len 239
-=== Asplundh
-url https://asplundh.com/job-opportunities/
-status 200 final https://asplundh.com/job-opportunities/ len 256400
-  ats: https://careers-epsii.icims.com/jobs/search?hashed=-435627296&#038;mobile=false&#038;width=1152&#038;height=500&#038;bga=true&#038;needsRedirect=false&#038;jan1offset=-300&#038;jun1offset=-240
-  ats: https://careers-nassusa-epsii.icims.com/jobs/search?hashed=-435627296&#038;mobile=false&#038;width=1152&#038;height=500&#038;bga=true&#038;needsRedirect=false&#038;jan1offset=-300&#038;jun1offset=-240
-  ats: https://eps-careers-epsii.icims.com/jobs/search?hashed=-435627296&#038;mobile=false&#038;width=1152&#038;height=500&#038;bga=true&#038;needsRedirect=false&#038;jan1offset=-300&#038;jun1offset=-240
-=== Mister Sparky
-url https://www.mistersparky.com/careers/
-status 404 final https://www.mistersparky.com/careers/ len 398507
-  ats: https://mister-sparky-careers.careerplug.com
-=== Service Experts
-url https://careers.serviceexperts.com/
-ERROR HTTPSConnectionPool(host='careers.serviceexperts.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.serviceexperts.com', port=443): Failed 
-=== Cintas
-url https://careers.cintas.com/
-status 200 final https://careers.cintas.com/ len 145510
-  ats: https://career4.successfactors.com
-  ats: https://performancemanager4.successfactors.com/doc/custom/cintasP2/EVerify_-_poster_-_english.pdf
-  ats: https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js
-  ats: https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js
-=== Sodexo
-url https://jobs.us.sodexo.com/
-status 200 final https://jobs.us.sodexo.com/ len 219858
-  ats: https://cdn.sites.paradox.ai/common-libraries/focus-trap/focus-trap.umd.js
-  ats: https://cdn.sites.paradox.ai/common-libraries/focus-trap/tabbable.umd.js
-  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/CustomEase.min.js
-  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/ScrollTrigger.min.js
-  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/gsap.min.js
-  ats: https://cdn.sites.paradox.ai/common-libraries/jquery/jquery-3.7.1.min.js
-  ats: https://cdn.sites.paradox.ai/common-libraries/magnific-popup/magnific-popup.css
-  ats: https://cdn.sites.sodexo.paradox.ai/sodexo-prod-careersites/63532af707/jobs-current-location.bundle.js
-  ats: https://cdn.sites.sodexo.paradox.ai/sodexo-prod-careersites/63532af707/jobs-current-searches.bundle.js
-  ats: https://cdn.sites.sodexo.paradox.ai/sodexo-prod-careersites/63532af707/jobs-filter.bundle.js
-  ats: https://cdn.sites.sodexo.paradox.ai/sodexo-prod-careersites/63532af707/jobs-list-header.bundle.js
-  ats: https://cdn.sites.sodexo.paradox.ai/sodexo-prod-careersites/63532af707/jobs-list-only.bundle.js
-=== Compass Group
-url https://compassgroupcareers.com/
-status 200 final https://careers.compass-usa.com len 128197
-  ats: https://career8.successfactors.com/career?career_company=CGNA&lang=en_US&company=CGNA&site=&loginFlowRequired=true&_s.crb=oRIKMna7ittmbPh3Cmu1kWcFafA%3d
+=== Entrata
+url https://www.entrata.com/careers
+status 200 final https://www.entrata.com/careers len 325929
+  ats: https://jobs.lever.co/entrata
+=== Yardi
+url https://www.yardi.com/careers/
+status 403 final https://www.yardi.com/careers/ len 5333
+=== Rent Manager
+url https://www.rentmanager.com/careers/
+status 404 final https://www.rentmanager.com/careers/ len 145138
+  link: https://www.lcs.com/careers/
+=== Belfor USA
+url https://www.belfor.com/en/us/about-us/careers
+status 200 final https://www.belfor.com/us/en/careers/ len 182266
+  ats: https://myjobs.adp.com/belforusa/cx
+=== Mr. Handyman
+url https://www.mrhandyman.com/careers/
+status 200 final https://jobs.mrhandyman.com/ len 124879
+  ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome-6.2.1/css/solid.min.css
   ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome/css/all.css
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-current-location.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-current-searches.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-filter.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-list-header.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-list-only.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-pagination.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-radius.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-sort-by.bundle.js
   ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.bundle.js
   ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.css
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/search-box.bundle.js
-  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/vendors.bundle.js
-  ats: https://olivia.paradox.ai
-  ats: https://olivia.paradox.ai/co/CompassGroupUSA/GlobalTalentCommunity
-  ats: https://olivia.paradox.ai/co/CompassGroupUSA/UpcomingEvent
-  ats: https://performancemanager8.successfactors.com/sf/careers/jobsearch?bplte_company=CGNA&_s.crb=cTZhK4QvWir71GhrjL7FZFwPekZHaso3qo7E0NDgID0%253d
-=== Kastle
-url https://www.kastle.com/careers/
-status 200 final https://www.kastle.com/ len 225682
-  link: https://careers.kastle.com/careers-home
-=== Allied Universal
-url https://jobs.aus.com/
-status 200 final https://jobs.aus.com/ len 161724
-SIGNS: phenom
-SIGNS: radancy
-  ats: https://internalcareers-aus.icims.com/jobs/login?loginOnly=1&redirect=login&hashed
-  ats: https://jobs-search-analytics.prod.use1.radancy.net
-  ats: https://securitycareers-aus.icims.com/jobs/login?mobile=false&width=1100&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300
-=== Coinmach
-url https://www.cscsw.jobs/
-status 200 final https://www.cscsw.jobs/ len 527353
-SIGNS: jibe
-  ats: https://www.icims.com/legal/privacy-notice-website
-  ats: https://www.icims.com/legal/privacy-notice-website/
-  ats: https://{{client.display.name}}.jibeapply.com/
-=== Ryder
-url https://ryder.com/careers
-status 200 final https://www.ryder.com/en-us/careers len 600288
-  ats: https://ryder.wd5.myworkdayjobs.com/RyderCareers
-  ats: https://ryder.wd5.myworkdayjobs.com/RyderCareers?jobFamilyGroup=4029a12ca752016b0f1881345f79c100
-  ats: https://ryder.wd5.myworkdayjobs.com/en-US/RyderCareers?jobFamilyGroup=4029a12ca75201201adcce345f79d500
-  ats: https://ryder.wd5.myworkdayjobs.com/en-US/RyderCareers?jobFamilyGroup=4029a12ca7520144f0d3d7345f79d700
-  ats: https://ryder.wd5.myworkdayjobs.com/en-US/RyderCareers?jobFamilyGroup=4029a12ca75201c419c5ae345f79cd00
-  ats: https://warehouse-ryder.icims.com/
-  ats: https://warehouse-ryder.icims.com/jobs/intro?hashed=-435769460&amp;mobile=false&amp;width=940&amp;height=500&amp;bga=true&amp;needsRedirect=false&amp;jan1offset=-300&amp;jun1offset=-240
-=== Home Depot
-url https://careers.homedepot.com/
-status 200 final https://careers.homedepot.com/ len 1571107
-  ats: https://homedepot.wd5.myworkdayjobs.com/CareerDepot/login
-  ats: https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25526&amp;siteid=5032
-=== Mynd Property Management
-url https://www.mynd.co/careers
-status 200 final https://www.roofstock.com len 318690
-  link: https://www.roofstock.com/careers
-  link: https://www.roofstock.com/institutional/dispositions
-=== Pathlight
-url https://www.pathlightmgt.com/careers
-status 200 final https://triconhomes.com/welcome-pathlight/ len 212517
-  link: https://triconhomes.com/careers/
-=== Belfor
-url https://www.belfor.com/en/us/belfor-careers
-status 404 final https://www.belfor.com/en/us/belfor-careers len 90473
-=== Servpro
-url https://www.servpro.com/careers
-status 200 final https://www.servpro.com/careers len 248636
-  link: https://www.servpro.com/careers
-  link: https://www.servpro.com/careers/franchise
-  link: https://www.servpro.com/careers/headquarters
-  link: https://www.servpro.com/careers
-  link: https://www.servpro.com/careers/franchise/jobs
-  link: https://www.servpro.com/careers/headquarters/
-  link: https://www.servpro.com/careers/headquarters/jobs
+=== Extra Space Storage
+url https://careers.extraspace.com/llms.txt
+status 200 final https://careers.extraspace.com/llms.txt len 2813

@@ -1,0 +1,404 @@
+=== Valet Living
+url https://www.valetliving.com/careers
+status 200 final https://careers.valetliving.com/ len 102319
+  link: https://careers.valetliving.com/career-areas/
+  link: https://careers.valetliving.com/job-search/
+  link: https://careers.valetliving.com/
+=== Trash Butler
+url https://trashbutler.com/careers/
+status 200 final https://trashbutler.com/careers len 41682
+  link: https://trashbutler.com/careers#job-postings
+  link: https://trashbutler.com/careers
+=== CSC ServiceWorks
+url https://www.cscsw.com/careers/
+status 200 final https://www.cscsw.com/careers/ len 29535
+  link: https://cscsw.jobs/?utm_campaign=www.cscsw.com&#038;vs=2893&#038;utm_medium=Other&#038;utm_source=www.cscsw.com-DE
+  link: https://www.cscsw.com/careers/
+  link: https://www.cscsw.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cscsw.com%2Fcareers%2F
+  link: https://www.cscsw.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cscsw.com%2Fcareers%2F&#038;format=xml
+=== SmartRent
+url https://smartrent.com/careers/
+status 200 final https://smartrent.com/careers/ len 362744
+  link: https://smartrent.com/careers/
+  link: https://smartrent.com/careers/apply/
+  link: https://smartrent.com/careers/apply/general-and-administrative/
+  link: https://smartrent.com/careers/apply/operations/
+  link: https://smartrent.com/careers/apply/sales-and-marketing/
+  link: https://smartrent.com/careers/apply/technology-and-development/
+=== Conservice
+url https://www.conservice.com/careers
+status 200 final https://www.conservice.com/about-us/careers/ len 530684
+  ats: https://myjobs.adp.com/conservicecareers/
+  ats: https://myjobs.adp.com/conservicecareers/cx
+=== BELFOR Property Restoration
+url https://www.belfor.com/en/us/careers
+status 404 final https://www.belfor.com/en/us/careers len 90473
+=== BluSky Restoration
+url https://goblusky.com/careers/
+status 200 final https://www.goblusky.com/careers/ len 106803
+  ats: https://myjobs.adp.com/bluskycareers/cx
+=== HD Supply
+url https://careers.hdsupply.com/
+ERROR HTTPSConnectionPool(host='careers.hdsupply.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.hdsupply.com', port=443): Failed to resolve '
+=== Ferguson
+url https://careers.ferguson.com/
+ERROR HTTPSConnectionPool(host='careers.ferguson.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.ferguson.com', port=443): Failed to resolve '
+=== Interior Logic Group
+url https://interiorlogicgroup.com/careers/
+status 404 final https://interiorlogicgroup.com/careers/ len 284583
+=== Invitation Homes
+url https://careers.invitationhomes.com/
+status 200 final https://careers.invitationhomes.com/ len 94576
+  ats: https://cdn.sites.paradox.ai
+  ats: https://cdn.sites.paradox.ai/media-public/4316/9df04daa-8d2b-11f0-9579-0affcad7d88b/image/17859333443985374ih-hero-640.webp
+  ats: https://cdn.sites.paradox.ai/media-public/4316/9df04daa-8d2b-11f0-9579-0affcad7d88b/image/178593334443352ih-hero-960.webp
+  ats: https://cdn.sites.paradox.ai/media-public/4316/9df04daa-8d2b-11f0-9579-0affcad7d88b/image/1785933344462867ih-hero-1232.webp
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.css
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/search-box.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/vendors.bundle.js
+  ats: https://invitationhomes.wd503.myworkdayjobs.com/en-US/INVH/introduceYourself
+  ats: https://olivia.paradox.ai
+  ats: https://olivia.paradox.ai/co/InvitationHomes/UpcomingEvent
+=== American Homes 4 Rent
+url https://www.amh.com/careers
+status 200 final https://www.amh.com/careers len 122584
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026mode=location\u0026selectedCategoriesFacet=300000002480094
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480064
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480067
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480070
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480073
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480079
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480082
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480085
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480088
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000002480091
+  ats: https://ejpe.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions?lastSelectedFacet=CATEGORIES\u0026selectedCategoriesFacet=300000006537657
+=== Progress Residential
+url https://progressresidential.com/careers
+ERROR ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+=== Tricon Residential
+url https://triconresidential.com/careers/
+status 200 final https://triconhomes.com/careers/ len 317038
+  ats: https://tricon.wd3.myworkdayjobs.com/en-US/tricon/introduceYourself
+  ats: https://tricon.wd3.myworkdayjobs.com/tricon
+=== FirstService Residential
+url https://www.fsresidential.com/careers
+status 200 final https://www.fsresidential.com/careers/ len 149191
+  link: https://www.fsresidential.com/careers
+  link: https://www.fsresidential.com/careers/
+  link: https://www.fsresidential.com/careers/about-us/
+  link: https://www.fsresidential.com/careers/social-responsibility-and-sustainability/
+  link: https://www.fsresidential.com/careers/social-responsibility-and-sustainability/a-great-company-for-women/
+  link: https://careers.fsresidential.com/
+  link: https://careers.fsresidential.com/pages/benefits
+  link: https://careers.fsresidential.com/pages/career-development
+  link: https://careers.fsresidential.com/search/jobs?cfm3[]=Accounting%20and%20Finance&amp;cfm3[]=Business%20Development&amp;cfm3[]=Client%20Relations&amp;cfm3[]=Energy&amp;cfm3[]=Executive%20Management&amp;
+  link: https://careers.fsresidential.com/search/jobs?cfm3[]=Administrative%20Support&amp;cfm3[]=Property%20Support&amp;ns_pagename=front-desk
+  link: https://careers.fsresidential.com/search/jobs?cfm3[]=Construction&amp;cfm3[]=Facilities%20and%20Maintenance&amp;ns_pagename=facilities
+  link: https://careers.fsresidential.com/search/jobs?cfm3[]=Customer%20Care&amp;ns_pagename=customer-care
+  link: https://careers.fsresidential.com/search/jobs?cfm3[]=Property%20Management&amp;cfm3[]=Lifestyle%20Support&amp;cfm3[]=Operations&amp;ns_pagename=property-management
+  link: https://fsresidential.com/corporate/news-and-articles/articles/firstservice-residential-best-workplaces-for-women?utm_id=CMP-10648-V2C1P&utm_campaign=24%20Corp%20Q4%20-%20Best%20Workplaces%20for%20Wom
+  link: https://www.fsresidential.com/careers/
+=== Associa
+url https://www.associaonline.com/careers
+status 404 final https://www.associaonline.com/careers len 74813
+  link: http://careers.associaonline.com
+  link: http://careers.associaonline.com/
+  link: https://careers.associaonline.com/
+=== ABM Industries
+url https://careers.abm.com/
+ERROR HTTPSConnectionPool(host='careers.abm.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.abm.com', port=443): Failed to resolve 'careers.ab
+=== Cushman & Wakefield
+url https://careers.cushmanwakefield.com/
+status 200 final https://careers.cushmanwakefield.com/en/ len 99267
+  ats: https://cw.wd1.myworkdayjobs.com/External/login
+=== JLL
+url https://careers.jll.com/
+ERROR HTTPSConnectionPool(host='careers.jll.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.jll.com', port=443): Failed to resolve 'careers.jl
+=== CBRE
+url https://careers.cbre.com/
+status 202 final https://careers.cbre.com/ len 1999
+=== BrightView Landscapes
+url https://www.brightview.com/careers
+status 403 final https://www.brightviewcareers.com len 5296
+=== Yellowstone Landscape
+url https://www.yellowstonelandscape.com/careers
+status 200 final https://www.yellowstonelandscape.com/careers len 36067
+  ats: https://olivia.paradox.ai/co/YellowstoneLandscape1/Jobs
+=== Davey Tree
+url https://www.davey.com/careers/
+status 200 final https://www.davey.com/careers/ len 255552
+  link: https://www.davey.com/about/careers/
+  link: https://www.davey.com/about/careers/life-at-davey/
+  link: https://jobs.davey.com
+  link: https://jobs.davey.com/
+  link: https://www.davey.com/about/careers/
+=== Rollins (Orkin)
+url https://careers.rollins.com/
+status 200 final https://careers.rollins.com/rollins/ len 830711
+SIGNS: jibe
+  ats: https://bughouse-rollins.icims.com/jobs
+  ats: https://www.icims.com/legal/privacy-notice-website
+  ats: https://www.icims.com/legal/privacy-notice-website/
+  ats: https://{{client.display.name}}.jibeapply.com/
+=== Terminix
+url https://www.terminix.com/careers/
+status 403 final https://www.terminix.com/careers/ len 5316
+=== Arrow Exterminators
+url https://www.arrowexterminators.com/careers
+status 404 final https://www.arrowexterminators.com/careers len 447118
+  link: https://www.arrowexterminators.com/why-arrow/careers
+=== Service Experts
+url https://www.serviceexperts.com/careers
+status 403 final https://www.serviceexperts.com/careers len 5461
+=== ARS Rescue Rooter
+url https://www.ars.com/careers
+status 200 final https://www.ars.com/careers len 63382
+  ats: https://careers-ars.icims.com/
+  ats: https://careers-ars.icims.com/jobs/intro
+  ats: https://careers-ars.icims.com/jobs/search?hashed=-626005008
+  ats: https://careers-ars.icims.com/jobs/search?ss=1&amp;hashed=-626005008
+=== Roto-Rooter
+url https://www.rotorooter.com/careers/
+status 200 final https://www.rotorooter.com/careers/ len 247342
+  link: https://www.rotorooter.com/careers/
+  link: https://www.rotorooter.com/careers/all-about-plumbers/
+  link: https://www.rotorooter.com/careers/benefits/
+  link: https://www.rotorooter.com/careers/csr-dispatcher/
+  link: https://www.rotorooter.com/careers/excavation/
+  link: https://www.rotorooter.com/careers/sales-and-management/
+  link: https://www.rotorooter.com/careers/service-tech/
+  link: https://www.rotorooter.com/careers/veterans/
+  link: https://www.rotorooter.com/careers/water-damage-cleanup/
+  link: https://www.rotorooter.com/careers/why-work-for-roto-rooter/
+  link: https://www.rotorooter.com/careers/
+=== Wrench Group
+url https://www.wrenchgroup.com/careers
+status 200 final https://www.wrenchgroup.com/careers len 16213
+  ats: https://careers-wrenchgroup.icims.com/
+  ats: https://careers-wrenchgroup.icims.com/jobs/search?ss=1&#x26;searchRelation=keyword_all
+=== Trane Technologies
+url https://careers.tranetechnologies.com/
+status 200 final https://careers.tranetechnologies.com/global/en/home len 195331
+SIGNS: phenom
+  ats: https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png
+  ats: https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/uex/V1/apply-utils.umd.min.js
+  ats: https://cdn.phenompeople.com/CareerConnectResources
+  ats: https://cdn.phenompeople.com/CareerConnectResources/CANVUS/canvas/icons/system-icons-1792587920521.svg
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/canvas/assets/css/default/canvas-site-custom-styles-1793835261362.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/canvas/common/canvas-global-branding1788433603478.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/canvas/default/common/fontfaces/fontface-1774979949302.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/canvas/dstenantcss/main1759928263002.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/canvas/icons/default/custom-icons-1774979946954.svg
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/en_global/desktop/assets/images/favicon.ico
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/en_global/desktop/assets/images/h/apple-touch-icon.png
+  ats: https://cdn.phenompeople.com/CareerConnectResources/TRTEGLOBAL/en_global/desktop/assets/images/l/apple-touch-icon-precomposed.png
+=== Carrier
+url https://careers.carrier.com/
+status 400 final https://careers.carrier.com/ len 673
+=== Johnson Controls
+url https://jobs.johnsoncontrols.com/
+status 200 final https://jobs.johnsoncontrols.com/ len 117357
+  ats: https://jci.wd5.myworkdayjobs.com/en-US/JCI
+  ats: https://jci.wd5.myworkdayjobs.com/en-US/JCI/login
+  ats: https://olivia.paradox.ai
+=== Otis Elevator
+url https://jobs.otis.com/
+ERROR HTTPSConnectionPool(host='jobs.otis.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='jobs.otis.com', port=443): Failed to resolve 'jobs.otis.com'
+=== TK Elevator
+url https://www.tkelevator.com/us-en/careers/
+status 200 final https://www.tkelevator.com/global-en/404.html len 132668
+  link: https://career.tkelevator.com/
+=== Kellermeyer Bergensons Services
+url https://www.kbs-services.com/careers/
+status 200 final https://careers.kbs-services.com/ len 187490
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-auto-scroll.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-autoplay.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/focus-trap/focus-trap.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/focus-trap/tabbable.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome/css/all.css
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/CustomEase.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/ScrollTrigger.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/gsap.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/jquery/jquery-3.7.1.min.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-current-location.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/jobs-current-searches.bundle.js
+=== Cintas
+url https://careers.cintas.com/
+status 200 final https://careers.cintas.com/ len 145510
+  ats: https://career4.successfactors.com
+  ats: https://performancemanager4.successfactors.com/doc/custom/cintasP2/EVerify_-_poster_-_english.pdf
+  ats: https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js
+  ats: https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js
+=== Waste Management
+url https://careers.wm.com/
+status 200 final https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers len 5189
+  ats: https://emcm.fa.us2.oraclecloud.com:443
+=== Republic Services
+url https://jobs.republicservices.com/
+status 200 final https://jobs.republicservices.com/us/en len 150349
+SIGNS: phenom
+  ats: https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png
+  ats: https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js
+  ats: https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/uex/V1/apply-utils.umd.min.js
+  ats: https://cdn.phenompeople.com/CareerConnectResources
+  ats: https://cdn.phenompeople.com/CareerConnectResources/CANVUS/canvas/icons/system-icons-1792587920521.svg
+  ats: https://cdn.phenompeople.com/CareerConnectResources/ROURSAUS/canvas/common/canvas-global-branding1790793024198.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/ROURSAUS/canvas/common/fontfaces/fontface-1790169014016.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/ROURSAUS/canvas/dstenantcss/main1790169010740.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/ROURSAUS/en_us/desktop/assets/images/favicon.ico
+  ats: https://cdn.phenompeople.com/CareerConnectResources/ROURSAUS/en_us/desktop/assets/images/h/apple-touch-icon.png
+  ats: https://cdn.phenompeople.com/CareerConnectResources/ROURSAUS/en_us/desktop/assets/images/l/apple-touch-icon-precomposed.png
+  ats: https://cdn.phenompeople.com/CareerConnectResources/ROURSAUS/en_us/desktop/assets/images/l/apple-touch-icon.png
+=== GFL Environmental
+url https://gflenv.com/careers/
+status 403 final https://gflenv.com/careers/ len 2023
+=== Ecolab
+url https://jobs.ecolab.com/
+status 200 final https://jobs.ecolab.com/global/en len 209026
+SIGNS: phenom
+  ats: https://assets.phenompeople.com
+  ats: https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png
+  ats: https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/video_play.png
+  ats: https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js
+  ats: https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/uex/V1/apply-utils.umd.min.js
+  ats: https://cdn.phenompeople.com
+  ats: https://cdn.phenompeople.com/CareerConnectResources
+  ats: https://cdn.phenompeople.com/CareerConnectResources/CANVUS/canvas/icons/system-icons-1789032934566.svg
+  ats: https://cdn.phenompeople.com/CareerConnectResources/EIYEIEUS/canvas/common/canvas-global-branding1789574309765.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/EIYEIEUS/canvas/common/fontfaces/fontface-1788776486302.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/EIYEIEUS/canvas/dstenantcss/main1789045665437.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/EIYEIEUS/en_global/external/desktop/assets/images/h/apple-touch-icon.png?v=1700227372237
+=== Extra Space Storage
+url https://careers.extraspace.com/
+status 200 final https://careers.extraspace.com/ len 334696
+  link: https://careers.extraspace.com/call-center-careers
+  link: https://careers.extraspace.com/corporate-headquarters-careers
+  link: https://careers.extraspace.com/district-manager-careers
+  link: https://careers.extraspace.com/early-careers
+  link: https://careers.extraspace.com/search-jobs
+  link: https://careers.extraspace.com/store-operations-careers
+  link: https://careers.extraspace.com
+  link: https://careers.extraspace.com/api/mcp/jobs?tool=search_jobs
+  link: https://careers.extraspace.com/llms.txt
+  link: https://careers.extraspace.com/sitemap.xml
+=== Public Storage
+url https://www.publicstorage.com/careers
+status 404 final https://www.publicstorage.com/on/demandware.store/Sites-publicstorage-Site/default/Page-Show?cid=careers len 190909
+  link: https://www.publicstoragejobs.com/
+=== CubeSmart
+url https://careers.cubesmart.com/
+status 200 final https://careers.cubesmart.com/careers-home len 599828
+SIGNS: jibe
+  ats: http://cubesmart.lvh.me:3000&quot;,&quot;qa&quot;:&quot;https://cubesmart.qa.jibeapply.com&quot;,&quot;staging&quot;:&quot;https://cubesmart.staging.jibeapply.com&quot;,&quot;prod&quot;:&quot;https://cubesmart.jibeapply.
+  ats: https://cubesmart.staging.jibeapply.com/auth/1/login
+  ats: https://www.icims.com/legal/privacy-notice-website
+  ats: https://www.icims.com/legal/privacy-notice-website/
+  ats: https://www.icims.com/legal/privacy-notice-website/?_sp=9487a799-fe2f-48b4-ae63-5f188e334951.1614306953094&_jsqid=undefined
+  ats: https://{{client.display.name}}.jibeapply.com/
+=== U-Haul
+url https://jobs.uhaul.com/
+status 200 final https://jobs.uhaul.com/ len 26181
+  ats: https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/login
+  ats: https://uhaul.wd1.myworkdayjobs.com/fr-CA/UhaulJobs
+=== Marriott
+url https://careers.marriott.com/
+status 200 final https://careers.marriott.com/ len 613561
+  ats: https://cdn.sites.paradox.ai
+  ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome-4.7.0/css/font-awesome.min.css
+  ats: https://cdn.sites.paradox.ai/media-public/7527/9def682b-8d2b-11f0-9579-0affcad7d88b/document/17906258328687031marriottaccessibility26.pdf
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/main.css
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/search-box.bundle.js
+  ats: https://cdn.sites.paradox.ai/paradox-prod-careersites/c28c2b9ed7/vendors.bundle.js
+  ats: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/my-profile/sign-in
+  ats: https://olivia.paradox.ai
+  ats: https://paradox.ai
+=== Hilton
+url https://jobs.hilton.com/
+status 200 final https://jobs.hilton.com/ len 1403079
+  ats: https://efet.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&amp;action=ICE_JOB_SEARCH_RESP
+  ats: https://efet.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING\u0026action=ICE_JOB_SEARCH_RESP
+  ats: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
+  ats: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+  ats: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/join-talent-community
+  ats: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/my-profile/sign-in
+=== Brookdale Senior Living
+url https://careers.brookdale.com/
+status 200 final http://careers.brookdale.com/en.html len 132067
+  ats: https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
+=== SP Plus
+url https://www.spplus.com/careers/
+status 200 final https://www.spplus.com/careers/ len 582103
+  link: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.spplus.com%2Fcareers%2F&#038;t=Careers
+  link: https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fwww.spplus.com%2Fcareers%2F&#038;title=Careers&#038;summary=SP%2B%20Careers%20Together%2C%20our%20team%20creates%20the%20moments%20that%20matter
+  link: https://www.spplus.com/careers/
+  link: https://www.spplus.com/es/careers/
+  link: https://www.spplus.com/fr/careers/
+  link: https://www.spplus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.spplus.com%2Fcareers%2F
+  link: https://www.spplus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.spplus.com%2Fcareers%2F&#038;format=xml
+  link: https://x.com/intent/tweet?text=Careers&#038;url=https%3A%2F%2Fwww.spplus.com%2Fcareers%2F
+=== Comfort Systems USA
+url https://comfortsystemsusa.com/careers/
+ERROR ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+=== Lennox
+url https://careers.lennox.com/
+ERROR HTTPSConnectionPool(host='careers.lennox.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.lennox.com', port=443): Failed to resolve 'care
+=== Frontdoor
+url https://www.frontdoorhome.com/careers
+status 404 final https://www.frontdoorhome.com/careers len 8551
+  link: https://frontdoor.jobs
+=== Harvard Maintenance
+url https://www.harvardmaintenance.com/careers
+status 200 final https://www.harvardmaintenance.com/careers len 28024
+=== Pritchard Industries
+url https://www.pritchardindustries.com/careers/
+status 200 final https://www.pritchardindustries.com/careers/ len 288839
+  ats: https://recruiting.ultipro.com/PRI1016PRTCH/JobBoard/20ef60ef-4b79-4d37-9876-8dbf1bedf2ff/?q=&#038;o=postedDateDesc&#038;w=&#038;wc=&#038;we=&#038;wpst=
+  ats: https://recruiting.ultipro.com/PRI1016PRTCH/JobBoard/20ef60ef-4b79-4d37-9876-8dbf1bedf2ff/?q=&o=postedDateDesc&w=&wc=&we=&wpst=
+=== Sunbelt Rentals
+url https://careers.sunbeltrentals.com/
+status 200 final https://careers.sunbeltrentals.com/ len 247305
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-auto-scroll.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-autoplay.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-class-names.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome/css/all.css
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/CustomEase.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/ScrollTrigger.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/gsap.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/jquery/jquery-3.7.1.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/magnific-popup/magnific-popup.css
+  ats: https://cdn.sites.paradox.ai/common-libraries/magnific-popup/magnific-popup.min.js
+  ats: https://cdn.sites.paradox.ai/media-public/13411/9def5baf-8d2b-11f0-9579-0affcad7d88b/document/1794373564629.pdf
+=== LandCare
+url https://www.landcare.com/careers/
+status 200 final http://landcare.com/careers/ len 342107
+  link: http://landcare.com/careers/
+  link: http://landcare.com/careers/internships/
+  link: http://landcare.com/careers/professional-development/
+  link: https://landcare.com/careers/
+  link: https://landcare.com/careers/internships/
+  link: https://landcare.com/careers/professional-development/
+  link: https://landcare.com/management-positions/
+  link: https://landcare.com/management-positions/?function=accounting%2Fauditing
+  link: https://landcare.com/management-positions/?function=administration
+  link: https://landcare.com/management-positions/?function=management
+  link: https://landcare.com/management-positions/?function=production
+  link: https://landcare.com/management-positions/?function=sales 
+  link: https://www.landcarejobs.com/
+=== Aramark Facilities
+url https://careers.aramark.com/
+status 200 final https://careers.aramark.com/ len 158668
+  ats: https://aramark.paradox.ai
+  ats: https://aramark.paradox.ai/co/Aramark1313/UpcomingEvent
+=== Coinmach Laundry
+url https://www.cscsw.com/about-us/careers/
+status 200 final https://www.cscsw.com/careers/ len 29535
+  link: https://cscsw.jobs/?utm_campaign=www.cscsw.com&#038;vs=2893&#038;utm_medium=Other&#038;utm_source=www.cscsw.com-DE
+  link: https://www.cscsw.com/careers/
+  link: https://www.cscsw.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cscsw.com%2Fcareers%2F
+  link: https://www.cscsw.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.cscsw.com%2Fcareers%2F&#038;format=xml

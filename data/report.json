@@ -18,8 +18,8 @@
    "employer": "Arlington Properties",
    "status": "ok",
    "jobs": 4,
-   "all_jobs_seen": 89,
-   "seconds": 7
+   "all_jobs_seen": 90,
+   "seconds": 8
   },
   {
    "employer": "Asset Living",
@@ -32,14 +32,14 @@
    "employer": "Avanath",
    "status": "ok",
    "jobs": 0,
-   "all_jobs_seen": 87,
+   "all_jobs_seen": 85,
    "seconds": 0
   },
   {
    "employer": "Avenue5 Residential",
    "status": "ok",
    "jobs": 8,
-   "all_jobs_seen": 279,
+   "all_jobs_seen": 274,
    "seconds": 0
   },
   {
@@ -47,7 +47,7 @@
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 28,
-   "seconds": 5
+   "seconds": 0
   },
   {
    "employer": "Banner Property Management",
@@ -61,13 +61,13 @@
    "status": "ok",
    "jobs": 36,
    "all_jobs_seen": 43,
-   "seconds": 10
+   "seconds": 190
   },
   {
    "employer": "BGSF",
    "status": "ok",
-   "jobs": 13,
-   "all_jobs_seen": 239,
+   "jobs": 11,
+   "all_jobs_seen": 233,
    "seconds": 4
   },
   {
@@ -75,7 +75,7 @@
    "status": "ok",
    "jobs": 8,
    "all_jobs_seen": 10,
-   "seconds": 9
+   "seconds": 63
   },
   {
    "employer": "Birge & Held",
@@ -95,22 +95,22 @@
    "employer": "Bozzuto",
    "status": "ok",
    "jobs": 12,
-   "all_jobs_seen": 130,
+   "all_jobs_seen": 128,
    "seconds": 0
   },
   {
    "employer": "Bridge Property Management",
    "status": "ok",
-   "jobs": 14,
-   "all_jobs_seen": 122,
+   "jobs": 15,
+   "all_jobs_seen": 125,
    "seconds": 1
   },
   {
    "employer": "Bryten Real Estate Partners",
    "status": "ok",
    "jobs": 1,
-   "all_jobs_seen": 94,
-   "seconds": 6
+   "all_jobs_seen": 98,
+   "seconds": 8
   },
   {
    "employer": "Camden",
@@ -123,7 +123,7 @@
    "employer": "Cardinal Group",
    "status": "ok",
    "jobs": 9,
-   "all_jobs_seen": 264,
+   "all_jobs_seen": 263,
    "seconds": 1
   },
   {
@@ -137,28 +137,28 @@
    "employer": "Chadwell Supply",
    "status": "ok",
    "jobs": 7,
-   "all_jobs_seen": 62,
+   "all_jobs_seen": 59,
    "seconds": 0
   },
   {
    "employer": "Coastal Ridge Real Estate",
    "status": "ok",
    "jobs": 2,
-   "all_jobs_seen": 98,
-   "seconds": 0
+   "all_jobs_seen": 97,
+   "seconds": 1
   },
   {
    "employer": "Community Housing Partners",
    "status": "ok",
    "jobs": 1,
-   "all_jobs_seen": 15,
-   "seconds": 3
+   "all_jobs_seen": 13,
+   "seconds": 4
   },
   {
    "employer": "Comstock",
    "status": "ok",
    "jobs": 28,
-   "all_jobs_seen": 75,
+   "all_jobs_seen": 73,
    "seconds": 0
   },
   {
@@ -192,14 +192,15 @@
   {
    "employer": "Crescent Communities",
    "status": "ok",
-   "jobs": 1,
-   "all_jobs_seen": 2,
-   "seconds": 1
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "seconds": 0
   },
   {
    "employer": "CS Living",
-   "status": "error: 403 Client Error: Forbidden for url: https://www.capitalsquareliving.com/open-positions",
-   "jobs": 0,
+   "status": "ok",
+   "jobs": 2,
+   "all_jobs_seen": 15,
    "seconds": 0
   },
   {
@@ -214,14 +215,14 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 28,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Dominium",
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 159,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Drucker and Falk",
@@ -233,15 +234,15 @@
   {
    "employer": "Elford",
    "status": "ok",
-   "jobs": 5,
-   "all_jobs_seen": 19,
+   "jobs": 4,
+   "all_jobs_seen": 20,
    "seconds": 0
   },
   {
    "employer": "Elmington",
    "status": "ok",
    "jobs": 2,
-   "all_jobs_seen": 39,
+   "all_jobs_seen": 36,
    "seconds": 0
   },
   {
@@ -256,7 +257,7 @@
    "status": "ok",
    "jobs": 25,
    "all_jobs_seen": 57,
-   "seconds": 7
+   "seconds": 127
   },
   {
    "employer": "Fogelman Properties",
@@ -270,41 +271,41 @@
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 19,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Gables Residential",
    "status": "ok",
    "jobs": 5,
    "all_jobs_seen": 5,
-   "seconds": 1
+   "seconds": 62
   },
   {
    "employer": "Gallery Residential",
    "status": "ok",
    "jobs": 7,
-   "all_jobs_seen": 80,
+   "all_jobs_seen": 82,
    "seconds": 0
   },
   {
    "employer": "Gateway Management Company",
    "status": "ok",
    "jobs": 12,
-   "all_jobs_seen": 78,
+   "all_jobs_seen": 77,
    "seconds": 0
   },
   {
    "employer": "Greystar Real Estate Partners",
    "status": "ok",
-   "jobs": 96,
-   "all_jobs_seen": 194,
+   "jobs": 97,
+   "all_jobs_seen": 196,
    "seconds": 3
   },
   {
    "employer": "Griffis Residential",
    "status": "ok",
    "jobs": 0,
-   "all_jobs_seen": 17,
+   "all_jobs_seen": 16,
    "seconds": 0
   },
   {
@@ -312,20 +313,20 @@
    "status": "ok",
    "jobs": 12,
    "all_jobs_seen": 13,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Harbor Group Management",
    "status": "ok",
    "jobs": 4,
-   "all_jobs_seen": 113,
-   "seconds": 6
+   "all_jobs_seen": 111,
+   "seconds": 7
   },
   {
    "employer": "Hawthorne Residential Partners",
    "status": "ok",
-   "jobs": 35,
-   "all_jobs_seen": 74,
+   "jobs": 34,
+   "all_jobs_seen": 73,
    "seconds": 0
   },
   {
@@ -333,13 +334,13 @@
    "status": "ok",
    "jobs": 6,
    "all_jobs_seen": 15,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Highmark Residential",
    "status": "ok",
-   "jobs": 30,
-   "all_jobs_seen": 30,
+   "jobs": 29,
+   "all_jobs_seen": 29,
    "seconds": 0
   },
   {
@@ -353,29 +354,28 @@
    "employer": "IRT Living",
    "status": "ok",
    "jobs": 5,
-   "all_jobs_seen": 57,
-   "seconds": 5
+   "all_jobs_seen": 58,
+   "seconds": 6
   },
   {
    "employer": "JPI",
-   "status": "ok",
+   "status": "error: 429 Client Error: Too Many Requests for url: https://jpi.wd1.myworkdayjobs.com/wday/cxs/jpi/JPIcareers/jobs",
    "jobs": 0,
-   "all_jobs_seen": 13,
-   "seconds": 13
+   "seconds": 201
   },
   {
    "employer": "Kettler",
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 3,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Lifestyle Communities",
    "status": "ok",
    "jobs": 6,
    "all_jobs_seen": 20,
-   "seconds": 2
+   "seconds": 163
   },
   {
    "employer": "Lion Real Estate Group",
@@ -395,7 +395,7 @@
    "employer": "MAA",
    "status": "error: 400 Client Error: Bad Request for url: https://maa.wd1.myworkdayjobs.com/wday/cxs/maa/MAA/jobs",
    "jobs": 0,
-   "seconds": 4
+   "seconds": 5
   },
   {
    "employer": "MAXX Properties",
@@ -415,8 +415,8 @@
    "employer": "Mission Rock Residential",
    "status": "ok",
    "jobs": 2,
-   "all_jobs_seen": 63,
-   "seconds": 1
+   "all_jobs_seen": 62,
+   "seconds": 0
   },
   {
    "employer": "ML Property Group",
@@ -429,7 +429,7 @@
    "employer": "Monarch Investment & Management Group",
    "status": "ok",
    "jobs": 4,
-   "all_jobs_seen": 96,
+   "all_jobs_seen": 100,
    "seconds": 1
   },
   {
@@ -437,7 +437,7 @@
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 11,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Morgan Properties",
@@ -456,22 +456,22 @@
   {
    "employer": "NRP Group",
    "status": "ok",
-   "jobs": 17,
-   "all_jobs_seen": 35,
-   "seconds": 4
+   "jobs": 11,
+   "all_jobs_seen": 80,
+   "seconds": 372
   },
   {
    "employer": "Olympus Property Group",
    "status": "ok",
    "jobs": 4,
-   "all_jobs_seen": 68,
-   "seconds": 2
+   "all_jobs_seen": 69,
+   "seconds": 0
   },
   {
    "employer": "Pedcor Homes Corporation",
    "status": "ok",
    "jobs": 0,
-   "all_jobs_seen": 7,
+   "all_jobs_seen": 4,
    "seconds": 0
   },
   {
@@ -485,8 +485,8 @@
    "employer": "Pegasus Residential",
    "status": "ok",
    "jobs": 18,
-   "all_jobs_seen": 111,
-   "seconds": 2
+   "all_jobs_seen": 112,
+   "seconds": 1
   },
   {
    "employer": "PRG Real Estate",
@@ -500,35 +500,34 @@
    "status": "ok",
    "jobs": 0,
    "all_jobs_seen": 8,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "employer": "RAM Partners",
    "status": "ok",
    "jobs": 0,
    "all_jobs_seen": 0,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "RangeWater Real Estate",
-   "status": "ok",
-   "jobs": 23,
-   "all_jobs_seen": 30,
-   "seconds": 7
+   "status": "error: 429 Client Error: Too Many Requests for url: https://liverangewater.wd1.myworkdayjobs.com/wday/cxs/liverangewater/RangeWaterRealEstate/jobs",
+   "jobs": 0,
+   "seconds": 304
   },
   {
    "employer": "Rasa Floors",
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 13,
-   "seconds": 10
+   "seconds": 1
   },
   {
    "employer": "Riverstone Communities LLC",
    "status": "ok",
    "jobs": 2,
    "all_jobs_seen": 32,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "RMR",
@@ -540,16 +539,16 @@
   {
    "employer": "RPM Living",
    "status": "ok",
-   "jobs": 19,
-   "all_jobs_seen": 19,
-   "seconds": 1
+   "jobs": 21,
+   "all_jobs_seen": 21,
+   "seconds": 0
   },
   {
    "employer": "RR Living",
    "status": "ok",
    "jobs": 8,
-   "all_jobs_seen": 41,
-   "seconds": 4
+   "all_jobs_seen": 43,
+   "seconds": 5
   },
   {
    "employer": "Sentral",
@@ -561,9 +560,9 @@
   {
    "employer": "Sherwin-Williams",
    "status": "ok",
-   "jobs": 126,
-   "all_jobs_seen": 128,
-   "seconds": 3
+   "jobs": 125,
+   "all_jobs_seen": 127,
+   "seconds": 7
   },
   {
    "employer": "Simpson Housing (Simpson Property Group)",
@@ -577,20 +576,20 @@
    "status": "ok",
    "jobs": 4,
    "all_jobs_seen": 4,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Sterling Group",
    "status": "ok",
-   "jobs": 4,
-   "all_jobs_seen": 24,
+   "jobs": 5,
+   "all_jobs_seen": 25,
    "seconds": 0
   },
   {
    "employer": "The Michaels Organization",
    "status": "ok",
-   "jobs": 2,
-   "all_jobs_seen": 2,
+   "jobs": 1,
+   "all_jobs_seen": 1,
    "seconds": 0
   },
   {
@@ -598,7 +597,7 @@
    "status": "ok",
    "jobs": 3,
    "all_jobs_seen": 3,
-   "seconds": 6
+   "seconds": 34
   },
   {
    "employer": "Tribridge Residential",
@@ -624,9 +623,9 @@
   {
    "employer": "VEST Residential",
    "status": "ok",
-   "jobs": 3,
+   "jobs": 2,
    "all_jobs_seen": 19,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Walton Communities",
@@ -646,21 +645,21 @@
    "employer": "Weidner Apartment Homes",
    "status": "ok",
    "jobs": 6,
-   "all_jobs_seen": 86,
-   "seconds": 6
+   "all_jobs_seen": 83,
+   "seconds": 7
   },
   {
    "employer": "Weinstein Properties",
    "status": "ok",
    "jobs": 10,
-   "all_jobs_seen": 34,
+   "all_jobs_seen": 35,
    "seconds": 0
   },
   {
    "employer": "West Shore Home",
    "status": "ok",
    "jobs": 32,
-   "all_jobs_seen": 409,
+   "all_jobs_seen": 408,
    "seconds": 17
   },
   {
@@ -674,22 +673,22 @@
    "employer": "WinnResidential",
    "status": "ok",
    "jobs": 8,
-   "all_jobs_seen": 292,
+   "all_jobs_seen": 289,
    "seconds": 13
   },
   {
    "employer": "Woda Cooper",
    "status": "ok",
    "jobs": 2,
-   "all_jobs_seen": 85,
-   "seconds": 5
+   "all_jobs_seen": 82,
+   "seconds": 6
   },
   {
    "employer": "ZRS Management",
    "status": "ok",
    "jobs": 1,
    "all_jobs_seen": 3,
-   "seconds": 1
+   "seconds": 91
   },
   {
    "employer": "(added by hand in manual_jobs.csv)",
@@ -746,14 +745,14 @@
   {
    "employer": "Avanath",
    "title": "Community Manager",
-   "location": "8413 Valencia Village Ln",
-   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5321593007"
+   "location": "46910 Shady Point Square",
+   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5312933007"
   },
   {
    "employer": "Avanath",
    "title": "Community Manager",
-   "location": "46910 Shady Point Square",
-   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5312933007"
+   "location": "8413 Valencia Village Ln",
+   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5321593007"
   },
   {
    "employer": "Avanath",
@@ -764,26 +763,14 @@
   {
    "employer": "Avanath",
    "title": "Leasing Specialist",
-   "location": "43848 Dodge Terrace",
-   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5312909007"
-  },
-  {
-   "employer": "Avanath",
-   "title": "Leasing Specialist",
-   "location": "3420 Rickey Avenue",
-   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5308719007"
-  },
-  {
-   "employer": "Avanath",
-   "title": "Leasing Specialist",
    "location": "500 Harry S. Truman Drive",
    "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5313713007"
   },
   {
    "employer": "Avanath",
    "title": "Leasing Specialist",
-   "location": "346 South Whiting Street",
-   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5293400007"
+   "location": "43848 Dodge Terrace",
+   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5312909007"
   },
   {
    "employer": "Avanath",
@@ -796,6 +783,18 @@
    "title": "Leasing Specialist",
    "location": "700 Egret Landing Place",
    "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5321788007"
+  },
+  {
+   "employer": "Avanath",
+   "title": "Leasing Specialist",
+   "location": "3420 Rickey Avenue",
+   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5308719007"
+  },
+  {
+   "employer": "Avanath",
+   "title": "Leasing Specialist",
+   "location": "346 South Whiting Street",
+   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5293400007"
   },
   {
    "employer": "Avanath",
@@ -1148,98 +1147,20 @@
   {
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Supervisor",
-   "location": "Montgomery AL",
-   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544780009"
+   "location": "Montgomery AL; Pike Road AL",
+   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544778009"
   },
   {
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Supervisor",
-   "location": "Montgomery AL; Pike Road AL",
-   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544778009"
+   "location": "Montgomery AL",
+   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544780009"
   },
   {
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Technician III",
    "location": "Fort Myers FL",
    "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4516821009"
-  },
-  {
-   "employer": "JPI",
-   "title": "Lead Assistant Superintendent",
-   "location": "Dallas-Fort Worth Metroplex",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Dallas-Fort-Worth-Metroplex/Lead-Assistant-Superintendent_JR101471"
-  },
-  {
-   "employer": "JPI",
-   "title": "Superintendent",
-   "location": "Katy - Fort Bend",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Katy---Fort-Bend/Superintendent_JR101467"
-  },
-  {
-   "employer": "JPI",
-   "title": "Superintendent",
-   "location": "Greater Houston Area",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Katy---Fort-Bend/Superintendent_JR101467"
-  },
-  {
-   "employer": "JPI",
-   "title": "Project Manager",
-   "location": "Greater Los Angeles Area",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Greater-Los-Angeles-Area/Project-Manager_JR101454"
-  },
-  {
-   "employer": "JPI",
-   "title": "Superintendent",
-   "location": "Greater Los Angeles Area",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Greater-Los-Angeles-Area/Superintendent_JR101453"
-  },
-  {
-   "employer": "JPI",
-   "title": "Senior Superintendent",
-   "location": "Greater Los Angeles Area",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Greater-Los-Angeles-Area/Senior-Superintendent_JR101452"
-  },
-  {
-   "employer": "JPI",
-   "title": "Supply Chain Field Materials Specialist",
-   "location": "Austin - Pearson Ranch",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Austin---Pearson-Ranch/Supply-Chain-Field-Materials-Specialist_JR101361"
-  },
-  {
-   "employer": "JPI",
-   "title": "Supply Chain Field Materials Specialist",
-   "location": "Durham - Green Hill",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Durham---Green-Hill/Supply-Chain-Field-Materials-Specialist_JR101357"
-  },
-  {
-   "employer": "JPI",
-   "title": "Assistant Superintendent",
-   "location": "Durham - Green Hill",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Durham---Green-Hill/Assistant-Superintendent_JR101352"
-  },
-  {
-   "employer": "JPI",
-   "title": "Field Operations Intern \u2013 SkillBridge",
-   "location": "Dallas Office",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Dallas-Office/Field-Operations-Intern---SkillBridge_JR101326"
-  },
-  {
-   "employer": "JPI",
-   "title": "Senior Superintendent",
-   "location": "Dallas Office",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Dallas-Office/Senior-Superintendent_JR100783-1"
-  },
-  {
-   "employer": "JPI",
-   "title": "Superintendent",
-   "location": "Dallas Office",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Dallas-Office/Superintendent_JR100782"
-  },
-  {
-   "employer": "JPI",
-   "title": "Production Lead",
-   "location": "Dallas Office",
-   "url": "https://jpi.wd1.myworkdayjobs.com/JPIcareers/job/Dallas-Office/Lead-Assistant-Superintendent_JR100780"
   },
   {
    "employer": "Monarch Investment & Management Group",
@@ -1263,13 +1184,19 @@
    "employer": "Monarch Investment & Management Group",
    "title": "Leasing Consultant - Apartment Community",
    "location": "Williston",
-   "url": "https://www.mimginvestment.com/jobs?eid=oxpaBfwr"
+   "url": "https://www.mimginvestment.com/jobs?eid=oNT6Afw6"
   },
   {
    "employer": "Monarch Investment & Management Group",
    "title": "Leasing Consultant - Apartment Community",
    "location": "Bismarck",
    "url": "https://www.mimginvestment.com/jobs?eid=oFy3AfwA"
+  },
+  {
+   "employer": "Monarch Investment & Management Group",
+   "title": "Apartment Maintenance Technician",
+   "location": "Bismarck",
+   "url": "https://www.mimginvestment.com/jobs?eid=ocKdBfwu"
   },
   {
    "employer": "NRP Group",
@@ -1576,6 +1503,11 @@
    "employer": "Equity Residential",
    "title": "Reservation Clerk",
    "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Ocean-Isle-NC/Reservation-Clerk_R263485"
+  },
+  {
+   "employer": "Greystar Real Estate Partners",
+   "title": "Construction Manager",
+   "url": "https://jobs.greystar.com/job/north-carolina/construction-manager/35302/102870522096"
   },
   {
    "employer": "Greystar Real Estate Partners",

@@ -1,6 +1,6 @@
 // Entryway Jobs app: keeps the page working offline and shows the last jobs it loaded.
 // Bump VERSION when index.html or the icons change so phones pick up the new page.
-const VERSION = "v12";
+const VERSION = "v13";
 const CACHE = "entryway-jobs-" + VERSION;
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./markets.json", "./logos/national.png",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png", "./icons/favicon-32.png"];

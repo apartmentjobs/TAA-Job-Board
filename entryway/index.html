@@ -184,11 +184,11 @@
   .hero h1 { font-size:40px; font-weight:700; color:var(--navy); margin-bottom:8px; }
   .hero p { opacity:1; max-width:620px; margin:0 auto; font-size:17px; color:var(--navy); }
   .hero-btns { justify-content:center; align-items:center; gap:10px 16px; }
-  .install { background:var(--navy); color:#fff; border-radius:0; outline:3px solid var(--green); outline-offset:3px; margin:6px; font-size:15px; font-weight:600; padding:8px 18px; font-family:inherit; }
+  .install { background:var(--navy); color:#fff; border-radius:0; outline:2px solid var(--green); outline-offset:2px; margin:3px; font-size:13px; font-weight:600; padding:5px 11px; font-family:inherit; }
   .install:hover { filter:none; background:var(--navy-2); }
   .lang { color:var(--navy); border:2px solid var(--navy); border-radius:0; font-weight:600; font-family:inherit; font-size:15px; padding:7px 14px; }
   .lang:hover { background:rgba(8,58,87,.08); }
-  .install-tip { text-align:left; border-radius:0; max-width:620px; margin:16px auto 0; }
+  .install-tip { text-align:left; border-radius:0; max-width:520px; margin:10px auto 0; font-size:13px; padding:8px 30px 8px 10px; }
   .stripe { display:none; }
 
   .wrap { max-width:960px; }
@@ -775,9 +775,11 @@ let installEvt = null, installTipKey = "installOther";
 const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
-addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; $("installBtn").hidden = false; });
+// Only offer the app on phones and tablets; on a computer the button never shows.
+const isPhone = isIos || /android|mobile/i.test(navigator.userAgent);
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; if (isPhone) $("installBtn").hidden = false; });
 addEventListener("appinstalled", () => { installEvt = null; $("installBtn").hidden = true; $("installTip").hidden = true; });
-if (!isStandalone() && (isIos || /android/i.test(navigator.userAgent))) $("installBtn").hidden = false;
+if (!isStandalone() && isPhone) $("installBtn").hidden = false;
 $("installBtn").onclick = async () => {
   if (installEvt) { installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; return; }
   installTipKey = isIos ? "installIos" : "installOther";

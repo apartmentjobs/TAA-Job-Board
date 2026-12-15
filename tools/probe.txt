@@ -1,2 +1,2 @@
-webflow_jobs,https://www.publicstoragejobs.com/search-jobs
-raw,https://www.publicstoragejobs.com/search-jobs|_page=
+oracle,https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
+phenom,https://talent.lowes.com/us/en

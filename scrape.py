@@ -212,7 +212,7 @@ def workday(url, details=True):
             try:
                 info = call("GET", f"https://{u.netloc}/wday/cxs/{tenant}/{site}{j['externalPath']}",
                             headers=headers).json().get("jobPostingInfo", {})
-                time.sleep(0.5)
+                time.sleep(1.5)  # Workday limits how fast we can read; stay well under it
             except Exception:
                 info = {}
             locs = [info.get("location")] + list(info.get("additionalLocations") or [])
@@ -226,7 +226,7 @@ def workday(url, details=True):
         total = total or d.get("total", 0)  # Workday only reports the total on page 1
         if not posts or offset >= total or offset > 2000:
             break
-        time.sleep(2)
+        time.sleep(3)
 
 
 def ultipro(url):
@@ -1090,7 +1090,7 @@ def fetch(e):
 def main():
     from concurrent.futures import ThreadPoolExecutor
     from places import norm_state
-    old, tracking_since, _, states_since = load_old()
+    old, tracking_since, prev_jobs, states_since = load_old()
     placer = Placer(geocode=True)
     jobs, report = [], []
     # Workday limits how fast one visitor can read its sites (across all its servers), so Workday
@@ -1113,9 +1113,14 @@ def main():
         # Charlotte, NC from Charlotte, MI when a posting has no state.
         states = {norm_state(j["_st"]) for j in raw} - {""}
         found = [j for j in raw if finish(j, e, old, placer, states)]
+        if status != "ok":
+            # The site cut us off partway (often Workday saying we're reading too fast). Keep the jobs
+            # we had for this company last time, so one bad day doesn't empty the board.
+            have = {(j["url"], j["title"]) for j in found}
+            kept = [j for j in prev_jobs if j.get("employer") == e["employer"] and (j["url"], j["title"]) not in have]
+            found += kept
+            status = ("partly read: " if raw else "") + status + (f" (kept {len(kept)} jobs from last time)" if kept else "")
         jobs.extend(found)
-        if status != "ok" and found:
-            status = "partly read: " + status
         report.append({"employer": e["employer"], "status": status, "jobs": len(found), "all_jobs_seen": len(raw),
                        "nc_jobs": sum(j["state"] == "NC" for j in found), "seconds": round(secs)})
         print(f"{'OK  ' if status == 'ok' else 'FAIL'}  {e['employer']}: {len(found)} US jobs (of {len(raw)})")

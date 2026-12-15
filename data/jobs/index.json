@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:57:18Z",
+ "generated_at": "2026-12-15T19:33:12Z",
  "tracking_since": "2026-12-11",
  "state_tracking_since": {
   "NC": "2026-12-11",
@@ -262,6 +262,52 @@
   "WY": {
    "jobs": 43,
    "apartment": 1
+  }
+ },
+ "markets": {
+  "arizona": {
+   "jobs": 897,
+   "apartment": 288
+  },
+  "atlanta": {
+   "jobs": 1036,
+   "apartment": 357
+  },
+  "centralflorida": {
+   "jobs": 694,
+   "apartment": 188
+  },
+  "centraltexas": {
+   "jobs": 838,
+   "apartment": 327
+  },
+  "columbus": {
+   "jobs": 645,
+   "apartment": 121
+  },
+  "denver": {
+   "jobs": 611,
+   "apartment": 241
+  },
+  "houston": {
+   "jobs": 889,
+   "apartment": 254
+  },
+  "nashville": {
+   "jobs": 453,
+   "apartment": 159
+  },
+  "northcarolina": {
+   "jobs": 2083,
+   "apartment": 640
+  },
+  "northtexas": {
+   "jobs": 1466,
+   "apartment": 438
+  },
+  "southcarolina": {
+   "jobs": 1746,
+   "apartment": 538
   }
  }
 }

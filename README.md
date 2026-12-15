@@ -14,7 +14,10 @@ searchable, Entryway-branded page for job seekers in every state.
    hosts the site and republishes when the data changes.
 
 ## The job board page
-- **State**: pick a state (remembered on that phone or computer), or All states. The page only downloads the state you pick.
+- **Market**: Entryway's 11 markets (entrywaytalent.org/where-we-operate), set in `markets.json` by state, county or city,
+  including border towns in the next state (Rock Hill and Fort Mill, SC count for North Carolina). Each market has its own
+  page, e.g. `/northcarolina/`, `/northtexas/`, `/atlanta/`; the main page shows all markets. The market pages are copies of
+  `index.html` made by `tools/build_market_pages.py` (the GitHub job runs it; run it yourself after editing `index.html` or `markets.json`).
 - **Area** (North Carolina only): All of NC, Greater Charlotte, Charlotte, Greensboro / Winston-Salem, Greater Raleigh. Areas are set by county.
 - City and Job type are multiple-select. Job types: Leasing, Property Management, Grounds, Porter, Maintenance, Sr. Maintenance, Other (worked out from the job title).
 - **Which jobs**: Apartment community jobs only, or also vendor & related jobs. Set each company's `industry` column in `employers.csv` to `apartment` or `similar`.

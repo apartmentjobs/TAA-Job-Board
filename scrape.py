@@ -1018,6 +1018,16 @@ def load_old():
     return old, tracking_since or TODAY, jobs, states_since
 
 
+MARKETS = json.loads((ROOT / "markets.json").read_text())["markets"]
+
+
+def in_market(j, m):
+    """Same test as the page: whole state, listed county, or listed city."""
+    st = j.get("state") or ""
+    return (st in m.get("states", []) or (j.get("county") or "") in m.get("counties", {}).get(st, [])
+            or (j.get("city") or "") in m.get("cities", {}).get(st, []))
+
+
 KEEP = ("title", "url", "posted_at", "pay_range", "employer", "state", "city", "county", "property",
         "industry", "first_seen")
 
@@ -1048,6 +1058,9 @@ def write(unique, tracking_since, report, placer, states_since=None):
         "counts": {"jobs": len(out), "employers": len({j["employer"] for j in out})},
         "states": {st: {"jobs": len(js), "apartment": sum(j.get("industry") == "apartment" for j in js)}
                    for st, js in sorted(by_state.items())},
+        "markets": {m["slug"]: {"jobs": sum(in_market(j, m) for j in out),
+                                "apartment": sum(in_market(j, m) and j.get("industry") == "apartment" for j in out)}
+                    for m in MARKETS},
     }, indent=1))
     if LEGACY.exists():
         LEGACY.unlink()

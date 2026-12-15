@@ -1,0 +1,16 @@
+{
+  "_about": "Entryway's markets (entrywaytalent.org/where-we-operate). Each market has its own page at /<slug>/. A job counts in a market when its state is in 'states', or its county is listed under 'counties', or its city is listed under 'cities'. Border towns in a neighboring state are listed so participants near a state line see them too. A job can count in more than one market.",
+  "markets": [
+    { "slug": "arizona", "name": "Arizona", "states": ["AZ"] },
+    { "slug": "atlanta", "name": "Atlanta", "counties": { "GA": ["Fulton", "DeKalb", "Cobb", "Gwinnett", "Clayton", "Henry", "Cherokee", "Forsyth", "Douglas", "Fayette", "Paulding", "Rockdale", "Newton", "Coweta", "Hall", "Bartow", "Barrow", "Walton", "Spalding", "Carroll"] } },
+    { "slug": "centralflorida", "name": "Central Florida", "counties": { "FL": ["Orange", "Seminole", "Osceola", "Lake", "Volusia", "Brevard", "Polk", "Sumter", "Marion", "Flagler"] } },
+    { "slug": "centraltexas", "name": "Central Texas", "counties": { "TX": ["Travis", "Williamson", "Hays", "Bastrop", "Caldwell", "Burnet", "Bell", "Coryell", "McLennan", "Bexar", "Comal", "Guadalupe"] } },
+    { "slug": "columbus", "name": "Columbus", "counties": { "OH": ["Franklin", "Delaware", "Licking", "Fairfield", "Pickaway", "Madison", "Union"] } },
+    { "slug": "denver", "name": "Denver", "counties": { "CO": ["Denver", "Arapahoe", "Jefferson", "Adams", "Douglas", "Broomfield", "Boulder", "Elbert", "Weld", "Larimer"] } },
+    { "slug": "houston", "name": "Houston", "counties": { "TX": ["Harris", "Fort Bend", "Montgomery", "Brazoria", "Galveston", "Waller", "Liberty", "Chambers"] } },
+    { "slug": "nashville", "name": "Nashville", "counties": { "TN": ["Davidson", "Williamson", "Rutherford", "Sumner", "Wilson", "Maury", "Dickson", "Robertson", "Cheatham", "Montgomery"], "KY": ["Christian", "Simpson", "Todd"] } },
+    { "slug": "northcarolina", "name": "North Carolina", "states": ["NC"], "counties": { "SC": ["York", "Lancaster"], "VA": ["Danville city", "Pittsylvania"] } },
+    { "slug": "northtexas", "name": "North Texas", "counties": { "TX": ["Dallas", "Tarrant", "Collin", "Denton", "Rockwall", "Kaufman", "Ellis", "Johnson", "Parker", "Hunt", "Wise", "Grayson"], "OK": ["Bryan"] } },
+    { "slug": "southcarolina", "name": "South Carolina", "states": ["SC"], "counties": { "GA": ["Richmond", "Columbia", "Chatham"], "NC": ["Mecklenburg", "Union", "Gaston"] } }
+  ]
+}

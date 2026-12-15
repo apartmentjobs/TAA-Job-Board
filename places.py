@@ -113,6 +113,7 @@ def _build():
     zips_by_name = defaultdict(Counter)  # city key -> Counter(state) (how many ZIPs per state)
     zip_city = {}
     zip_any = {}  # every US ZIP -> (state, city key)
+    county_all = defaultdict(Counter)  # (state, city key) -> Counter(county), every state
     for z in zipcodes.list_all():
         st = z["state"]
         if st not in US_CODES or z.get("zip_code_type") == "MILITARY":
@@ -121,16 +122,19 @@ def _build():
         for i, name in enumerate(names):
             k = key(name)
             zips_by_name[k][st] += 1 if i == 0 else 0.25
+            cty = re.sub(r"\s+(County|Parish|Borough|Census Area|Municipality)$", "", (z.get("county") or "").strip())
+            county_all[(st, k)][cty] += 1 if i == 0 else 0.25
             if st in ("NC", "SC"):
-                county[(st, k)][(z.get("county") or "").replace(" County", "")] += 1 if i == 0 else 0.25
+                county[(st, k)][cty] += 1 if i == 0 else 0.25
         if st in ("NC", "SC"):
             zip_city[z["zip_code"]] = (st, key(z["city"]))
         zip_any[z["zip_code"]] = (st, key(z["city"]))
     city_county = {k: c.most_common(1)[0][0] for k, c in county.items()}
-    return city_county, zips_by_name, zip_city, zip_any
+    county_all = {k: c.most_common(1)[0][0] for k, c in county_all.items()}
+    return city_county, zips_by_name, zip_city, zip_any, county_all
 
 
-CITY_COUNTY, ZIPS_BY_NAME, ZIP_CITY, ZIP_ANY = _build()
+CITY_COUNTY, ZIPS_BY_NAME, ZIP_CITY, ZIP_ANY, COUNTY_ALL = _build()
 
 
 def real_city(st, city_key):
@@ -340,8 +344,7 @@ class Placer:
         city, county = "", ""
         if k and real_city(st, k):
             city = display(k)
-            if (st, k) in CITY_COUNTY:
-                county = CITY_COUNTY[(st, k)]
+            county = CITY_COUNTY.get((st, k)) or COUNTY_ALL.get((st, k), "")
         else:
             if city_txt and not prop and not re.search(r"\d", city_txt) and k not in (
                     "corporate", "corporate office", "headquarters", "remote", "multiple locations"):
@@ -349,6 +352,7 @@ class Placer:
             for z in re.findall(r"\b(\d{5})(?:-\d{4})?\b", f"{raw_loc} {extra}"):
                 if ZIP_ANY.get(z, ("",))[0] == st:
                     city, how = display(ZIP_ANY[z][1]), "zip"
+                    county = COUNTY_ALL.get((st, ZIP_ANY[z][1]), "")
                     break
             else:
                 how = "state only"

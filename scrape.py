@@ -155,7 +155,7 @@ def posted_on(s):
     return (date.today() - timedelta(days=int(m.group(1)))).isoformat() if m and "+" not in s else None
 
 
-def workday(url, details=True):
+def workday(url, details=True, passes=("carolinas", "usa")):
     """Workday boards. Workday only lets one visitor read so fast, so this reads in two passes:
     1. North Carolina and South Carolina first (the board's state filter), opening postings that only
        name a property so we can place them, the same as before the board went national;
@@ -244,8 +244,10 @@ def workday(url, details=True):
                 break
             time.sleep(3)
 
-    if carolinas:
+    if carolinas and "carolinas" in passes:
         yield from read(carolinas, details, 5)
+    if "usa" not in passes:
+        return
     try:
         yield from read(usa, details and not carolinas, 2)
     except requests.HTTPError as ex:
@@ -1091,8 +1093,9 @@ def employers():
 LIMIT_SECONDS = 600  # stop a slow site after 10 minutes, keep what we have
 
 
-def fetch(e):
-    """Read one company's jobs. Runs in its own thread so many sites load at once."""
+def fetch(e, passes=None):
+    """Read one company's jobs. Runs in its own thread so many sites load at once.
+    passes: for Workday, which of its two passes to run (see workday())."""
     fn = ADAPTERS.get(e["system"])
     if not fn:
         return e, None, "no adapter", 0
@@ -1101,7 +1104,10 @@ def fetch(e):
     apartment = (e.get("industry") or "apartment").strip().lower() == "apartment"
     limit = LIMIT_SECONDS if apartment or e["system"] != "workday" else 300
     try:
-        items = fn(e["careers_url"], details=False) if e["system"] == "workday" and not apartment else fn(e["careers_url"])
+        if e["system"] == "workday":
+            items = fn(e["careers_url"], details=apartment, passes=passes or ("carolinas", "usa"))
+        else:
+            items = fn(e["careers_url"])
         for item in items:
             raw.append(item)
             if time.time() - started > limit:
@@ -1127,8 +1133,23 @@ def main():
     for i, e in enumerate(emps):
         if e["system"] != "workday":
             groups[f"solo{i}"] = [e]
+    def workday_rounds(g):
+        # Every company's NC/SC jobs first, then the rest of the US, so Workday slowing us down late
+        # in the run can't cost any company its NC jobs.
+        first = [fetch(e, ("carolinas",)) for e in g]
+        out = []
+        for (e, raw, status, secs) in first:
+            if raw is not None and status == "ok":
+                _, more, st2, s2 = fetch(e, ("usa",))
+                have = {j["url"] for j in raw}
+                raw = raw + [j for j in (more or []) if j["url"] not in have]
+                secs += s2
+            out.append((e, raw, status, secs))
+        return out
+
     with ThreadPoolExecutor(max_workers=8) as pool:
-        done = list(pool.map(lambda g: [fetch(e) for e in g], groups.values()))
+        done = list(pool.map(lambda kv: workday_rounds(kv[1]) if kv[0] == "workday" else [fetch(e) for e in kv[1]],
+                             groups.items()))
     by_name = {r[0]["employer"]: r for g in done for r in g}
     results = [by_name[e["employer"]] for e in emps]
     for e, raw, status, secs in results:  # placing runs one at a time (map lookups are rate-limited)

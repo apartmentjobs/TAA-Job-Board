@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:33:12Z",
+ "generated_at": "2026-12-15T21:37:15Z",
  "tracking_since": "2026-12-11",
  "state_tracking_since": {
   "NC": "2026-12-11",
@@ -55,201 +55,201 @@
   "ME": "2026-12-14"
  },
  "counts": {
-  "jobs": 36263,
-  "employers": 132
+  "jobs": 36026,
+  "employers": 131
  },
  "states": {
   "AK": {
-   "jobs": 129,
+   "jobs": 134,
    "apartment": 19
   },
   "AL": {
-   "jobs": 512,
-   "apartment": 100
+   "jobs": 514,
+   "apartment": 98
   },
   "AR": {
-   "jobs": 246,
+   "jobs": 242,
    "apartment": 18
   },
   "AZ": {
-   "jobs": 897,
-   "apartment": 288
+   "jobs": 893,
+   "apartment": 285
   },
   "CA": {
-   "jobs": 2716,
-   "apartment": 475
+   "jobs": 2706,
+   "apartment": 470
   },
   "CO": {
-   "jobs": 832,
-   "apartment": 275
+   "jobs": 815,
+   "apartment": 263
   },
   "CT": {
-   "jobs": 306,
-   "apartment": 29
+   "jobs": 304,
+   "apartment": 28
   },
   "DC": {
-   "jobs": 138,
-   "apartment": 52
+   "jobs": 139,
+   "apartment": 54
   },
   "DE": {
-   "jobs": 120,
+   "jobs": 126,
    "apartment": 3
   },
   "FL": {
-   "jobs": 2792,
-   "apartment": 736
+   "jobs": 2678,
+   "apartment": 684
   },
   "GA": {
-   "jobs": 1511,
-   "apartment": 506
+   "jobs": 1493,
+   "apartment": 486
   },
   "HI": {
-   "jobs": 305,
+   "jobs": 307,
    "apartment": 12
   },
   "IA": {
-   "jobs": 275,
+   "jobs": 283,
    "apartment": 13
   },
   "ID": {
-   "jobs": 163,
+   "jobs": 166,
    "apartment": 18
   },
   "IL": {
-   "jobs": 1029,
-   "apartment": 103
+   "jobs": 1048,
+   "apartment": 105
   },
   "IN": {
-   "jobs": 931,
-   "apartment": 74
+   "jobs": 934,
+   "apartment": 73
   },
   "KS": {
-   "jobs": 309,
-   "apartment": 35
+   "jobs": 299,
+   "apartment": 33
   },
   "KY": {
-   "jobs": 459,
-   "apartment": 55
+   "jobs": 465,
+   "apartment": 54
   },
   "LA": {
-   "jobs": 415,
-   "apartment": 25
+   "jobs": 412,
+   "apartment": 24
   },
   "MA": {
-   "jobs": 854,
-   "apartment": 145
-  },
-  "MD": {
-   "jobs": 781,
+   "jobs": 842,
    "apartment": 142
   },
+  "MD": {
+   "jobs": 787,
+   "apartment": 139
+  },
   "ME": {
-   "jobs": 125,
+   "jobs": 127,
    "apartment": 1
   },
   "MI": {
-   "jobs": 848,
+   "jobs": 859,
    "apartment": 57
   },
   "MN": {
-   "jobs": 442,
-   "apartment": 65
+   "jobs": 437,
+   "apartment": 64
   },
   "MO": {
-   "jobs": 607,
-   "apartment": 77
+   "jobs": 589,
+   "apartment": 72
   },
   "MS": {
-   "jobs": 195,
-   "apartment": 11
+   "jobs": 193,
+   "apartment": 10
   },
   "MT": {
-   "jobs": 53,
+   "jobs": 54,
    "apartment": 2
   },
   "NC": {
-   "jobs": 2009,
-   "apartment": 623
+   "jobs": 2020,
+   "apartment": 640
   },
   "ND": {
-   "jobs": 95,
+   "jobs": 93,
    "apartment": 14
   },
   "NE": {
-   "jobs": 174,
+   "jobs": 176,
    "apartment": 11
   },
   "NH": {
-   "jobs": 190,
-   "apartment": 9
+   "jobs": 191,
+   "apartment": 10
   },
   "NJ": {
-   "jobs": 709,
+   "jobs": 710,
    "apartment": 98
   },
   "NM": {
    "jobs": 236,
-   "apartment": 36
+   "apartment": 37
   },
   "NV": {
-   "jobs": 304,
+   "jobs": 297,
    "apartment": 54
   },
   "NY": {
-   "jobs": 1248,
-   "apartment": 111
+   "jobs": 1241,
+   "apartment": 109
   },
   "OH": {
-   "jobs": 1784,
-   "apartment": 192
+   "jobs": 1746,
+   "apartment": 186
   },
   "OK": {
-   "jobs": 272,
-   "apartment": 38
+   "jobs": 261,
+   "apartment": 37
   },
   "OR": {
-   "jobs": 344,
-   "apartment": 92
+   "jobs": 348,
+   "apartment": 87
   },
   "PA": {
-   "jobs": 1506,
-   "apartment": 127
+   "jobs": 1531,
+   "apartment": 123
   },
   "RI": {
    "jobs": 93,
    "apartment": 3
   },
   "SC": {
-   "jobs": 1027,
-   "apartment": 211
+   "jobs": 1031,
+   "apartment": 217
   },
   "SD": {
-   "jobs": 70,
+   "jobs": 73,
    "apartment": 1
   },
   "TN": {
-   "jobs": 921,
-   "apartment": 223
+   "jobs": 924,
+   "apartment": 220
   },
   "TX": {
-   "jobs": 3952,
-   "apartment": 1093
+   "jobs": 3852,
+   "apartment": 1001
   },
   "UT": {
-   "jobs": 323,
-   "apartment": 43
+   "jobs": 321,
+   "apartment": 42
   },
   "VA": {
-   "jobs": 1555,
-   "apartment": 330
+   "jobs": 1576,
+   "apartment": 322
   },
   "VT": {
-   "jobs": 72,
+   "jobs": 71,
    "apartment": 0
   },
   "WA": {
-   "jobs": 700,
-   "apartment": 215
+   "jobs": 699,
+   "apartment": 207
   },
   "WI": {
    "jobs": 523,
@@ -257,57 +257,57 @@
   },
   "WV": {
    "jobs": 123,
-   "apartment": 16
+   "apartment": 15
   },
   "WY": {
-   "jobs": 43,
+   "jobs": 44,
    "apartment": 1
   }
  },
  "markets": {
   "arizona": {
-   "jobs": 897,
-   "apartment": 288
+   "jobs": 893,
+   "apartment": 285
   },
   "atlanta": {
-   "jobs": 1036,
-   "apartment": 357
+   "jobs": 1014,
+   "apartment": 341
   },
   "centralflorida": {
-   "jobs": 694,
-   "apartment": 188
+   "jobs": 664,
+   "apartment": 171
   },
   "centraltexas": {
-   "jobs": 838,
-   "apartment": 327
+   "jobs": 805,
+   "apartment": 297
   },
   "columbus": {
-   "jobs": 645,
-   "apartment": 121
+   "jobs": 638,
+   "apartment": 125
   },
   "denver": {
-   "jobs": 611,
-   "apartment": 241
+   "jobs": 598,
+   "apartment": 230
   },
   "houston": {
-   "jobs": 889,
-   "apartment": 254
+   "jobs": 862,
+   "apartment": 237
   },
   "nashville": {
-   "jobs": 453,
-   "apartment": 159
+   "jobs": 451,
+   "apartment": 157
   },
   "northcarolina": {
-   "jobs": 2083,
-   "apartment": 640
+   "jobs": 2097,
+   "apartment": 657
   },
   "northtexas": {
-   "jobs": 1466,
-   "apartment": 438
+   "jobs": 1443,
+   "apartment": 399
   },
   "southcarolina": {
-   "jobs": 1746,
-   "apartment": 538
+   "jobs": 1759,
+   "apartment": 554
   }
  }
 }

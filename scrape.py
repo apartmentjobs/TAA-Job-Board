@@ -156,8 +156,12 @@ def posted_on(s):
 
 
 def workday(url, details=True):
-    """details=False skips opening postings that don't list a "City, ST" (used for big non-apartment
-    companies, so they don't use up Workday's limit on how fast we can read)."""
+    """Workday boards. Workday only lets one visitor read so fast, so this reads in two passes:
+    1. North Carolina and South Carolina first (the board's state filter), opening postings that only
+       name a property so we can place them, the same as before the board went national;
+    2. then the rest of the US, reading only the job lists (no opening each posting), and stopping
+       quietly if Workday says we're going too fast. Jobs from pass 1 are never lost to pass 2.
+    details=False skips opening postings in pass 1 too (used for big non-apartment companies)."""
     u = urlparse(url)
     tenant = u.netloc.split(".")[0]
     parts = [p for p in u.path.split("/") if p and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]
@@ -166,13 +170,12 @@ def workday(url, details=True):
     page = f"https://{u.netloc}/{site}"
     S.get(page, timeout=TIMEOUT)  # load the careers page first, like a browser would
     headers = {"Content-Type": "application/json", "Origin": f"https://{u.netloc}", "Referer": page}
-    # Global companies: if the board has a country filter, keep it to the United States.
-    applied = {}
     try:
         first = call("POST", api, headers=headers,
                      json={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""}).json()
     except Exception:
         first = {}
+    carolinas, usa = {}, {}
 
     def scan(facets):
         for f in facets or []:
@@ -180,53 +183,76 @@ def workday(url, details=True):
             if vals and vals[0].get("facetParameter"):  # nested group of facets
                 scan(vals)
                 continue
-            if re.search(r"country", f.get("facetParameter", ""), re.I):
-                ids = [v["id"] for v in vals if re.fullmatch(r"united states( of america)?|usa?", (v.get("descriptor") or "").strip(), re.I)]
-                if ids and len(ids) < len(vals):
-                    applied[f["facetParameter"]] = ids
+            param = f.get("facetParameter", "")
+            ids = [v["id"] for v in vals if re.search(
+                r"north carolina|south carolina|^(us-)?(nc|sc)\b|\b(nc|sc)$|united states of america - (north|south) carolina",
+                (v.get("descriptor") or ""), re.I)]
+            if ids and re.search(r"state|region|province|location", param, re.I):
+                carolinas.setdefault(param, []).extend(ids)
+            if re.search(r"country", param, re.I):
+                us = [v["id"] for v in vals if re.fullmatch(r"united states( of america)?|usa?", (v.get("descriptor") or "").strip(), re.I)]
+                if us and len(us) < len(vals):
+                    usa[param] = us
 
     scan(first.get("facets"))
-    offset, total = 0, None
-    while True:
-        r = call("POST", api, headers=headers,
-                 json={"appliedFacets": applied, "limit": 20, "offset": offset, "searchText": ""})
-        d = r.json()
-        posts = d.get("jobPostings", [])
-        for j in posts:
-            if not j.get("externalPath"):
-                continue
-            loc = j.get("locationsText", "")  # e.g. "Raleigh, NC", "2 Locations" or just a property name
-            link = f"https://{u.netloc}/{site}{j['externalPath']}"
-            m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", loc)
-            if m:
-                yield job(j["title"], link, m.group(1), m.group(2), posted_on(j.get("postedOn")))
-                continue
-            got = us_loc(loc) if not re.match(r"\d+ Locations", loc) else None
-            if got:
-                yield job(j["title"], link, got[0], got[1], posted_on(j.get("postedOn")), extra=loc)
-                continue
-            if not details or NOT_FOR_BOARD.search(j.get("title") or ""):  # don't spend time opening it
-                yield job(j["title"], link, loc, "", posted_on(j.get("postedOn")))
-                continue
-            # No "City, ST": open the posting to see every location and the text.
-            try:
-                info = call("GET", f"https://{u.netloc}/wday/cxs/{tenant}/{site}{j['externalPath']}",
-                            headers=headers).json().get("jobPostingInfo", {})
-                time.sleep(1.5)  # Workday limits how fast we can read; stay well under it
-            except Exception:
-                info = {}
-            locs = [info.get("location")] + list(info.get("additionalLocations") or [])
-            locs = [l for l in locs if l] or [loc]
-            text = strip_html(info.get("jobDescription"))
-            for l in locs:
-                m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", l)
-                got = (m.group(1), m.group(2)) if m else us_loc(l) or (l, "")
-                yield job(j["title"], link, got[0], got[1], extra=text if len(locs) == 1 else "")
-        offset += 20
-        total = total or d.get("total", 0)  # Workday only reports the total on page 1
-        if not posts or offset >= total or offset > 2000:
-            break
-        time.sleep(3)
+    if carolinas:
+        k = sorted(carolinas, key=lambda p: ("state" not in p.lower() and "region" not in p.lower(), p))[0]
+        carolinas = {k: carolinas[k]}
+    seen = set()
+
+    def read(applied, open_postings, tries):
+        offset, total = 0, None
+        while True:
+            d = call("POST", api, tries=tries, headers=headers,
+                     json={"appliedFacets": applied, "limit": 20, "offset": offset, "searchText": ""}).json()
+            posts = d.get("jobPostings", [])
+            for j in posts:
+                if not j.get("externalPath") or j["externalPath"] in seen:
+                    continue
+                seen.add(j["externalPath"])
+                loc = j.get("locationsText", "")  # e.g. "Raleigh, NC", "2 Locations" or just a property name
+                link = f"https://{u.netloc}/{site}{j['externalPath']}"
+                posted = posted_on(j.get("postedOn"))
+                m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", loc)
+                if m:
+                    yield job(j["title"], link, m.group(1), m.group(2), posted)
+                    continue
+                got = us_loc(loc) if not re.match(r"\d+ Locations", loc) else None
+                if got:
+                    yield job(j["title"], link, got[0], got[1], posted, extra=loc)
+                    continue
+                if not open_postings or NOT_FOR_BOARD.search(j.get("title") or ""):
+                    yield job(j["title"], link, loc, "", posted)
+                    continue
+                # No "City, ST": open the posting to see every location and the text.
+                try:
+                    info = call("GET", f"https://{u.netloc}/wday/cxs/{tenant}/{site}{j['externalPath']}",
+                                headers=headers).json().get("jobPostingInfo", {})
+                    time.sleep(1)
+                except Exception:
+                    info = {}
+                locs = [info.get("location")] + list(info.get("additionalLocations") or [])
+                locs = [l for l in locs if l] or [loc]
+                text = strip_html(info.get("jobDescription"))
+                for l in locs:
+                    m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", l)
+                    got = (m.group(1), m.group(2)) if m else us_loc(l) or (l, "")
+                    yield job(j["title"], link, got[0], got[1], posted, extra=text if len(locs) == 1 else "")
+            offset += 20
+            total = total or d.get("total", 0)  # Workday only reports the total on page 1
+            if not posts or offset >= total or offset > 2000:
+                break
+            time.sleep(3)
+
+    if carolinas:
+        yield from read(carolinas, details, 5)
+    try:
+        yield from read(usa, details and not carolinas, 2)
+    except requests.HTTPError as ex:
+        if not carolinas:
+            raise
+        print(f"NOTE  {tenant}: stopped the rest-of-US pass ({ex.response.status_code if ex.response is not None else ex})",
+              file=sys.stderr)
 
 
 def ultipro(url):

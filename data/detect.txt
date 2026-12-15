@@ -1,43 +1,141 @@
-=== Healthcare Services Group
-url https://www.hcsgcorp.com/careers/
-status 200 final https://hcsgcareers.com/home len 35256
-  ats: https://internal-hcsgcorp.icims.com
-=== Securitas
-url https://www.securitasinc.com/careers/
-status 200 final https://www.securitasinc.com:443/career/ len 185912
-  ats: https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
-=== Aimbridge Hospitality
-url https://www.aimbridgehospitality.com/careers
-status 404 final https://www.aimbridgehospitality.com/careers len 888116
-=== Marsden Services
-url https://www.marsden.com/careers/
-status 200 final https://careers.marsden.com/ len 22623
-  link: https://careers.marsden.com/jobs/open-positions
-  link: https://careers.marsden.com/your-career-at-marsden
-  link: https://careers.marsden.com/
-  link: https://cdn.prod.website-files.com/6087649596387052f7cb5d06/css/marsden-careers.shared.a54fa8bb5.min.css
-=== Kastle
-url https://careers.kastle.com/api/jobs?page=1&limit=2
-status 200 final https://careers.kastle.com/api/jobs?page=1&limit=2 len 90389
-  ats: https://careers-kastle.icims.com/jobs/5753/login
-  ats: https://careers-kastle.icims.com/jobs/5850/login
-  ats: https://kastle.icims.com/icims2/servlet/icims2?module=AppInert&action=download&id=25269&hashed=-1200
-  ats: https://kastle.icims.com/icims2/servlet/icims2?module=AppInert&action=download&id=36933&hashed=766549494
-=== Public Storage
-url https://www.publicstoragejobs.com/search-jobs
-status 200 final https://www.publicstoragejobs.com/search-jobs len 949068
-  link: https://www.publicstoragejobs.com/#careers-overview
-  link: https://www.publicstoragejobs.com/favorite-jobs
-  link: https://www.publicstoragejobs.com/jobs/assistant-facilities-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167034055
-  link: https://www.publicstoragejobs.com/jobs/assistant-general-counsel-consumer-location-frisco-tx-united-states-jobs-category-legal-744000166738760
-  link: https://www.publicstoragejobs.com/jobs/assistant-general-counsel-real-estate-location-frisco-tx-united-states-jobs-category-legal-744000166737914
-  link: https://www.publicstoragejobs.com/jobs/business-intelligence-lead-location-frisco-tx-united-states-jobs-category-analyst-744000166735208
-  link: https://www.publicstoragejobs.com/jobs/commercial-leasing-manager-location-smyrna-ga-united-states-jobs-category-general-business-744000167010104
-  link: https://www.publicstoragejobs.com/jobs/construction-manager-location-frisco-tx-united-states-jobs-category-project-management-744000167035129
-  link: https://www.publicstoragejobs.com/jobs/customer-care-finance-manager-location-frisco-tx-united-states-jobs-category-finance-744000166736229
-  link: https://www.publicstoragejobs.com/jobs/customer-journey-insights-analyst-location-frisco-tx-united-states-jobs-category-customer-service-744000166529439
-  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-aiea-hi-united-states-jobs-category-customer-service-744000166521110
-  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-allen-park-mi-united-states-jobs-category-customer-service-744000167011795
-  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-boynton-beach-fl-united-states-jobs-category-customer-service-744000166573319
-  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-brockton-ma-united-states-jobs-category-customer-service-744000166687209
-  link: https://www.publicstoragejobs.com/jobs/customer-service-self-storage-manager-location-brownsburg-in-united-states-jobs-category-customer-service-744000166987015
+=== Sun Communities
+url https://www.suncommunities.com/careers/
+status 403 final https://www.suncommunities.com/careers/ len 386
+=== Life Care Services
+url https://www.lcs.com/careers/
+status 200 final https://www.lcs.com/careers/ len 143318
+  ats: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&#038;ccId=19000101_000001&#038;type=MP&#038;lang=en_US
+=== Erickson Senior Living
+url https://www.ericksonseniorliving.com/careers/
+status 200 final https://www.ericksonseniorlivingcareers.com/ len 50499
+  ats: https://erickson.wd108.myworkdayjobs.com/en-US/External/login
+=== Massey Services
+url https://www.masseyservices.com/careers/
+status 200 final https://www.masseyservices.com/careers/ len 125778
+  ats: https://masseyservices.wd5.myworkdayjobs.com/masseyservices
+=== HomeServe
+url https://www.homeserve.com/en-us/careers
+status 403 final https://www.homeserve.com/en-us/careers len 392
+=== Vivint
+url https://www.vivint.com/careers
+status 200 final https://www.vivint.com/company/careers len 147279
+  link: https://www.vivint.com/company/careers
+  link: https://www.vivint.com/company/careers/team/customer-service
+  link: https://www.vivint.com/company/careers/team/field-service
+  link: https://www.vivint.com/company/careers/team/finance
+  link: https://www.vivint.com/company/careers/team/human-resources
+  link: https://www.vivint.com/company/careers/team/inside-sales
+  link: https://www.vivint.com/company/careers/team/marketing
+  link: https://www.vivint.com/company/careers/team/sales
+  link: https://www.vivint.com/company/careers/team/supply-chain
+  link: https://www.vivint.com/company/careers/team/technology
+  link: https://www.vivint.com/sites/default/files/styles/desktop_1600_hq/public/image/2021-07/Careers-Hero-1600.jpg.webp?itok=nyFi-f0W
+  link: https://www.vivint.com/sites/default/files/styles/desktop_1880_hq/public/image/2021-07/Careers-Hero-1600.jpg.webp?itok=fE3jXem6
+  link: https://www.vivint.com/sites/default/files/styles/mobile_412_hq98/public/image/2021-07/Careers-Hero-520.jpg.webp?itok=wiH8PMrv
+  link: https://www.vivint.com/sites/default/files/styles/mobile_414_hq98/public/image/2021-07/Careers-Hero-520.jpg.webp?itok=NcTgvCmx
+  link: https://www.vivint.com/sites/default/files/styles/mobile_428_hq98/public/image/2021-07/Careers-Hero-520.jpg.webp?itok=dTaM4Vit
+=== ADT
+url https://jobs.adt.com/
+status 200 final https://jobs.adt.com/ len 1343900
+  ats: https://olivia.paradox.ai
+=== Apex Service Partners
+url https://www.apexservicepartners.com/careers
+status 200 final https://careers-apexservicepartners.icims.com/jobs/search?hashed=-625917716&mobile=false&width=1700&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300 len 71471
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/#/schema/logo/image/
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/#organization
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/#website
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/?s={search_term_string}
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/careers/
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/careers/#breadcrumb
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/careers/#primaryimage
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/wp-content/plugins/elementor-pro/assets/css/frontend-lite.min.css?ver=3.6.5
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.6.5
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.6.5
+  ats: https://c-13310-20221107-apexservicepartners-com.i.icims.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.6.5
+=== Lowes
+url https://talent.lowes.com/us/en
+status 200 final https://talent.lowes.com/us/en len 194352
+SIGNS: phenom
+  ats: https://assets.phenompeople.com
+  ats: https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png
+  ats: https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/uex/V1/apply-utils.umd.min.js
+  ats: https://cdn.phenompeople.com
+  ats: https://cdn.phenompeople.com/CareerConnectResources/CANVUS/canvas/icons/system-icons-1792587920521.svg
+  ats: https://cdn.phenompeople.com/CareerConnectResources/LOWEUS/canvas/default/common/canvas-global-branding1763014852158.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/LOWEUS/canvas/default/common/fontfaces/fontface-1763014851751.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/LOWEUS/canvas/dstenantcss/main1740406565803.css
+  ats: https://cdn.phenompeople.com/CareerConnectResources/LOWEUS/canvas/icons/custom-icons-1732098386536.svg
+  ats: https://cdn.phenompeople.com/CareerConnectResources/LOWEUS/images/Lowes-Careers_footer-logo-1659033537812.png
+  ats: https://cdn.phenompeople.com/CareerConnectResources/LOWEUS/images/Lowes-Careers_header-logo-1659033539473.png
+  ats: https://cdn.phenompeople.com/CareerConnectResources/common/js/canvas/bootstrap/phw-runner-1796275584658.js
+=== ISS Facility Services
+url https://www.issworld.com/en-us/careers
+status 404 final https://www.issworld.com/en-us/careers len 254857
+  link: https://jobs.issworld.com/search/?createNewAlert=false
+  link: https://www.issworld.com/careers/management-trainee-programme
+  link: https://www.issworld.com/careers/our-culture
+  link: https://www.issworld.com/careers/technology
+  link: https://www.issworld.com/careers/your-career-at-iss
+=== Five Star Senior Living
+url https://www.fivestarseniorliving.com/careers
+ERROR HTTPSConnectionPool(host='www.fivestarseniorliving.com', port=443): Max retries exceeded with url: /careers (Caused by NameResolutionError("HTTPSConnection(host='www.fivestarseniorliving.com', port=44
+=== Capital Senior Living / Sonida
+url https://www.sonidaseniorliving.com/careers
+status 200 final https://www.sonidaseniorliving.com/careers/ len 151684
+  ats: https://recruiting2.ultipro.com/CAP1017CSLC/JobBoard/9a56b039-d57d-4146-9a3f-afcb30f3356f/?q=&#038;o=postedDateDesc&#038;w=&#038;wc=&#038;we=&#038;wpst=
+=== Frontdoor
+url https://frontdoor.jobs/jobs/
+status 200 final https://frontdoor.jobs/jobs/ len 48556
+=== Hyatt
+url https://careers.hyatt.com/en-US/careers/jobs
+status 200 final https://careers.hyatt.com/en-US/careers/jobs len 4816
+=== Aimbridge
+url https://www.aimbridgehospitality.com/careers/
+status 404 final https://www.aimbridgehospitality.com/careers/ len 888116
+=== Sun Belt Rentals Canada
+url https://careers.sunbeltrentals.com/
+status 200 final https://careers.sunbeltrentals.com/ len 247442
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-auto-scroll.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-autoplay.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel-class-names.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/embla-carousel/embla-carousel.umd.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/font-awesome/css/all.css
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/CustomEase.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/ScrollTrigger.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/gsap/gsap.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/jquery/jquery-3.7.1.min.js
+  ats: https://cdn.sites.paradox.ai/common-libraries/magnific-popup/magnific-popup.css
+  ats: https://cdn.sites.paradox.ai/common-libraries/magnific-popup/magnific-popup.min.js
+  ats: https://cdn.sites.paradox.ai/media-public/13411/9def5baf-8d2b-11f0-9579-0affcad7d88b/document/1794373564629.pdf
+=== Mister Car Wash
+url https://careers.mistercarwash.com/
+status 200 final https://careers.mistercarwash.com/ len 60515
+  ats: https://dayforcehcm.com/
+  ats: https://dayforcehcm.com/CandidatePortal/en-US/mcw
+  ats: https://jobs.dayforcehcm.com/en-US/mcw/CANDIDATEPORTAL?departmentId=34
+  ats: https://jobs.dayforcehcm.com/en-US/mcw/CANDIDATEPORTAL?departmentId=39
+  ats: https://jobs.dayforcehcm.com/en-US/mcw/CANDIDATEPORTAL?searchText=Headquartered
+  ats: https://jobs.dayforcehcm.com/en-US/mcw/CANDIDATEPORTAL?searchText=Managed+Operations
+=== Entrata
+url https://jobs.lever.co/entrata
+status 200 final https://jobs.lever.co/entrata len 745132
+  ats: https://bugs.lever.co/js
+  ats: https://cdn.lever.co/fonts/Avenir/Avenir-Next-Pro-Regular.eot
+  ats: https://cdn.lever.co/fonts/Avenir/Avenir-Next-Pro-Regular.ttf
+  ats: https://cdn.lever.co/fonts/Avenir/Avenir-Next-Pro-Regular.woff
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Bold.eot
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Bold.eot?#iefix
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Bold.ttf
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Bold.woff
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Regular.eot
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Regular.eot?#iefix
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Regular.ttf
+  ats: https://cdn.lever.co/fonts/Lato2/Lato-Regular.woff
+=== Equity LifeStyle Properties
+url https://www.equitylifestyleproperties.com/careers
+status 404 final https://www.equitylifestyleproperties.com/careers len 17938
+  ats: https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS
+=== Spectrum Brands
+url https://www.spectrumbrands.com/careers
+ERROR HTTPSConnectionPool(host='www.spectrumbrands.com', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.spectrumbrands.com', port=443) at 0x75e3

@@ -10,7 +10,7 @@ searchable, Entryway-branded page for job seekers in every state.
 2. `scrape.py` visits each company where `enabled` is `yes` (8 at a time), keeps US jobs, and writes
    one file per state to `data/jobs/` (`NC.json`, `TX.json`, ...) plus `data/jobs/index.json` with the counts.
 3. `.github/workflows/scrape.yml` runs the scraper twice a day on GitHub (free).
-4. `entryway/index.html` is the job board. The site's home page sends people there. GitHub Pages (free)
+4. `index.html` is the job board (the site's home page; old /entryway/ links redirect there). GitHub Pages (free)
    hosts the site and republishes when the data changes.
 
 ## The job board page
@@ -19,7 +19,7 @@ searchable, Entryway-branded page for job seekers in every state.
 - City and Job type are multiple-select. Job types: Leasing, Property Management, Grounds, Porter, Maintenance, Sr. Maintenance, Other (worked out from the job title).
 - **Which jobs**: Apartment community jobs only, or also vendor & related jobs. Set each company's `industry` column in `employers.csv` to `apartment` or `similar`.
   For `similar` companies the scraper leaves out office and professional jobs (accounting, IT, HR, engineering, nursing, kitchen and so on; see `NOT_FOR_BOARD` in `scrape.py`).
-- Entryway Partner tag on jobs from the companies in `entryway/partners.json` (*benefits subject to availability).
+- Entryway Partner tag on jobs from the companies in `partners.json` (*benefits subject to availability).
 
 ## How jobs get a city
 Jobs outside NC keep the state and city the hiring site gives (the city is checked against that state's postal towns).
@@ -59,5 +59,5 @@ python scrape.py --reprocess  # just re-place the jobs already saved
 The Entryway page installs as a phone/desktop app (a web app, no app store needed). Open the page and tap **Get the app**:
 Android and Chrome show an install prompt; on iPhone it explains Share → Add to Home Screen.
 The app opens full-screen with the Entryway icon and still shows the last jobs it loaded when there's no signal.
-Files: `entryway/manifest.webmanifest`, `entryway/sw.js`, `entryway/icons/`. After changing `entryway/index.html`,
-bump `VERSION` in `entryway/sw.js` so installed apps pick up the new page.
+Files: `manifest.webmanifest`, `sw.js`, `icons/`. After changing `index.html`,
+bump `VERSION` in `sw.js` so installed apps pick up the new page.

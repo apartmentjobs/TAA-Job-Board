@@ -214,6 +214,20 @@
   .apply { border-radius:0; outline:3px solid var(--green); outline-offset:3px; margin:6px; padding:9px 18px; }
   .agency .apply { margin:auto 6px 6px; }
   .showmore { background:var(--sky); border:0; color:var(--navy); font-weight:600; padding:13px; }
+  /* pick jobs and copy them as a table (for sending to participants) */
+  .job { position:relative; }
+  .job h2 { padding-right:34px; }
+  .pick { position:absolute; top:14px; right:14px; display:flex; cursor:pointer; }
+  .pick input { width:20px; height:20px; accent-color:var(--navy); cursor:pointer; margin:0; }
+  .job.is-picked { outline:2px solid var(--navy); outline-offset:-2px; }
+  .selall { background:#fff; color:var(--navy); border:1px solid var(--navy); border-radius:0; padding:6px 12px; font-size:14px; font-weight:600; cursor:pointer; font-family:inherit; }
+  .selall:hover { background:var(--sky-bg); }
+  .countrow .btns { display:flex; gap:8px; flex-wrap:wrap; }
+  .selbar { position:sticky; bottom:0; z-index:5; display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:var(--navy); color:#fff; padding:10px 14px; margin:0 0 12px; box-shadow:0 -2px 10px rgba(0,0,0,.15); }
+  .selbar span { font-weight:600; margin-right:auto; }
+  .selbar button { font-family:inherit; font-size:14px; font-weight:600; padding:7px 14px; border:0; cursor:pointer; }
+  .selbar #copyTable { background:var(--green); color:var(--navy); }
+  .selbar #selClear { background:transparent; color:#fff; border:1px solid rgba(255,255,255,.6); }
   .showmore:hover { background:#5fc6ec; }
   .temp-hero { border:0; background:var(--green-bg); border-left:6px solid var(--green); }
   .temp-contact { border:0; }
@@ -321,11 +335,19 @@
 
   <div class="countrow">
     <p class="count" id="count" aria-live="polite"></p>
-    <button type="button" class="csv" id="csv" data-t="csv"></button>
+    <div class="btns">
+      <button type="button" class="selall" id="selAll"></button>
+      <button type="button" class="csv" id="csv" data-t="csv"></button>
+    </div>
   </div>
   <p class="note" data-t="partnerNote"></p>
   <div id="list"></div>
   <button class="showmore" id="showmore" type="button" hidden></button>
+  <div class="selbar" id="selbar" hidden>
+    <span id="selCount"></span>
+    <button type="button" id="copyTable"></button>
+    <button type="button" id="selClear"></button>
+  </div>
 
   </div>
 
@@ -368,6 +390,9 @@ const T = {
     partnerTag: "Entryway Partner*", partnerNote: "*Entryway Partner benefits subject to availability.",
     similarTag: "Related job · no housing benefit",
     csv: "Download CSV",
+    selectAll: n => `Select all (${n.toLocaleString()})`, selected: n => `${n} job${n === 1 ? "" : "s"} selected`,
+    copyTable: "Copy table", copied: n => `Copied ${n}! Paste into an email or doc`, copyFail: "Couldn't copy. Try again.",
+    clearSel: "Clear", colTitle: "Position", colCompany: "Company", colProperty: "Property", colCity: "City",
     apply: "View & apply", newTag: "New", entryTag: "Good first job",
     today: "Posted today", yesterday: "Posted yesterday", daysAgo: n => `Posted ${n} days ago`, onDate: d => `Posted ${d}`,
     empty: "No jobs match these filters right now.", clearAll: "Clear filters", widen: "Show all of NC", widenState: "Show all markets",
@@ -442,6 +467,9 @@ const T = {
     partnerTag: "Socio de Entryway*", partnerNote: "*Los beneficios de los socios de Entryway están sujetos a disponibilidad.",
     similarTag: "Empleo relacionado · sin beneficio de vivienda",
     csv: "Descargar CSV",
+    selectAll: n => `Seleccionar todos (${n.toLocaleString()})`, selected: n => `${n} empleo${n === 1 ? "" : "s"} seleccionado${n === 1 ? "" : "s"}`,
+    copyTable: "Copiar tabla", copied: n => `¡${n} copiados! Pégalos en un correo o documento`, copyFail: "No se pudo copiar. Inténtalo de nuevo.",
+    clearSel: "Quitar selección", colTitle: "Puesto", colCompany: "Empresa", colProperty: "Propiedad", colCity: "Ciudad",
     apply: "Ver y aplicar", newTag: "Nuevo", entryTag: "Buen primer empleo",
     today: "Publicado hoy", yesterday: "Publicado ayer", daysAgo: n => `Publicado hace ${n} días`, onDate: d => `Publicado el ${d}`,
     empty: "No hay empleos con estos filtros en este momento.", clearAll: "Borrar filtros", widen: "Ver todo Carolina del Norte", widenState: "Ver todos los mercados",
@@ -711,7 +739,9 @@ function card(j) {
     `<span class="tag">${esc(t("types")[j._type])}</span>`,
     (j.industry || "apartment") !== "apartment" && `<span class="tag similar">${t("similarTag")}</span>`,
   ].filter(Boolean).join("");
-  return `<article class="job${j._partner ? " is-partner" : ""}">
+  const k = jobKey(j), on = PICKED.has(k);
+  return `<article class="job${j._partner ? " is-partner" : ""}${on ? " is-picked" : ""}">
+    <label class="pick" title="${esc(t("copyTable"))}"><input type="checkbox" data-k="${esc(k)}"${on ? " checked" : ""} aria-label="${esc(j.title)}"></label>
     <h2><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
     <div class="co">${esc(j.employer)}</div>
     <div class="meta">${esc(where)}</div>
@@ -736,12 +766,70 @@ function render() {
   } else {
     $("list").innerHTML = list.slice(0, shown).map(card).join("");
   }
+  $("selAll").textContent = t("selectAll")(list.length);
+  $("selAll").hidden = !list.length;
+  showSelbar();
   const left = list.length - shown;
   $("showmore").hidden = left <= 0;
   $("showmore").textContent = t("showMore")(Math.min(left, PAGE));
 }
 
 function update() { shown = PAGE; buildMenus(); render(); }
+
+// ---------- pick jobs and copy them as a table (title linked to the posting, company, property, city) ----------
+const PICKED = new Map(); // key -> job, kept while filters change
+const jobKey = j => `${j.url}|${j.title}|${j.city || ""}|${j.state || ""}`;
+function showSelbar() {
+  $("selbar").hidden = !PICKED.size;
+  $("selCount").textContent = t("selected")(PICKED.size);
+  if (!$("copyTable").dataset.busy) $("copyTable").textContent = t("copyTable");
+  $("selClear").textContent = t("clearSel");
+}
+$("list").addEventListener("change", e => {
+  const box = e.target.closest(".pick input");
+  if (!box) return;
+  const j = filtered().find(x => jobKey(x) === box.dataset.k) || PICKED.get(box.dataset.k);
+  if (box.checked && j) PICKED.set(box.dataset.k, j); else PICKED.delete(box.dataset.k);
+  box.closest(".job").classList.toggle("is-picked", box.checked);
+  showSelbar();
+});
+$("selAll").onclick = () => {
+  filtered().forEach(j => PICKED.set(jobKey(j), j));
+  render();
+};
+$("selClear").onclick = () => { PICKED.clear(); render(); };
+$("copyTable").onclick = async () => {
+  const jobs = [...PICKED.values()];
+  const cityOf = j => j.city ? `${j.city}, ${j.state}` : (STATE_NAMES[j.state] || j.state || "");
+  const td = v => `<td style="border:1px solid #ccc;padding:4px 8px">${v}</td>`;
+  const th = v => `<th style="border:1px solid #ccc;padding:4px 8px;background:#eef6fb;text-align:left">${v}</th>`;
+  const html = `<table style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px">`
+    + `<tr>${[t("colTitle"), t("colCompany"), t("colProperty"), t("colCity")].map(th).join("")}</tr>`
+    + jobs.map(j => `<tr>${td(`<a href="${esc(j.url)}">${esc(j.title)}</a>`)}${td(esc(j.employer))}${td(esc(j.property || ""))}${td(esc(cityOf(j)))}</tr>`).join("")
+    + `</table>`;
+  const text = [[t("colTitle"), t("colCompany"), t("colProperty"), t("colCity"), "Link"].join("\t"),
+    ...jobs.map(j => [j.title, j.employer, j.property || "", cityOf(j), j.url].join("\t"))].join("\n");
+  const btn = $("copyTable");
+  let ok = false;
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([text], { type: "text/plain" }) })]);
+    ok = true;
+  } catch (e) {
+    // Older browsers: copy a hidden copy of the table the old way.
+    const box = document.createElement("div");
+    box.style.cssText = "position:fixed;left:-9999px;top:0";
+    box.innerHTML = html;
+    document.body.appendChild(box);
+    const r = document.createRange(); r.selectNodeContents(box);
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    try { ok = document.execCommand("copy"); } catch (e2) {}
+    sel.removeAllRanges(); box.remove();
+  }
+  btn.dataset.busy = "1";
+  btn.textContent = ok ? t("copied")(jobs.length) : t("copyFail");
+  setTimeout(() => { delete btn.dataset.busy; showSelbar(); }, 2500);
+};
 
 // Download the jobs that match the current filters (for staff job scrubs).
 function downloadCSV() {

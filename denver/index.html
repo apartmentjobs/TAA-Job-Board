@@ -253,7 +253,7 @@
 <body>
 <div class="topbar">
   <div class="wrap">
-    <a class="logo" href="https://entrywaytalent.org" target="_blank" rel="noopener"><img src="entryway-nc-logo.png" width="173" height="62" alt="Entryway North Carolina"></a>
+    <a class="logo" id="logoLink" href="denver/"><img id="logoImg" src="logos/denver.png" width="187" height="62" alt="Entryway Denver"></a>
     <nav class="links" aria-label="Entryway links">
       <a href="https://entrywaytalent.org" target="_blank" rel="noopener" data-t="linkEntryway"></a>
       <a href="https://entrywaytalent.org/program-partners/" target="_blank" rel="noopener" data-t="linkPartners"></a>
@@ -682,6 +682,10 @@ function buildMenus() {
     ...MARKETS.map(m => [m.slug, n(m.slug) != null ? `${m.name} (${n(m.slug).toLocaleString()})` : m.name])], picked);
   $("areaBox").hidden = picked !== "northcarolina";
   const m = marketBySlug(picked);
+  // Logo: the national one on the main page, the market's own logo (linking to its page) on a market page.
+  $("logoImg").src = `logos/${m ? m.slug : "national"}.png`;
+  $("logoImg").alt = m ? `Entryway ${m.name}` : "Entryway";
+  $("logoLink").href = siteRoot() + (m ? m.slug + "/" : "");
   document.querySelector("h1").textContent = m ? t("titleIn")(m.name) : t("title");
   document.title = `${m ? t("titleIn")(m.name) : t("title")} | Entryway`;
   setOptions($("area"), AREA_ORDER.map(a => [a, t("areas")[a]]), $("area").value || "nc");

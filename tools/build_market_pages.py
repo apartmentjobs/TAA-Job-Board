@@ -15,6 +15,10 @@ for m in markets:
     out = page.replace("<head>", '<head>\n<base href="../">', 1)
     out = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", out, count=1)
     out = re.sub(r'(<meta property="og:title" content=")[^"]*', rf"\g<1>{title}", out, count=1)
+    # Start with this market's logo so the national one doesn't flash first.
+    out = out.replace('src="logos/national.png"', f'src="logos/{m["slug"]}.png"', 1)
+    out = out.replace('alt="Entryway"></a>', f'alt="Entryway {m["name"]}"></a>', 1)
+    out = out.replace('<a class="logo" id="logoLink" href="./">', f'<a class="logo" id="logoLink" href="{m["slug"]}/">', 1)
     d = ROOT / m["slug"]
     d.mkdir(exist_ok=True)
     (d / "index.html").write_text(out)

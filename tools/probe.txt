@@ -1,2 +1,4 @@
-oracle,https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
-phenom,https://talent.lowes.com/us/en
+icims,https://careers-apexservicepartners.icims.com/
+adp,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&type=MP&lang=en_US
+ultipro,https://recruiting2.ultipro.com/CAP1017CSLC/JobBoard/9a56b039-d57d-4146-9a3f-afcb30f3356f/
+lever,https://jobs.lever.co/entrata

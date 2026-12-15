@@ -1025,7 +1025,7 @@ KEEP = ("title", "url", "posted_at", "pay_range", "employer", "state", "city", "
 def write(unique, tracking_since, report, placer, states_since=None):
     seen, by_state = set(), {}
     for j in unique:  # dedupe (multi-location postings can repeat)
-        k = (j["employer"], j["title"], j["city"], j["state"], j["url"])
+        k = (j["employer"], j["title"], j.get("city"), j.get("state"), j["url"])
         if k not in seen:
             seen.add(k)
             by_state.setdefault(j["state"], []).append({f: j.get(f) for f in KEEP if j.get(f) not in (None, "")})

@@ -6,7 +6,7 @@ on:
     - cron: "17 19 * * *"   # 2:17 PM Eastern (catches Workday sites that are down for weekend maintenance in the morning)
   workflow_dispatch:
   push:
-    branches: [national]
+    branches: [entryway-job-board]
     paths: ["scrape.py", "places.py", "employers.csv"]
 
 permissions:

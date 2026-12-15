@@ -143,6 +143,7 @@
 
   /* tabs + temp jobs */
   .tabs { display:flex; gap:8px; margin:16px 0 0; flex-wrap:wrap; }
+  .tabs[hidden] { display:none; }
   .tab { flex:1 1 220px; padding:12px 14px; border-radius:12px; border:1px solid var(--line); background:#fff; color:var(--navy);
          font-size:16px; font-weight:700; cursor:pointer; text-align:left; }
   .tab[aria-selected="true"] { background:var(--navy); color:#fff; border-color:var(--navy); }
@@ -154,6 +155,7 @@
   .temp-h { font-size:17px; margin:18px 2px 8px; color:var(--navy); }
   .temp-steps { margin:0; padding-left:22px; }
   .temp-steps li { margin:0 0 6px; }
+  .temp-referral { background:#fff8e1; border-left:6px solid #f2b705; padding:12px 14px; margin:14px 0 4px; font-size:16px; color:var(--ink); }
   .agencies { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:10px; }
   .agency { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; gap:6px; }
   .agency h4 { margin:0; font-size:17px; }
@@ -295,6 +297,7 @@
     </div>
     <h3 class="temp-h" data-t="tempStepsTitle"></h3>
     <ol class="temp-steps" id="tempSteps"></ol>
+    <div class="temp-referral" id="tempReferral"></div>
     <h3 class="temp-h" data-t="tempAgenciesTitle"></h3>
     <div class="agencies" id="agencies"></div>
     <div class="temp-contact" id="tempContact"></div>
@@ -407,7 +410,8 @@ const T = {
     tempTitle: "Need work now? Try a temp agency",
     tempIntro: "Temp agencies place people at apartment communities for a few days, weeks or months while the community fills a spot. The agency is your employer and pays you, often weekly. Many temp jobs turn into permanent jobs (\"temp-to-hire\"), and it's one of the fastest ways to start earning and build apartment experience.",
     tempStepsTitle: "How it works",
-    tempSteps: ["Apply or send your resume to one or more of the agencies below.",
+    tempReferral: `<b>Important:</b> when the form asks <b>"Who referred you?"</b> or <b>"How did you hear about us?"</b>, always put <b>Entryway</b>.`,
+    tempSteps: ["Apply or send your resume to one or more of the agencies below. Where it asks who referred you or how you heard about them, put \"Entryway.\"",
                 "Email us which agencies you applied with (see below).",
                 "We'll reach out to the agency and connect you with them personally."],
     tempAgenciesTitle: "Temp agencies we work with",
@@ -484,7 +488,8 @@ const T = {
     tempTitle: "¿Necesitas trabajo ya? Prueba una agencia temporal",
     tempIntro: "Las agencias temporales colocan a personas en comunidades de apartamentos por días, semanas o meses mientras la comunidad llena un puesto. La agencia es tu empleador y te paga, muchas veces cada semana. Muchos empleos temporales se convierten en permanentes (\"temp-to-hire\"), y es una de las formas más rápidas de empezar a ganar dinero y tener experiencia en apartamentos.",
     tempStepsTitle: "Cómo funciona",
-    tempSteps: ["Aplica o envía tu currículum a una o más de las agencias de abajo.",
+    tempReferral: `<b>Importante:</b> cuando el formulario pregunte <b>"Who referred you?"</b> (¿Quién te recomendó?) o <b>"How did you hear about us?"</b> (¿Cómo supiste de nosotros?), siempre escribe <b>Entryway</b>.`,
+    tempSteps: ["Aplica o envía tu currículum a una o más de las agencias de abajo. Donde pregunte quién te recomendó o cómo supiste de ellos, escribe \"Entryway\".",
                 "Escríbenos para decirnos con qué agencias aplicaste (ver abajo).",
                 "Nos comunicaremos con la agencia para conectarte con ellos personalmente."],
     tempAgenciesTitle: "Agencias temporales con las que trabajamos",
@@ -684,6 +689,9 @@ function buildMenus() {
   setOptions($("market"), [[ALL, t("allMarkets")],
     ...MARKETS.map(m => [m.slug, n(m.slug) != null ? `${m.name} (${n(m.slug).toLocaleString()})` : m.name])], picked);
   $("areaBox").hidden = picked !== "northcarolina";
+  // Temp agencies are an Entryway NC program: the tab only shows on the North Carolina page.
+  document.querySelector("nav.tabs").hidden = picked !== "northcarolina";
+  if (picked !== "northcarolina" && !$("tempPanel").hidden) showTab("board");
   const m = marketBySlug(picked);
   // Logo: the national one on the main page, the market's own logo (linking to its page) on a market page.
   $("logoImg").src = `logos/${m ? m.slug : "national"}.png`;
@@ -900,18 +908,18 @@ addEventListener("online", setOffline); addEventListener("offline", setOffline);
 
 // ---------- temp agencies ----------
 const AGENCIES = [
-  { name: "InterSolutions", close: true, url: "https://jobs.intersolutions.com/",
-    en: ["Staffing only for apartment communities: leasing, maintenance, porter and office.", "Search jobs & apply"],
-    es: ["Agencia solo para comunidades de apartamentos: alquileres, mantenimiento, limpieza y oficina.", "Buscar empleos y aplicar"] },
+  { name: "InterSolutions", close: true, url: "https://intersolutions.zenople.com/apply/ISI",
+    en: ["Staffing only for apartment communities: leasing, maintenance, porter and office.", "Apply"],
+    es: ["Agencia solo para comunidades de apartamentos: alquileres, mantenimiento, limpieza y oficina.", "Aplicar"] },
   { name: "The Liberty Group", close: true, url: "https://thelibertygroup.com/submit-your-resume/",
     en: ["Apartment staffing since 1977. Send your resume and they'll match you with jobs.", "Submit your resume"],
     es: ["Agencia para apartamentos desde 1977. Envía tu currículum y te buscarán empleos.", "Enviar currículum"] },
   { name: "Career Strategies", close: true, url: "https://www.csi4jobs.com/submit-resume",
     en: ["Property management staffing with an office in Charlotte.", "Submit your resume"],
     es: ["Agencia de administración de propiedades con oficina en Charlotte.", "Enviar currículum"] },
-  { name: "Full House Marketing", close: true, url: "https://fullhousemarketing.com/find-work/",
-    en: ["North Carolina-based apartment staffing, with offices in the Triangle and Charlotte.", "Find work"],
-    es: ["Agencia de Carolina del Norte para apartamentos, con oficinas en el Triángulo y Charlotte.", "Buscar trabajo"] },
+  { name: "Full House Marketing", close: true, url: "https://hrcenter.ontempworks.com/en/FullHouseMarketingNC/",
+    en: ["North Carolina-based apartment staffing, with offices in the Triangle and Charlotte.", "Register"],
+    es: ["Agencia de Carolina del Norte para apartamentos, con oficinas en el Triángulo y Charlotte.", "Registrarse"] },
   { name: "BGSF", close: false, url: "https://jobs.bgsf.com/JobSearch?l=Charlotte%2C%20NC",
     en: ["Large property management staffing firm with Charlotte-area jobs. Apply to a job to get into their system.", "Search jobs & apply"],
     es: ["Agencia grande de administración de propiedades con empleos en el área de Charlotte. Aplica a un empleo para entrar en su sistema.", "Buscar empleos y aplicar"] },
@@ -923,6 +931,7 @@ function renderTemp() {
       <h4>${esc(a.name)}</h4><p>${esc(a[lang][0])}</p>
       <a class="apply" href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a[lang][1])} →</a></div>`).join("");
   $("tempContact").innerHTML = t("tempContact");
+  $("tempReferral").innerHTML = t("tempReferral");
 }
 function showTab(which) {
   const temp = which === "temp";

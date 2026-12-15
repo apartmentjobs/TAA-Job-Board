@@ -1,6 +1,6 @@
-// Entryway NC Jobs app: keeps the page working offline and shows the last jobs it loaded.
+// Entryway Jobs app: keeps the page working offline and shows the last jobs it loaded.
 // Bump VERSION when index.html or the icons change so phones pick up the new page.
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "entryway-jobs-" + VERSION;
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./entryway-nc-logo.png",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png", "./icons/favicon-32.png"];

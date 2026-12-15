@@ -1,9 +1,9 @@
-"""TAA job board scraper.
+"""Entryway job board scraper (national).
 
-Reads employers.csv, pulls open jobs from each employer's hiring system,
-keeps NC jobs (plus Greater Charlotte jobs in York/Lancaster SC), works out the
-city even when a site only lists a property name (see places.py), tags
-Triangle-area ones, and writes data/jobs.json.
+Reads employers.csv, pulls open US jobs from each employer's hiring system,
+works out the city and state even when a site only lists a property name
+(see places.py), and writes one file per state to data/jobs/ (XX.json) plus
+data/jobs/index.json with the counts the page needs to build its State menu.
 
 Run:           python scrape.py
 Re-place only: python scrape.py --reprocess   (no scraping; re-runs the location
@@ -24,7 +24,8 @@ from places import Placer, key
 
 ROOT = Path(__file__).resolve().parent
 EMPLOYERS = ROOT / "employers.csv"
-OUT = ROOT / "data" / "jobs.json"
+OUT_DIR = ROOT / "data" / "jobs"
+LEGACY = ROOT / "data" / "jobs.json"  # the old single NC file, read once so "first seen" dates carry over
 TODAY = date.today().isoformat()
 
 S = requests.Session()
@@ -38,24 +39,30 @@ TIMEOUT = 30
 HTML = {"Accept": "text/html,application/xhtml+xml,*/*;q=0.8"}  # some sites send JSON unless asked for HTML
 
 
-def call(method, url, tries=5, **kw):
+def call(method, url, tries=6, **kw):
     """GET/POST with polite retries when a site says 'too many requests'."""
     for i in range(tries):
         r = S.request(method, url, timeout=TIMEOUT, **kw)
         if r.status_code not in (429, 503) or i == tries - 1:
             r.raise_for_status()
             return r
-        wait = int(r.headers.get("Retry-After", 0) or 0) or 10 * (i + 1)
-        time.sleep(min(wait, 60))
+        wait = int(r.headers.get("Retry-After", 0) or 0) or 15 * (i + 1)
+        time.sleep(min(wait, 90))
 
-# Cities counted as "Triangle" (Wake, Durham, Orange, Johnston, Chatham + nearby).
-TRIANGLE = {
-    "raleigh", "durham", "chapel hill", "carrboro", "cary", "apex", "morrisville",
-    "wake forest", "garner", "holly springs", "fuquay-varina", "fuquay varina",
-    "knightdale", "wendell", "zebulon", "rolesville", "hillsborough", "clayton",
-    "smithfield", "pittsboro", "mebane", "research triangle park", "rtp",
-    "creedmoor", "youngsville", "benson", "angier", "siler city", "sanford",
-}
+# Companies outside the apartment industry ("similar" in employers.csv) post lots of
+# office and professional jobs. Leave those out so the board stays about jobs
+# participants are going for.
+NOT_FOR_BOARD = re.compile(
+    r"director|vice president|\bvp\b|\bsvp\b|chief|counsel|attorney|paralegal|analyst|software|developer|"
+    r"data scien|scientist|architect|accountant|accounting|\bcpa\b|financ|payroll|\btax\b|audit|actuar|treasury|"
+    r"nurse|\brn\b|\blpn\b|\bcna\b|physician|pharmac|therapist|clinical|caregiver|dietitian|"
+    r"intern\b|internship|co-op|recruiter|talent acquisition|human resources|\bhr\b|"
+    r"marketing manager|product manager|program manager|engineering manager|"
+    r"\bit\b|information technology|cyber|devops|cloud|network engineer|systems engineer|"
+    r"design engineer|project engineer|mechanical engineer|electrical engineer|controls engineer|application engineer|"
+    r"account executive|executive assistant|legal|compliance manager|procurement|buyer|"
+    r"chef|cook\b|sous|bartender|server\b|banquet|sommelier|spa\b|massage|lifeguard|golf",
+    re.I)
 
 CATEGORIES = [  # first match wins
     ("maintenance", r"mainten|technician|\btech\b|make.?ready|hvac|service (tech|manager)|engineer|painter|electric|plumb"),
@@ -92,6 +99,26 @@ def strip_html(h, limit=4000):
     return re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", h or "")))[:limit]
 
 
+def us_loc(text):
+    """Pull (city, state code) out of location text like "Raleigh, NC", "Cincinnati, Ohio, USA",
+    "Milwaukee-Wisconsin-United States of America" or "CAM29: Site, 1 Main St, Landover, MD, 20785 USA"."""
+    from places import norm_state, US_CODES
+    text = text or ""
+    m = re.search(r"\bUSA?\s*-\s*([A-Z]{2})\s*-\s*([A-Za-z][A-Za-z .'-]*?)(?:\s+-\s+|$)", text)  # "Client Site - USA - FL - Tampa - ..."
+    if m and m.group(1) in US_CODES:
+        return m.group(2).strip(), m.group(1)
+    hits = [m for m in re.finditer(r"([A-Za-z][A-Za-z .'-]*?),\s*([A-Z]{2})\b(?:,?\s*\d{5}(?:-\d{4})?)?", text)
+            if m.group(2) in US_CODES]
+    if hits:
+        return hits[-1].group(1).strip(), hits[-1].group(2)
+    parts = [p.strip() for p in re.split(r"\s*[,|]\s*|\s+-\s+|(?<=[a-z])-(?=[A-Z])", text) if p.strip()]
+    for i, p in enumerate(parts):
+        st = norm_state(p) if len(p) > 2 and p.lower() not in ("usa", "us") else ""
+        if st and norm_state(p) and len(p.split()) <= 3 and i > 0:
+            return parts[i - 1], st
+    return None
+
+
 def fmt_pay(lo, hi, per=None):
     if not lo and not hi:
         return None
@@ -116,7 +143,25 @@ def greenhouse(url):
                   extra=offices + " " + strip_html(j.get("content")))
 
 
-def workday(url):
+def posted_on(s):
+    """Workday's "Posted Today" / "Posted 3 Days Ago" -> a date."""
+    from datetime import timedelta
+    s = (s or "").lower()
+    if "today" in s:
+        return TODAY
+    if "yesterday" in s:
+        return (date.today() - timedelta(days=1)).isoformat()
+    m = re.search(r"(\d+)\+? days? ago", s)
+    return (date.today() - timedelta(days=int(m.group(1)))).isoformat() if m and "+" not in s else None
+
+
+def workday(url, details=True, passes=("carolinas", "usa")):
+    """Workday boards. Workday only lets one visitor read so fast, so this reads in two passes:
+    1. North Carolina and South Carolina first (the board's state filter), opening postings that only
+       name a property so we can place them, the same as before the board went national;
+    2. then the rest of the US, reading only the job lists (no opening each posting), and stopping
+       quietly if Workday says we're going too fast. Jobs from pass 1 are never lost to pass 2.
+    details=False skips opening postings in pass 1 too (used for big non-apartment companies)."""
     u = urlparse(url)
     tenant = u.netloc.split(".")[0]
     parts = [p for p in u.path.split("/") if p and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]
@@ -125,13 +170,12 @@ def workday(url):
     page = f"https://{u.netloc}/{site}"
     S.get(page, timeout=TIMEOUT)  # load the careers page first, like a browser would
     headers = {"Content-Type": "application/json", "Origin": f"https://{u.netloc}", "Referer": page}
-    # If the board has a state/region filter, use it so we only look at NC (and SC) jobs.
-    applied = {}
     try:
         first = call("POST", api, headers=headers,
                      json={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""}).json()
     except Exception:
-        first = {}  # no filter: fall back to reading every posting
+        first = {}
+    carolinas, usa = {}, {}
 
     def scan(facets):
         for f in facets or []:
@@ -139,48 +183,78 @@ def workday(url):
             if vals and vals[0].get("facetParameter"):  # nested group of facets
                 scan(vals)
                 continue
+            param = f.get("facetParameter", "")
             ids = [v["id"] for v in vals if re.search(
                 r"north carolina|south carolina|^(us-)?(nc|sc)\b|\b(nc|sc)$|united states of america - (north|south) carolina",
                 (v.get("descriptor") or ""), re.I)]
-            if ids and re.search(r"state|region|province|location", f.get("facetParameter", ""), re.I):
-                applied.setdefault(f["facetParameter"], []).extend(ids)
+            if ids and re.search(r"state|region|province|location", param, re.I):
+                carolinas.setdefault(param, []).extend(ids)
+            if re.search(r"country", param, re.I):
+                us = [v["id"] for v in vals if re.fullmatch(r"united states( of america)?|usa?", (v.get("descriptor") or "").strip(), re.I)]
+                if us and len(us) < len(vals):
+                    usa[param] = us
 
     scan(first.get("facets"))
-    if applied:
-        k = sorted(applied, key=lambda p: ("state" not in p.lower() and "region" not in p.lower(), p))[0]
-        applied = {k: applied[k]}
-    offset, total = 0, None
-    while True:
-        r = call("POST", api, headers=headers,
-                 json={"appliedFacets": applied, "limit": 20, "offset": offset, "searchText": ""})
-        d = r.json()
-        posts = d.get("jobPostings", [])
-        for j in posts:
-            loc = j.get("locationsText", "")  # e.g. "Raleigh, NC", "2 Locations" or just a property name
-            link = f"https://{u.netloc}/{site}{j['externalPath']}"
-            m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", loc)
-            if m:
-                yield job(j["title"], link, m.group(1), m.group(2))
-                continue
-            # No "City, ST": open the posting to see every location and the text.
-            try:
-                info = call("GET", f"https://{u.netloc}/wday/cxs/{tenant}/{site}{j['externalPath']}",
-                            headers=headers).json().get("jobPostingInfo", {})
-                time.sleep(0.5)
-            except Exception:
-                info = {}
-            locs = [info.get("location")] + list(info.get("additionalLocations") or [])
-            locs = [l for l in locs if l] or [loc]
-            text = strip_html(info.get("jobDescription"))
-            for l in locs:
-                m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", l)
-                yield job(j["title"], link, m.group(1) if m else l, m.group(2) if m else "",
-                          extra=text if len(locs) == 1 else "")
-        offset += 20
-        total = total or d.get("total", 0)  # Workday only reports the total on page 1
-        if not posts or offset >= total or offset > 2000:
-            break
-        time.sleep(2)
+    if carolinas:
+        k = sorted(carolinas, key=lambda p: ("state" not in p.lower() and "region" not in p.lower(), p))[0]
+        carolinas = {k: carolinas[k]}
+    seen = set()
+
+    def read(applied, open_postings, tries):
+        offset, total = 0, None
+        while True:
+            d = call("POST", api, tries=tries, headers=headers,
+                     json={"appliedFacets": applied, "limit": 20, "offset": offset, "searchText": ""}).json()
+            posts = d.get("jobPostings", [])
+            for j in posts:
+                if not j.get("externalPath") or j["externalPath"] in seen:
+                    continue
+                seen.add(j["externalPath"])
+                loc = j.get("locationsText", "")  # e.g. "Raleigh, NC", "2 Locations" or just a property name
+                link = f"https://{u.netloc}/{site}{j['externalPath']}"
+                posted = posted_on(j.get("postedOn"))
+                m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", loc)
+                if m:
+                    yield job(j["title"], link, m.group(1), m.group(2), posted)
+                    continue
+                got = us_loc(loc) if not re.match(r"\d+ Locations", loc) else None
+                if got:
+                    yield job(j["title"], link, got[0], got[1], posted, extra=loc)
+                    continue
+                if not open_postings or NOT_FOR_BOARD.search(j.get("title") or ""):
+                    yield job(j["title"], link, loc, "", posted)
+                    continue
+                # No "City, ST": open the posting to see every location and the text.
+                try:
+                    info = call("GET", f"https://{u.netloc}/wday/cxs/{tenant}/{site}{j['externalPath']}",
+                                headers=headers).json().get("jobPostingInfo", {})
+                    time.sleep(1)
+                except Exception:
+                    info = {}
+                locs = [info.get("location")] + list(info.get("additionalLocations") or [])
+                locs = [l for l in locs if l] or [loc]
+                text = strip_html(info.get("jobDescription"))
+                for l in locs:
+                    m = re.match(r"(?:[A-Z]{2}\s*-\s*)?([^,]+),\s*([A-Z]{2})\b", l)
+                    got = (m.group(1), m.group(2)) if m else us_loc(l) or (l, "")
+                    yield job(j["title"], link, got[0], got[1], posted, extra=text if len(locs) == 1 else "")
+            offset += 20
+            total = total or d.get("total", 0)  # Workday only reports the total on page 1
+            if not posts or offset >= total or offset > 2000:
+                break
+            time.sleep(3)
+
+    if carolinas and "carolinas" in passes:
+        yield from read(carolinas, details, 5)
+    if "usa" not in passes:
+        return
+    try:
+        yield from read(usa, details and not carolinas, 2)
+    except requests.HTTPError as ex:
+        if not carolinas:
+            raise
+        print(f"NOTE  {tenant}: stopped the rest-of-US pass ({ex.response.status_code if ex.response is not None else ex})",
+              file=sys.stderr)
 
 
 def ultipro(url):
@@ -314,21 +388,18 @@ def breezy(url):
 
 
 def radancy(url):
-    """Radancy/TMP career sites, e.g. jobs.greystar.com. Pulls the NC and SC state facets."""
+    """Radancy/TMP career sites, e.g. jobs.greystar.com. Pulls the United States country facet."""
     u = urlparse(url)
     base = f"https://{u.netloc}"
     page = S.get(f"{base}/search-jobs", headers=HTML, timeout=TIMEOUT).text
     org = re.search(r"/job/[^\"]+?/(\d+)/\d+\"", page).group(1)
-    for region, name in (("6252001-4482348", "North Carolina"), ("6252001-4597040", "South Carolina")):
+    for _ in (1,):  # every job; ones outside the US are dropped when they're placed
         cur, pages = 1, 1
-        while cur <= pages and cur <= 30:
-            params = {"ActiveFacetID": region, "CurrentPage": cur, "RecordsPerPage": 100, "Distance": 50,
+        while cur <= pages and cur <= 80:
+            params = {"ActiveFacetID": 0, "CurrentPage": cur, "RecordsPerPage": 100, "Distance": 50,
                       "RadiusUnitType": 0, "Keywords": "", "Location": "", "ShowRadius": "False",
                       "IsPagination": "True" if cur > 1 else "False", "CustomFacetName": "", "FacetTerm": "",
-                      "FacetType": 0, "FacetFilters[0].ID": region, "FacetFilters[0].FacetType": 3,
-                      "FacetFilters[0].Count": 0, "FacetFilters[0].Display": name,
-                      "FacetFilters[0].IsApplied": "true", "FacetFilters[0].FieldName": "",
-                      "SearchResultsModuleName": "Search Results", "SearchFiltersModuleName": "Search Filters",
+                      "FacetType": 0, "SearchResultsModuleName": "Search Results", "SearchFiltersModuleName": "Search Filters",
                       "SortCriteria": 0, "SortDirection": 0, "SearchType": 5, "OrganizationIds": org}
             html = call("GET", f"{base}/search-jobs/results", params=params,
                         headers={"X-Requested-With": "XMLHttpRequest"}).json().get("results", "")
@@ -348,12 +419,12 @@ def radancy(url):
 
 
 def icims(url):
-    """iCIMS job boards (careers-xxx.icims.com). Uses the NC location filter."""
+    """iCIMS job boards (careers-xxx.icims.com). United States jobs (location filter 12781 = USA)."""
     u = urlparse(url)
     base = f"https://{u.netloc}"
     pr = 0
-    while pr < 40:
-        r = call("GET", f"{base}/jobs/search", headers=HTML, params={"ss": 1, "searchLocation": "12781-12817-", "pr": pr, "in_iframe": 1})
+    while pr < 150:
+        r = call("GET", f"{base}/jobs/search", headers=HTML, params={"ss": 1, "searchLocation": "12781--", "pr": pr, "in_iframe": 1})
         rows = re.split(r'<div class="row"', r.text)[1:]
         found = 0
         for row in rows:
@@ -364,13 +435,24 @@ def icims(url):
             link = re.sub(r"[?&]in_iframe=1", "", m.group(1).replace("&amp;", "&"))
             title = strip_html(m.group(2)).strip()
             header = strip_html((re.search(r'class="col-xs-6 header left">(.*?)</div>', row, re.S) or [None, ""])[1])
-            locs = re.findall(r"[A-Z]{2}-[A-Z]{2}-[^|]+", header) or [header.split(":")[-1]]
-            prop = strip_html((re.search(r'(?:Property|Property Name|Community|Community Name)</span>\s*</dt>\s*<dd[^>]*>(.*?)</dd>',
-                                         row, re.S) or [None, ""])[1]).strip()
+            locs = re.findall(r"[A-Z]{2}-[A-Z]{2}-[^|]+", header)
+            field = lambda name: strip_html((re.search(r'(?:%s)(?:</span>)?\s*</dt>\s*<dd[^>]*>(.*?)</dd>' % name, row, re.S)
+                                             or [None, ""])[1]).strip()
+            prop = field("Property|Property Name|Community|Community Name")
+            pay = field("Compensation Range|Pay Range|Salary Range|Pay Rate") or None
+            posted = re.search(r'Posted Date</dt>\s*<dd[^>]*><span title="(\d+)/(\d+)/(\d{4})', row)
+            posted = f"{posted.group(3)}-{int(posted.group(1)):02d}-{int(posted.group(2)):02d}" if posted else None
+            if not locs:  # some boards only fill in a Location field, e.g. "ARS of Myrtle Beach (Florence, SC)"
+                where = field("Location|Job Locations?") or header.split(":")[-1]
+                got = us_loc(where)
+                if got:
+                    yield job(title, link, got[0], got[1], posted, pay, extra=where)
+                    continue
+                locs = [where]
             for loc in [l.strip() for l in locs if l.strip()] or [""]:
                 parts = loc.split("-", 2)  # US-NC-Charlotte
-                st, city = (parts[1], parts[2]) if len(parts) == 3 else ("NC", loc)
-                yield job(title, link, f"{prop} - {city}" if prop and city else city, st, extra=prop)
+                st, city = (parts[1], parts[2]) if len(parts) == 3 else ("", loc)
+                yield job(title, link, f"{prop} - {city}" if prop and city else city, st, posted, pay, extra=prop)
         if not found or "Next page of results" not in r.text:
             break
         pr += 1
@@ -430,12 +512,10 @@ def jibe(url):
     """iCIMS Jibe career sites (e.g. careers.willowbridgepc.com) with /api/jobs."""
     u = urlparse(url)
     base = f"https://{u.netloc}"
-    for where in ("North Carolina", "Rock Hill, South Carolina"):
+    for _ in (1,):  # every job; ones outside the US are dropped when they're placed
         page = 1
-        while page <= 30:
-            d = call("GET", f"{base}/api/jobs", params={"page": page, "limit": 100, "location": where,
-                                                         "woe": 8 if "," not in where else 7,
-                                                         "stretchUnit": "MILES", "stretch": 25}).json()
+        while page <= 80:
+            d = call("GET", f"{base}/api/jobs", params={"page": page, "limit": 100}).json()
             jobs_ = d.get("jobs") or []
             for item in jobs_:
                 j = item.get("data") or item
@@ -583,18 +663,18 @@ def oracle(url):
     u = urlparse(url)
     site = re.search(r"/sites/([^/]+)", u.path).group(1)
     api = f"https://{u.netloc}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
-    # Big employers (Sherwin-Williams) have thousands of jobs: use the NC location filter when there is one.
+    # Global employers: use the United States location filter when there is one.
     nc_filter = ""
     try:
         facets = call("GET", api, params={"onlyData": "true", "expand": "locationsFacet",
                                           "finder": f"findReqs;siteNumber={site},facetsList=LOCATIONS,limit=1,offset=0"}).json()
         for f in (facets.get("items") or [{}])[0].get("locationsFacet") or []:
-            if re.match(r"(NC|North Carolina),", f.get("Name") or ""):
+            if re.fullmatch(r"United States( of America)?", (f.get("Name") or "").strip()):
                 nc_filter = f",selectedLocationsFacet={f['Id']}"
     except Exception:
         pass
     offset = 0
-    while offset < 2000:
+    while offset < 6000:
         d = call("GET", api,
                  params={"onlyData": "true", "expand": "requisitionList.secondaryLocations",
                          "finder": f"findReqs;siteNumber={site}{nc_filter},limit=200,offset={offset}"}).json()
@@ -613,6 +693,132 @@ def oracle(url):
         offset += 200
         if len(reqs) < 200:
             break
+
+
+def lever(url):
+    """Lever boards: jobs.lever.co/<company>."""
+    acct = [p for p in urlparse(url).path.split("/") if p][0]
+    for j in call("GET", f"https://api.lever.co/v0/postings/{acct}", params={"mode": "json"}).json():
+        cats = j.get("categories") or {}
+        posted = datetime.fromtimestamp(j["createdAt"] / 1000, timezone.utc).date().isoformat() if j.get("createdAt") else None
+        for loc in cats.get("allLocations") or [cats.get("location") or ""]:
+            got = us_loc(loc) or (loc, "")
+            yield job(j.get("text"), j.get("hostedUrl"), got[0], got[1], posted)
+
+
+def phenom(url):
+    """Phenom career sites (e.g. jobs.republicservices.com/us/en). Reads its search widget, United States only."""
+    r = call("GET", url, headers=HTML)
+    u = urlparse(r.url)
+    base = f"https://{u.netloc}"
+    parts = [p for p in u.path.split("/") if p][:2]
+    country, lang_ = parts if len(parts) == 2 and len(parts[1]) == 2 else ("us", "en")
+    lp = f"/{country}/{lang_}"
+    html = r.text
+    csrf = (re.search(r'"csrfToken"\s*:\s*"([^"]+)"', html) or [None, ""])[1]
+    headers = {"Content-Type": "application/json", "Origin": base, "Referer": r.url}
+    if csrf:
+        headers["x-csrf-token"] = csrf
+
+    def page(frm, picked):
+        body = {"lang": f"{lang_}_{country}", "deviceType": "desktop", "country": country, "pageName": "search-results",
+                "ddoKey": "refineSearch", "sortBy": "", "subsearch": "", "from": frm, "jobs": True, "counts": True,
+                "all_fields": ["country", "state", "city", "category"], "size": 100, "clearAll": False,
+                "jdsource": "facets", "isSliderEnable": False, "pageId": "page20", "siteType": "external",
+                "keywords": "", "global": True, "selected_fields": picked, "locationData": {}}
+        d = call("POST", f"{base}/widgets", json=body, headers=headers).json().get("refineSearch") or {}
+        return (d.get("data") or {}).get("jobs") or [], d.get("totalHits") or 0
+
+    picked = {}
+    for name in ("United States of America", "United States", "USA"):
+        jobs_, total = page(0, {"country": [name]})
+        if jobs_:
+            picked = {"country": [name]}
+            break
+    else:
+        jobs_, total = page(0, {})
+    frm = 0
+    while jobs_ and frm < 6000:
+        for j in jobs_:
+            jid = j.get("jobId") or j.get("reqId") or j.get("jobSeqNo")
+            link = f"{base}{lp}/job/{jid}" if jid else j.get("applyUrl")
+            locs = j.get("multi_location") or []
+            if len(locs) <= 1:
+                yield job(j.get("title"), link, j.get("city") or "", j.get("state") or "", j.get("postedDate"),
+                          extra=f"{j.get('location') or ''} {j.get('postalCode') or ''}")
+            else:
+                for loc in locs:
+                    got = us_loc(str(loc)) or (str(loc).split(",")[0], "")
+                    yield job(j.get("title"), link, got[0], got[1], j.get("postedDate"))
+        frm += len(jobs_)
+        if frm >= total:
+            break
+        time.sleep(1)
+        jobs_, total = page(frm, picked)
+
+
+def paradox(url):
+    """Paradox career sites (careers.<company>.com/jobs), which put each page of jobs in window.__PRELOAD_STATE__."""
+    u = urlparse(url)
+    base = f"https://{u.netloc}"
+    seen = set()
+    for pg in range(1, 300):
+        for attempt in range(3):  # the site sometimes sends an empty page; wait and try again
+            html = call("GET", f"{base}/jobs" + (f"/page/{pg}" if pg > 1 else ""), headers=HTML).text
+            m = re.search(r"window\.__PRELOAD_STATE__\s*=\s*", html)
+            if m:
+                break
+            time.sleep(10)
+        if not m:
+            break
+        data = (json.JSONDecoder().raw_decode(html, m.end())[0] or {}).get("jobSearch") or {}
+        hrefs = dict((ref, href) for href, ref in re.findall(r'href="(/[^"]*/job/([A-Za-z0-9-]+))"', html))
+        new = 0
+        for j in data.get("jobs") or []:
+            ref = j.get("reference") or j.get("uniqueID")
+            if ref in seen:
+                continue
+            seen.add(ref)
+            new += 1
+            slug = re.sub(r"[^a-z0-9]+", "-", (j.get("title") or "").lower()).strip("-")
+            link = base + hrefs.get(ref, f"/{slug}/job/{ref}")
+            for loc in j.get("locations") or [{}]:
+                if (loc.get("countryAbbr") or "US") != "US":
+                    continue
+                yield job(j.get("title"), link, loc.get("city") or "", loc.get("stateAbbr") or loc.get("state") or "",
+                          (j.get("postedDate") or j.get("datePosted") or "")[:10] or None,
+                          extra=f"{loc.get('locationName') or ''} {loc.get('zipCode') or ''}")
+        if not new or len(seen) >= (data.get("totalJob") or 0):
+            break
+        time.sleep(1)
+
+
+def webflow_jobs(url):
+    """Job lists built as a Webflow collection whose links spell out the job, e.g. Public Storage:
+    /jobs/customer-service-self-storage-manager-location-aiea-hi-united-states-jobs-category-customer-service-744000166521110"""
+    u = urlparse(url)
+    base = f"https://{u.netloc}"
+    seen, page_url = set(), url
+    for _ in range(60):
+        html = call("GET", page_url, headers=HTML).text
+        new = 0
+        for href in dict.fromkeys(re.findall(r'href="(/jobs/[a-z0-9-]+)"', html)):
+            if href in seen:
+                continue
+            seen.add(href)
+            m = re.match(r"/jobs/(.+?)-location-(.+)-([a-z]{2})-united-states-jobs-category-.*?-?(\d{6,})$", href)
+            if not m:
+                continue
+            new += 1
+            title = " ".join(w.capitalize() for w in m.group(1).split("-"))
+            city = " ".join(w.capitalize() for w in m.group(2).split("-"))
+            yield job(title, base + href, city, m.group(3).upper())
+        nxt = re.search(r'href="(\?[A-Za-z0-9]+_page=\d+)"[^>]*(?:aria-label="Next|class="[^"]*w-pagination-next)', html) \
+            or re.search(r'class="[^"]*w-pagination-next[^"]*"[^>]*href="(\?[A-Za-z0-9]+_page=\d+)"', html)
+        if not new or not nxt:
+            break
+        page_url = url.split("?")[0] + nxt.group(1).replace("&amp;", "&")
+        time.sleep(1)
 
 
 # ---------- sites that only show jobs after their page runs JavaScript ----------
@@ -770,61 +976,91 @@ ADAPTERS = {
     "dayforce": dayforce, "hirebridge": hirebridge, "jibe": jibe, "isolvedhire": isolvedhire,
     "jobvite": jobvite, "mimg": mimg, "paycor": paycor, "jazzhr": jazzhr, "rippling": rippling,
     "oasis": oasis, "duda_gallery": duda_gallery, "oracle": oracle, "paycom": paycom,
-    "asset_living": asset_living, "bgsf": bgsf,
+    "asset_living": asset_living, "bgsf": bgsf, "lever": lever, "phenom": phenom, "paradox": paradox,
+    "webflow_jobs": webflow_jobs,
 }
 
 
 # ---------- main ----------
 
 def finish(j, e, old, placer, employer_states):
-    """Place one raw job. Returns True if it's an NC (or Greater Charlotte SC) job."""
+    """Place one raw job. Returns True if it's a US job we keep."""
     j["employer"] = e["employer"]
+    industry = (e.get("industry") or "apartment").strip().lower() or "apartment"
+    if industry != "apartment" and NOT_FOR_BOARD.search(j["title"] or ""):
+        for k in ("_loc", "_st", "_extra"):
+            j.pop(k, None)
+        return False
     if not placer.place(j, employer_states):
         return False
-    j["industry"] = (e.get("industry") or "apartment").strip().lower() or "apartment"
+    j["industry"] = industry
     j["role_category"] = categorize(j["title"])
-    j["triangle"] = j["city"].lower() in TRIANGLE
     j["first_seen"] = old.get(j["url"] + "|" + j["title"], {}).get("first_seen", TODAY)
-    j["is_active"] = True
     return True
 
 
 def load_old():
-    if not OUT.exists():
-        return {}, TODAY, []
-    prev = json.loads(OUT.read_text())
-    old = {j["url"] + "|" + j["title"]: j for j in prev.get("jobs", [])}
+    jobs, tracking_since, states_since = [], None, {}
+    if (OUT_DIR / "index.json").exists():
+        idx = json.loads((OUT_DIR / "index.json").read_text())
+        tracking_since = idx.get("tracking_since")
+        states_since = idx.get("state_tracking_since") or {}
+        for f in OUT_DIR.glob("[A-Z][A-Z].json"):
+            jobs += json.loads(f.read_text()).get("jobs", [])
+    elif LEGACY.exists():
+        prev = json.loads(LEGACY.read_text())
+        jobs = prev.get("jobs", [])
+        tracking_since = prev.get("tracking_since") or prev.get("generated_at", TODAY)[:10]
+        states_since = {"NC": tracking_since, "SC": tracking_since}
+    old = {j["url"] + "|" + j["title"]: j for j in jobs}
     # The first day we ran, every job looked "new". Remember that day so the
-    # site doesn't label those older jobs NEW.
-    tracking_since = prev.get("tracking_since") or prev.get("generated_at", TODAY)[:10]
-    return old, tracking_since, prev.get("jobs", [])
+    # site doesn't label those older jobs NEW. Each state remembers its own first day.
+    return old, tracking_since or TODAY, jobs, states_since
 
 
-def write(unique, tracking_since, report, placer):
-    seen, out = set(), []
+KEEP = ("title", "url", "posted_at", "pay_range", "employer", "state", "city", "county", "property",
+        "industry", "first_seen")
+
+
+def write(unique, tracking_since, report, placer, states_since=None):
+    seen, by_state = set(), {}
     for j in unique:  # dedupe (multi-location postings can repeat)
-        k = (j["employer"], j["title"], j["city"], j["url"])
+        k = (j["employer"], j["title"], j.get("city"), j.get("state"), j["url"])
         if k not in seen:
             seen.add(k)
-            out.append(j)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            by_state.setdefault(j["state"], []).append({f: j.get(f) for f in KEEP if j.get(f) not in (None, "")})
+    states_since = dict(states_since or {})
+    for st in by_state:
+        states_since.setdefault(st, TODAY)
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    for f in OUT_DIR.glob("[A-Z][A-Z].json"):
+        if f.stem not in by_state:
+            f.unlink()
+    for st, jobs_ in by_state.items():
+        (OUT_DIR / f"{st}.json").write_text(json.dumps({"state": st, "generated_at": now, "jobs": jobs_},
+                                                       separators=(",", ":")))
+    out = [j for js in by_state.values() for j in js]
+    (OUT_DIR / "index.json").write_text(json.dumps({
+        "generated_at": now,
         "tracking_since": tracking_since,
-        "counts": {"jobs": len(out), "triangle": sum(j["triangle"] for j in out),
-                   "employers": len({j["employer"] for j in out})},
-        "jobs": out,
+        "state_tracking_since": states_since,
+        "counts": {"jobs": len(out), "employers": len({j["employer"] for j in out})},
+        "states": {st: {"jobs": len(js), "apartment": sum(j.get("industry") == "apartment" for j in js)}
+                   for st, js in sorted(by_state.items())},
     }, indent=1))
+    if LEGACY.exists():
+        LEGACY.unlink()
     (ROOT / "data" / "report.json").write_text(json.dumps({
         "employers": report,
         "placed_by_guess": placer.checks,          # double-check these; fix any in property_cities.csv
-        "no_state_not_placed": placer.unplaced,    # no state and nothing pointed to NC
+        "no_state_not_placed": placer.unplaced[:500],  # no state and nothing pointed to a US state
         "nc_city_unknown": [{"employer": j["employer"], "title": j["title"], "url": j["url"]}
-                            for j in out if not j["city"]],
+                            for j in by_state.get("NC", []) if not j.get("city")],
         "debug": DEBUG,
     }, indent=1))
     placer.save()
-    print(f"\nWrote {len(out)} NC jobs ({sum(j['triangle'] for j in out)} in the Triangle) "
+    print(f"\nWrote {len(out)} jobs in {len(by_state)} states "
           f"from {len({j['employer'] for j in out})} companies.")
 
 
@@ -854,46 +1090,96 @@ def employers():
     return [e for e in csv.DictReader(EMPLOYERS.open(encoding="utf-8")) if e["enabled"].strip().lower() == "yes"]
 
 
+LIMIT_SECONDS = 600  # stop a slow site after 10 minutes, keep what we have
+
+
+def fetch(e, passes=None):
+    """Read one company's jobs. Runs in its own thread so many sites load at once.
+    passes: for Workday, which of its two passes to run (see workday())."""
+    fn = ADAPTERS.get(e["system"])
+    if not fn:
+        return e, None, "no adapter", 0
+    started = time.time()
+    raw = []
+    apartment = (e.get("industry") or "apartment").strip().lower() == "apartment"
+    limit = LIMIT_SECONDS if apartment or e["system"] != "workday" else 300
+    try:
+        if e["system"] == "workday":
+            items = fn(e["careers_url"], details=apartment, passes=passes or ("carolinas", "usa"))
+        else:
+            items = fn(e["careers_url"])
+        for item in items:
+            raw.append(item)
+            if time.time() - started > limit:
+                print(f"SLOW  {e['employer']}: stopped after {limit // 60} minutes", file=sys.stderr)
+                break
+        return e, raw, "ok", time.time() - started
+    except Exception as ex:  # one broken site shouldn't stop the run
+        print(f"FAIL  {e['employer']}: {ex}", file=sys.stderr)
+        return e, raw, f"error: {ex}"[:200], time.time() - started
+
+
 def main():
-    old, tracking_since, _ = load_old()
+    from concurrent.futures import ThreadPoolExecutor
+    from places import norm_state
+    old, tracking_since, prev_jobs, states_since = load_old()
     placer = Placer(geocode=True)
     jobs, report = [], []
-    for e in employers():
-        fn = ADAPTERS.get(e["system"])
-        if not fn:
-            report.append({"employer": e["employer"], "status": "no adapter", "jobs": 0})
+    # Workday limits how fast one visitor can read its sites (across all its servers), so Workday
+    # companies are read one after another, apartment companies first; everything else runs 8 at a time.
+    emps = employers()
+    groups = {"workday": sorted([e for e in emps if e["system"] == "workday"],
+                                key=lambda e: (e.get("industry") or "apartment").strip().lower() != "apartment")}
+    for i, e in enumerate(emps):
+        if e["system"] != "workday":
+            groups[f"solo{i}"] = [e]
+    def workday_rounds(g):
+        # Every company's NC/SC jobs first, then the rest of the US, so Workday slowing us down late
+        # in the run can't cost any company its NC jobs.
+        first = [fetch(e, ("carolinas",)) for e in g]
+        out = []
+        for (e, raw, status, secs) in first:
+            if raw is not None and status == "ok":
+                _, more, st2, s2 = fetch(e, ("usa",))
+                have = {j["url"] for j in raw}
+                raw = raw + [j for j in (more or []) if j["url"] not in have]
+                secs += s2
+            out.append((e, raw, status, secs))
+        return out
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        done = list(pool.map(lambda kv: workday_rounds(kv[1]) if kv[0] == "workday" else [fetch(e) for e in kv[1]],
+                             groups.items()))
+    by_name = {r[0]["employer"]: r for g in done for r in g}
+    results = [by_name[e["employer"]] for e in emps]
+    for e, raw, status, secs in results:  # placing runs one at a time (map lookups are rate-limited)
+        if raw is None:
+            report.append({"employer": e["employer"], "status": status, "jobs": 0})
             continue
-        started = time.time()
-        try:
-            raw = []
-            for item in fn(e["careers_url"]):  # stop a slow site after 6 minutes, keep what we have
-                raw.append(item)
-                if time.time() - started > 360:
-                    print(f"SLOW  {e['employer']}: stopped after 6 minutes", file=sys.stderr)
-                    break
-            # Which states does this company clearly work in? Used to tell
-            # Charlotte, NC from Charlotte, MI when a posting has no state.
-            from places import norm_state
-            states = {norm_state(j["_st"]) for j in raw} - {""}
-            found = [j for j in raw if finish(j, e, old, placer, states)]
-            jobs.extend(found)
-            report.append({"employer": e["employer"], "status": "ok", "jobs": len(found), "all_jobs_seen": len(raw),
-                           "seconds": round(time.time() - started)})
-            print(f"OK    {e['employer']}: {len(found)} NC jobs (of {len(raw)})")
-        except Exception as ex:  # one broken site shouldn't stop the run
-            report.append({"employer": e["employer"], "status": f"error: {ex}"[:200], "jobs": 0,
-                           "seconds": round(time.time() - started)})
-            print(f"FAIL  {e['employer']}: {ex}", file=sys.stderr)
-        time.sleep(1)
+        # Which states does this company clearly work in? Used to tell
+        # Charlotte, NC from Charlotte, MI when a posting has no state.
+        states = {norm_state(j["_st"]) for j in raw} - {""}
+        found = [j for j in raw if finish(j, e, old, placer, states)]
+        if status != "ok":
+            # The site cut us off partway (often Workday saying we're reading too fast). Keep the jobs
+            # we had for this company last time, so one bad day doesn't empty the board.
+            have = {(j["url"], j["title"]) for j in found}
+            kept = [j for j in prev_jobs if j.get("employer") == e["employer"] and (j["url"], j["title"]) not in have]
+            found += kept
+            status = ("partly read: " if raw else "") + status + (f" (kept {len(kept)} jobs from last time)" if kept else "")
+        jobs.extend(found)
+        report.append({"employer": e["employer"], "status": status, "jobs": len(found), "all_jobs_seen": len(raw),
+                       "nc_jobs": sum(j["state"] == "NC" for j in found), "seconds": round(secs)})
+        print(f"{'OK  ' if status == 'ok' else 'FAIL'}  {e['employer']}: {len(found)} US jobs (of {len(raw)})")
     extra = manual_jobs(old, placer)
     jobs.extend(extra)
     report.append({"employer": "(added by hand in manual_jobs.csv)", "status": "ok", "jobs": len(extra)})
-    write(jobs, tracking_since, report, placer)
+    write(jobs, tracking_since, report, placer, states_since)
 
 
 def reprocess():
     """Re-place the jobs already saved, without scraping (no map lookups)."""
-    old, tracking_since, prev = load_old()
+    old, tracking_since, prev, states_since = load_old()
     rows = {e["employer"]: e for e in csv.DictReader(EMPLOYERS.open(encoding="utf-8"))}
     placer = Placer(geocode=False)
     jobs = []
@@ -902,10 +1188,11 @@ def reprocess():
         prop, city = j.get("property"), j.get("city") or ""
         raw = job(j["title"], j["url"], f"{prop} - {city}" if prop and city else (city or prop or ""),
                   j.get("state", ""), j.get("posted_at"), j.get("pay_range"))
-        if finish(raw, e, old, placer, {"NC"}):
+        if finish(raw, e, old, placer, {j.get("state") or "NC"}):
             raw["first_seen"] = j.get("first_seen", raw["first_seen"])
             jobs.append(raw)
-    write(jobs, tracking_since, json.loads((ROOT / "data" / "report.json").read_text()).get("employers", []), placer)
+    write(jobs, tracking_since, json.loads((ROOT / "data" / "report.json").read_text()).get("employers", []),
+          placer, states_since)
 
 
 if __name__ == "__main__":

@@ -19,10 +19,10 @@
   {
    "employer": "Arlington Properties",
    "status": "ok",
-   "jobs": 86,
-   "all_jobs_seen": 91,
+   "jobs": 83,
+   "all_jobs_seen": 88,
    "nc_jobs": 3,
-   "seconds": 9
+   "seconds": 8
   },
   {
    "employer": "Asset Living",
@@ -35,17 +35,17 @@
   {
    "employer": "Avanath",
    "status": "ok",
-   "jobs": 88,
-   "all_jobs_seen": 93,
+   "jobs": 85,
+   "all_jobs_seen": 90,
    "nc_jobs": 0,
    "seconds": 0
   },
   {
    "employer": "Avenue5 Residential",
    "status": "ok",
-   "jobs": 286,
-   "all_jobs_seen": 286,
-   "nc_jobs": 8,
+   "jobs": 289,
+   "all_jobs_seen": 289,
+   "nc_jobs": 9,
    "seconds": 1
   },
   {
@@ -54,7 +54,7 @@
    "jobs": 29,
    "all_jobs_seen": 29,
    "nc_jobs": 1,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Banner Property Management",
@@ -67,34 +67,34 @@
   {
    "employer": "Bell Partners",
    "status": "ok",
-   "jobs": 56,
-   "all_jobs_seen": 57,
-   "nc_jobs": 33,
-   "seconds": 630
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "BGSF",
    "status": "ok",
-   "jobs": 228,
-   "all_jobs_seen": 239,
+   "jobs": 226,
+   "all_jobs_seen": 237,
    "nc_jobs": 11,
    "seconds": 4
   },
   {
    "employer": "BH Management",
    "status": "ok",
-   "jobs": 98,
-   "all_jobs_seen": 115,
-   "nc_jobs": 8,
-   "seconds": 202
+   "jobs": 53,
+   "all_jobs_seen": 60,
+   "nc_jobs": 0,
+   "seconds": 341
   },
   {
    "employer": "Birge & Held",
-   "status": "ok",
+   "status": "error: 403 Client Error: Forbidden for url: https://secure7.saashr.com/ta/rest/ui/recruitment/companies/%7C6212015/job-requisitions?offset=0&size=50&sort=desc&lang=en-US (kept 46 jobs from last time)",
    "jobs": 46,
-   "all_jobs_seen": 46,
+   "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "BlueCore Residential",
@@ -107,8 +107,8 @@
   {
    "employer": "Bozzuto",
    "status": "ok",
-   "jobs": 147,
-   "all_jobs_seen": 147,
+   "jobs": 152,
+   "all_jobs_seen": 152,
    "nc_jobs": 10,
    "seconds": 0
   },
@@ -118,13 +118,13 @@
    "jobs": 124,
    "all_jobs_seen": 124,
    "nc_jobs": 15,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Bryten Real Estate Partners",
    "status": "ok",
-   "jobs": 97,
-   "all_jobs_seen": 97,
+   "jobs": 96,
+   "all_jobs_seen": 96,
    "nc_jobs": 1,
    "seconds": 8
   },
@@ -139,8 +139,8 @@
   {
    "employer": "Cardinal Group",
    "status": "ok",
-   "jobs": 269,
-   "all_jobs_seen": 269,
+   "jobs": 268,
+   "all_jobs_seen": 268,
    "nc_jobs": 10,
    "seconds": 1
   },
@@ -150,21 +150,21 @@
    "jobs": 19,
    "all_jobs_seen": 19,
    "nc_jobs": 4,
-   "seconds": 0
+   "seconds": 4
   },
   {
    "employer": "Chadwell Supply",
    "status": "ok",
-   "jobs": 58,
-   "all_jobs_seen": 59,
+   "jobs": 60,
+   "all_jobs_seen": 61,
    "nc_jobs": 7,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Coastal Ridge Real Estate",
    "status": "ok",
-   "jobs": 97,
-   "all_jobs_seen": 97,
+   "jobs": 95,
+   "all_jobs_seen": 95,
    "nc_jobs": 2,
    "seconds": 1
   },
@@ -174,21 +174,21 @@
    "jobs": 12,
    "all_jobs_seen": 12,
    "nc_jobs": 1,
-   "seconds": 5
+   "seconds": 4
   },
   {
    "employer": "Comstock",
    "status": "ok",
-   "jobs": 66,
-   "all_jobs_seen": 68,
-   "nc_jobs": 24,
+   "jobs": 64,
+   "all_jobs_seen": 66,
+   "nc_jobs": 23,
    "seconds": 0
   },
   {
    "employer": "Continental Properties",
    "status": "ok",
-   "jobs": 42,
-   "all_jobs_seen": 42,
+   "jobs": 41,
+   "all_jobs_seen": 41,
    "nc_jobs": 0,
    "seconds": 0
   },
@@ -202,18 +202,18 @@
   },
   {
    "employer": "CORT",
-   "status": "ok",
+   "status": "error: HTTPSConnectionPool(host='careers.cort.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.cort.com', port=4 (kept 85 jobs from last time)",
    "jobs": 85,
-   "all_jobs_seen": 88,
+   "all_jobs_seen": 0,
    "nc_jobs": 1,
-   "seconds": 1
+   "seconds": 90
   },
   {
    "employer": "Cortland Partners",
    "status": "ok",
-   "jobs": 85,
-   "all_jobs_seen": 85,
-   "nc_jobs": 7,
+   "jobs": 81,
+   "all_jobs_seen": 81,
+   "nc_jobs": 6,
    "seconds": 0
   },
   {
@@ -235,10 +235,10 @@
   {
    "employer": "CWS Apartments",
    "status": "ok",
-   "jobs": 3,
-   "all_jobs_seen": 3,
+   "jobs": 23,
+   "all_jobs_seen": 23,
    "nc_jobs": 3,
-   "seconds": 258
+   "seconds": 246
   },
   {
    "employer": "Dasmin REsidential",
@@ -251,8 +251,8 @@
   {
    "employer": "Dominium",
    "status": "ok",
-   "jobs": 162,
-   "all_jobs_seen": 163,
+   "jobs": 165,
+   "all_jobs_seen": 166,
    "nc_jobs": 3,
    "seconds": 1
   },
@@ -275,8 +275,8 @@
   {
    "employer": "Elmington",
    "status": "ok",
-   "jobs": 36,
-   "all_jobs_seen": 38,
+   "jobs": 33,
+   "all_jobs_seen": 35,
    "nc_jobs": 3,
    "seconds": 0
   },
@@ -291,80 +291,80 @@
   {
    "employer": "Equity Residential",
    "status": "ok",
-   "jobs": 35,
-   "all_jobs_seen": 35,
-   "nc_jobs": 24,
-   "seconds": 474
+   "jobs": 0,
+   "all_jobs_seen": 0,
+   "nc_jobs": 0,
+   "seconds": 466
   },
   {
    "employer": "Fogelman Properties",
    "status": "ok",
-   "jobs": 50,
-   "all_jobs_seen": 50,
+   "jobs": 54,
+   "all_jobs_seen": 54,
    "nc_jobs": 1,
-   "seconds": 3
+   "seconds": 4
   },
   {
    "employer": "Fortis Property Management",
    "status": "ok",
-   "jobs": 19,
-   "all_jobs_seen": 19,
+   "jobs": 18,
+   "all_jobs_seen": 18,
    "nc_jobs": 4,
    "seconds": 0
   },
   {
    "employer": "Gables Residential",
    "status": "ok",
-   "jobs": 5,
-   "all_jobs_seen": 5,
-   "nc_jobs": 5,
-   "seconds": 243
+   "jobs": 19,
+   "all_jobs_seen": 20,
+   "nc_jobs": 2,
+   "seconds": 394
   },
   {
    "employer": "Gallery Residential",
    "status": "ok",
-   "jobs": 84,
-   "all_jobs_seen": 84,
-   "nc_jobs": 7,
+   "jobs": 86,
+   "all_jobs_seen": 86,
+   "nc_jobs": 8,
    "seconds": 0
   },
   {
    "employer": "Gateway Management Company",
    "status": "ok",
-   "jobs": 79,
-   "all_jobs_seen": 79,
-   "nc_jobs": 12,
-   "seconds": 1
+   "jobs": 72,
+   "all_jobs_seen": 72,
+   "nc_jobs": 11,
+   "seconds": 0
   },
   {
    "employer": "Greystar Real Estate Partners",
    "status": "ok",
-   "jobs": 1321,
-   "all_jobs_seen": 1520,
-   "nc_jobs": 87,
-   "seconds": 25
+   "jobs": 1310,
+   "all_jobs_seen": 1509,
+   "nc_jobs": 85,
+   "seconds": 22
   },
   {
    "employer": "Griffis Residential",
    "status": "ok",
-   "jobs": 16,
-   "all_jobs_seen": 16,
+   "jobs": 15,
+   "all_jobs_seen": 15,
    "nc_jobs": 0,
    "seconds": 0
   },
   {
    "employer": "Grubb Properties",
    "status": "ok",
-   "jobs": 13,
-   "all_jobs_seen": 14,
-   "nc_jobs": 13,
-   "seconds": 1
+   "jobs": 12,
+   "all_jobs_seen": 13,
+   "nc_jobs": 12,
+   "seconds": 0
   },
   {
    "employer": "Harbor Group Management",
    "status": "ok",
-   "jobs": 103,
-   "all_jobs_seen": 103,
+   "jobs": 105,
+   "all_jobs_seen": 105,
    "nc_jobs": 3,
    "seconds": 5
   },
@@ -373,7 +373,7 @@
    "status": "ok",
    "jobs": 67,
    "all_jobs_seen": 70,
-   "nc_jobs": 31,
+   "nc_jobs": 30,
    "seconds": 0
   },
   {
@@ -386,27 +386,27 @@
   },
   {
    "employer": "Highmark Residential",
-   "status": "ok",
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-highmarkres.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 184 jobs from last time)",
    "jobs": 184,
-   "all_jobs_seen": 184,
+   "all_jobs_seen": 0,
    "nc_jobs": 29,
-   "seconds": 6
+   "seconds": 10
   },
   {
    "employer": "IMT Residential",
-   "status": "ok",
+   "status": "error: HTTPSConnectionPool(host='careers.imtresidential.com', port=443): Read timed out. (read timeout=30) (kept 19 jobs from last time)",
    "jobs": 19,
-   "all_jobs_seen": 19,
+   "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 1
+   "seconds": 30
   },
   {
    "employer": "IRT Living",
    "status": "ok",
-   "jobs": 56,
-   "all_jobs_seen": 56,
+   "jobs": 53,
+   "all_jobs_seen": 53,
    "nc_jobs": 4,
-   "seconds": 5
+   "seconds": 6
   },
   {
    "employer": "JPI",
@@ -414,23 +414,23 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 332
+   "seconds": 241
   },
   {
    "employer": "Kettler",
-   "status": "ok",
-   "jobs": 84,
-   "all_jobs_seen": 88,
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-kettler.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 81 jobs from last time)",
+   "jobs": 81,
+   "all_jobs_seen": 0,
    "nc_jobs": 3,
-   "seconds": 7
+   "seconds": 10
   },
   {
    "employer": "Lifestyle Communities",
    "status": "ok",
-   "jobs": 17,
-   "all_jobs_seen": 18,
-   "nc_jobs": 6,
-   "seconds": 17
+   "jobs": 87,
+   "all_jobs_seen": 93,
+   "nc_jobs": 5,
+   "seconds": 240
   },
   {
    "employer": "Lion Real Estate Group",
@@ -446,7 +446,7 @@
    "jobs": 30,
    "all_jobs_seen": 30,
    "nc_jobs": 28,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "MAA",
@@ -454,29 +454,29 @@
    "jobs": 0,
    "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 395
+   "seconds": 454
   },
   {
    "employer": "MAXX Properties",
    "status": "ok",
-   "jobs": 7,
-   "all_jobs_seen": 7,
+   "jobs": 8,
+   "all_jobs_seen": 8,
    "nc_jobs": 0,
    "seconds": 0
   },
   {
    "employer": "Middleburg Communities",
-   "status": "ok",
+   "status": "error: 403 Client Error: Forbidden for url: https://secure6.saashr.com/ta/rest/ui/recruitment/companies/%7C6181010/job-requisitions?offset=0&size=50&sort=desc&lang=en-US (kept 50 jobs from last time)",
    "jobs": 50,
-   "all_jobs_seen": 50,
+   "all_jobs_seen": 0,
    "nc_jobs": 15,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Mission Rock Residential",
    "status": "ok",
-   "jobs": 64,
-   "all_jobs_seen": 64,
+   "jobs": 62,
+   "all_jobs_seen": 62,
    "nc_jobs": 2,
    "seconds": 0
   },
@@ -491,10 +491,10 @@
   {
    "employer": "Monarch Investment & Management Group",
    "status": "ok",
-   "jobs": 100,
-   "all_jobs_seen": 100,
+   "jobs": 98,
+   "all_jobs_seen": 98,
    "nc_jobs": 4,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Monument Real Estate Services",
@@ -507,32 +507,32 @@
   {
    "employer": "Morgan Properties",
    "status": "ok",
-   "jobs": 153,
-   "all_jobs_seen": 153,
+   "jobs": 152,
+   "all_jobs_seen": 152,
    "nc_jobs": 13,
-   "seconds": 9
+   "seconds": 8
   },
   {
    "employer": "NHE",
    "status": "ok",
-   "jobs": 31,
-   "all_jobs_seen": 31,
+   "jobs": 33,
+   "all_jobs_seen": 33,
    "nc_jobs": 7,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "NRP Group",
    "status": "ok",
-   "jobs": 33,
-   "all_jobs_seen": 36,
-   "nc_jobs": 14,
-   "seconds": 82
+   "jobs": 38,
+   "all_jobs_seen": 40,
+   "nc_jobs": 8,
+   "seconds": 398
   },
   {
    "employer": "Olympus Property Group",
    "status": "ok",
-   "jobs": 62,
-   "all_jobs_seen": 62,
+   "jobs": 59,
+   "all_jobs_seen": 59,
    "nc_jobs": 4,
    "seconds": 0
   },
@@ -555,17 +555,17 @@
   {
    "employer": "Pegasus Residential",
    "status": "ok",
-   "jobs": 108,
-   "all_jobs_seen": 108,
+   "jobs": 109,
+   "all_jobs_seen": 109,
    "nc_jobs": 19,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "PRG Real Estate",
    "status": "ok",
-   "jobs": 9,
-   "all_jobs_seen": 9,
-   "nc_jobs": 1,
+   "jobs": 10,
+   "all_jobs_seen": 10,
+   "nc_jobs": 2,
    "seconds": 0
   },
   {
@@ -586,11 +586,11 @@
   },
   {
    "employer": "RangeWater Real Estate",
-   "status": "error: 429 Client Error: Too Many Requests for url: https://liverangewater.wd1.myworkdayjobs.com/wday/cxs/liverangewater/RangeWaterRealEstate/jobs",
-   "jobs": 0,
-   "all_jobs_seen": 0,
-   "nc_jobs": 0,
-   "seconds": 151
+   "status": "ok",
+   "jobs": 160,
+   "all_jobs_seen": 160,
+   "nc_jobs": 29,
+   "seconds": 284
   },
   {
    "employer": "Rasa Floors",
@@ -606,55 +606,55 @@
    "jobs": 29,
    "all_jobs_seen": 32,
    "nc_jobs": 2,
-   "seconds": 1
-  },
-  {
-   "employer": "RMR",
-   "status": "ok",
-   "jobs": 26,
-   "all_jobs_seen": 26,
-   "nc_jobs": 1,
    "seconds": 0
   },
   {
+   "employer": "RMR",
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-rmrgroup.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 26 jobs from last time)",
+   "jobs": 26,
+   "all_jobs_seen": 0,
+   "nc_jobs": 1,
+   "seconds": 10
+  },
+  {
    "employer": "RPM Living",
-   "status": "ok",
-   "jobs": 521,
-   "all_jobs_seen": 521,
-   "nc_jobs": 26,
-   "seconds": 34
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careershub-rpmliving.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 513 jobs from last time)",
+   "jobs": 513,
+   "all_jobs_seen": 0,
+   "nc_jobs": 22,
+   "seconds": 10
   },
   {
    "employer": "RR Living",
    "status": "ok",
-   "jobs": 39,
-   "all_jobs_seen": 39,
+   "jobs": 36,
+   "all_jobs_seen": 36,
    "nc_jobs": 5,
    "seconds": 5
   },
   {
    "employer": "Sentral",
    "status": "ok",
-   "jobs": 22,
-   "all_jobs_seen": 23,
+   "jobs": 24,
+   "all_jobs_seen": 25,
    "nc_jobs": 0,
    "seconds": 0
   },
   {
    "employer": "Sherwin-Williams",
    "status": "ok",
-   "jobs": 2668,
-   "all_jobs_seen": 2971,
-   "nc_jobs": 108,
-   "seconds": 43
+   "jobs": 2747,
+   "all_jobs_seen": 3076,
+   "nc_jobs": 111,
+   "seconds": 47
   },
   {
    "employer": "Simpson Housing (Simpson Property Group)",
-   "status": "ok",
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-simpsonhousing.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 13 jobs from last time)",
    "jobs": 13,
-   "all_jobs_seen": 13,
+   "all_jobs_seen": 0,
    "nc_jobs": 1,
-   "seconds": 0
+   "seconds": 10
   },
   {
    "employer": "Southern Outdoor Restoration",
@@ -667,26 +667,26 @@
   {
    "employer": "Sterling Group",
    "status": "ok",
-   "jobs": 25,
-   "all_jobs_seen": 25,
-   "nc_jobs": 4,
-   "seconds": 1
+   "jobs": 24,
+   "all_jobs_seen": 24,
+   "nc_jobs": 3,
+   "seconds": 0
   },
   {
    "employer": "The Michaels Organization",
-   "status": "ok",
-   "jobs": 234,
-   "all_jobs_seen": 234,
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-tmo.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 212 jobs from last time)",
+   "jobs": 212,
+   "all_jobs_seen": 0,
    "nc_jobs": 1,
-   "seconds": 14
+   "seconds": 10
   },
   {
    "employer": "TRG Management Company",
    "status": "ok",
-   "jobs": 43,
-   "all_jobs_seen": 69,
+   "jobs": 44,
+   "all_jobs_seen": 70,
    "nc_jobs": 3,
-   "seconds": 103
+   "seconds": 57
   },
   {
    "employer": "Tribridge Residential",
@@ -710,7 +710,7 @@
    "jobs": 4,
    "all_jobs_seen": 4,
    "nc_jobs": 0,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "VEST Residential",
@@ -734,71 +734,71 @@
    "jobs": 49,
    "all_jobs_seen": 49,
    "nc_jobs": 2,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "Weidner Apartment Homes",
    "status": "ok",
-   "jobs": 81,
-   "all_jobs_seen": 81,
+   "jobs": 83,
+   "all_jobs_seen": 83,
    "nc_jobs": 2,
-   "seconds": 6
+   "seconds": 14
   },
   {
    "employer": "Weinstein Properties",
    "status": "ok",
-   "jobs": 32,
-   "all_jobs_seen": 32,
-   "nc_jobs": 9,
+   "jobs": 30,
+   "all_jobs_seen": 30,
+   "nc_jobs": 8,
    "seconds": 0
   },
   {
    "employer": "West Shore Home",
    "status": "ok",
-   "jobs": 366,
-   "all_jobs_seen": 413,
+   "jobs": 362,
+   "all_jobs_seen": 409,
    "nc_jobs": 27,
    "seconds": 16
   },
   {
    "employer": "Willow Bridge",
-   "status": "ok",
-   "jobs": 350,
-   "all_jobs_seen": 350,
+   "status": "error: HTTPSConnectionPool(host='careers.willowbridgepc.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.willowb (kept 346 jobs from last time)",
+   "jobs": 346,
+   "all_jobs_seen": 0,
    "nc_jobs": 28,
-   "seconds": 4
+   "seconds": 90
   },
   {
    "employer": "WinnResidential",
    "status": "ok",
-   "jobs": 287,
-   "all_jobs_seen": 287,
+   "jobs": 282,
+   "all_jobs_seen": 282,
    "nc_jobs": 8,
-   "seconds": 13
+   "seconds": 12
   },
   {
    "employer": "Woda Cooper",
    "status": "ok",
-   "jobs": 87,
-   "all_jobs_seen": 87,
+   "jobs": 88,
+   "all_jobs_seen": 88,
    "nc_jobs": 2,
-   "seconds": 6
+   "seconds": 7
   },
   {
    "employer": "ZRS Management",
    "status": "ok",
-   "jobs": 0,
-   "all_jobs_seen": 0,
-   "nc_jobs": 0,
-   "seconds": 466
+   "jobs": 78,
+   "all_jobs_seen": 80,
+   "nc_jobs": 1,
+   "seconds": 254
   },
   {
    "employer": "CSC ServiceWorks",
-   "status": "ok",
+   "status": "error: HTTPSConnectionPool(host='www.cscsw.jobs', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cscsw.jobs', port=443)  (kept 53 jobs from last time)",
    "jobs": 53,
-   "all_jobs_seen": 54,
+   "all_jobs_seen": 0,
    "nc_jobs": 4,
-   "seconds": 1
+   "seconds": 90
   },
   {
    "employer": "WASH Multifamily Laundry",
@@ -806,7 +806,7 @@
    "jobs": 33,
    "all_jobs_seen": 41,
    "nc_jobs": 0,
-   "seconds": 324
+   "seconds": 236
   },
   {
    "employer": "SmartRent",
@@ -819,8 +819,8 @@
   {
    "employer": "HD Supply",
    "status": "ok",
-   "jobs": 429,
-   "all_jobs_seen": 445,
+   "jobs": 431,
+   "all_jobs_seen": 447,
    "nc_jobs": 10,
    "seconds": 4
   },
@@ -838,111 +838,111 @@
    "jobs": 338,
    "all_jobs_seen": 408,
    "nc_jobs": 9,
-   "seconds": 7
+   "seconds": 5
   },
   {
    "employer": "Invitation Homes",
    "status": "ok",
-   "jobs": 37,
-   "all_jobs_seen": 47,
+   "jobs": 36,
+   "all_jobs_seen": 45,
    "nc_jobs": 5,
-   "seconds": 9
+   "seconds": 99
   },
   {
    "employer": "Tricon Residential",
    "status": "ok",
-   "jobs": 0,
-   "all_jobs_seen": 0,
+   "jobs": 15,
+   "all_jobs_seen": 20,
    "nc_jobs": 0,
-   "seconds": 262
+   "seconds": 490
   },
   {
    "employer": "Main Street Renewal (Amherst)",
    "status": "ok",
-   "jobs": 34,
-   "all_jobs_seen": 39,
+   "jobs": 4,
+   "all_jobs_seen": 5,
    "nc_jobs": 4,
-   "seconds": 231
+   "seconds": 286
   },
   {
    "employer": "Rollins (Orkin)",
-   "status": "ok",
-   "jobs": 1740,
-   "all_jobs_seen": 1751,
+   "status": "error: HTTPSConnectionPool(host='careers.rollins.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rollins.com',  (kept 1641 jobs from last time)",
+   "jobs": 1641,
+   "all_jobs_seen": 0,
    "nc_jobs": 43,
-   "seconds": 21
+   "seconds": 90
   },
   {
    "employer": "Arrow Exterminators",
    "status": "ok",
-   "jobs": 73,
-   "all_jobs_seen": 73,
+   "jobs": 79,
+   "all_jobs_seen": 79,
    "nc_jobs": 1,
-   "seconds": 1
+   "seconds": 0
   },
   {
    "employer": "Ecolab",
    "status": "ok",
    "jobs": 420,
-   "all_jobs_seen": 533,
+   "all_jobs_seen": 531,
    "nc_jobs": 20,
-   "seconds": 4
+   "seconds": 5
   },
   {
    "employer": "Lennox",
-   "status": "ok",
-   "jobs": 395,
-   "all_jobs_seen": 455,
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://globalcareers-lennox.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 390 jobs from last time)",
+   "jobs": 390,
+   "all_jobs_seen": 0,
    "nc_jobs": 4,
-   "seconds": 27
+   "seconds": 10
   },
   {
    "employer": "Trane Technologies",
    "status": "ok",
-   "jobs": 1239,
+   "jobs": 1241,
    "all_jobs_seen": 1445,
-   "nc_jobs": 44,
+   "nc_jobs": 45,
    "seconds": 9
   },
   {
    "employer": "ARS Rescue Rooter",
-   "status": "ok",
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-ars.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 355 jobs from last time)",
    "jobs": 355,
-   "all_jobs_seen": 652,
+   "all_jobs_seen": 0,
    "nc_jobs": 100,
-   "seconds": 20
+   "seconds": 10
   },
   {
    "employer": "Roto-Rooter",
-   "status": "ok",
-   "jobs": 327,
-   "all_jobs_seen": 334,
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-rrsc.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 326 jobs from last time)",
+   "jobs": 326,
+   "all_jobs_seen": 0,
    "nc_jobs": 5,
-   "seconds": 23
+   "seconds": 10
   },
   {
    "employer": "TruGreen",
    "status": "ok",
-   "jobs": 607,
-   "all_jobs_seen": 618,
+   "jobs": 617,
+   "all_jobs_seen": 628,
    "nc_jobs": 27,
-   "seconds": 76
+   "seconds": 75
   },
   {
    "employer": "Kellermeyer Bergensons Services (KBS)",
    "status": "ok",
-   "jobs": 1044,
-   "all_jobs_seen": 1049,
+   "jobs": 1056,
+   "all_jobs_seen": 1061,
    "nc_jobs": 17,
-   "seconds": 130
+   "seconds": 128
   },
   {
    "employer": "Pritchard Industries",
    "status": "ok",
-   "jobs": 377,
-   "all_jobs_seen": 386,
+   "jobs": 379,
+   "all_jobs_seen": 388,
    "nc_jobs": 6,
-   "seconds": 3
+   "seconds": 2
   },
   {
    "employer": "Able Services (ABM)",
@@ -950,111 +950,111 @@
    "jobs": 59,
    "all_jobs_seen": 66,
    "nc_jobs": 0,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "EMCOR Group",
-   "status": "ok",
-   "jobs": 1525,
-   "all_jobs_seen": 1731,
-   "nc_jobs": 170,
-   "seconds": 43
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 1499 jobs from last time)",
+   "jobs": 1499,
+   "all_jobs_seen": 0,
+   "nc_jobs": 168,
+   "seconds": 10
   },
   {
    "employer": "Republic Services",
    "status": "ok",
-   "jobs": 1452,
-   "all_jobs_seen": 1548,
-   "nc_jobs": 52,
-   "seconds": 19
+   "jobs": 1441,
+   "all_jobs_seen": 1537,
+   "nc_jobs": 49,
+   "seconds": 16
   },
   {
    "employer": "Waste Management",
    "status": "ok",
-   "jobs": 1231,
-   "all_jobs_seen": 1280,
+   "jobs": 1219,
+   "all_jobs_seen": 1267,
    "nc_jobs": 42,
-   "seconds": 11
+   "seconds": 13
   },
   {
    "employer": "Waste Connections",
    "status": "ok",
-   "jobs": 598,
-   "all_jobs_seen": 625,
-   "nc_jobs": 7,
-   "seconds": 9
+   "jobs": 594,
+   "all_jobs_seen": 621,
+   "nc_jobs": 6,
+   "seconds": 7
   },
   {
    "employer": "Sunbelt Rentals",
    "status": "ok",
    "jobs": 799,
-   "all_jobs_seen": 820,
-   "nc_jobs": 53,
-   "seconds": 127
+   "all_jobs_seen": 819,
+   "nc_jobs": 52,
+   "seconds": 125
   },
   {
    "employer": "CubeSmart",
-   "status": "ok",
-   "jobs": 284,
-   "all_jobs_seen": 288,
+   "status": "error: HTTPSConnectionPool(host='careers.cubesmart.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.cubesmart.co (kept 269 jobs from last time)",
+   "jobs": 269,
+   "all_jobs_seen": 0,
    "nc_jobs": 5,
-   "seconds": 3
+   "seconds": 90
   },
   {
    "employer": "Hilton",
    "status": "ok",
-   "jobs": 726,
-   "all_jobs_seen": 1194,
+   "jobs": 741,
+   "all_jobs_seen": 1221,
    "nc_jobs": 1,
-   "seconds": 14
+   "seconds": 16
   },
   {
    "employer": "Marriott",
    "status": "ok",
-   "jobs": 842,
-   "all_jobs_seen": 1335,
-   "nc_jobs": 12,
-   "seconds": 18
+   "jobs": 975,
+   "all_jobs_seen": 1566,
+   "nc_jobs": 16,
+   "seconds": 19
   },
   {
    "employer": "Brookdale Senior Living",
    "status": "ok",
-   "jobs": 851,
-   "all_jobs_seen": 2142,
-   "nc_jobs": 89,
-   "seconds": 25
+   "jobs": 856,
+   "all_jobs_seen": 2144,
+   "nc_jobs": 90,
+   "seconds": 22
   },
   {
    "employer": "Sunrise Senior Living",
-   "status": "ok",
+   "status": "error: HTTPSConnectionPool(host='careers.sunriseseniorliving.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.su (kept 33 jobs from last time)",
    "jobs": 33,
-   "all_jobs_seen": 64,
+   "all_jobs_seen": 0,
    "nc_jobs": 2,
-   "seconds": 1
+   "seconds": 90
   },
   {
    "employer": "Allied Universal",
-   "status": "ok",
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://securitycareers-aus.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 2963 jobs from last time)",
    "jobs": 2963,
-   "all_jobs_seen": 3000,
+   "all_jobs_seen": 0,
    "nc_jobs": 135,
-   "seconds": 352
+   "seconds": 10
   },
   {
    "employer": "Kastle Systems",
-   "status": "ok",
-   "jobs": 193,
-   "all_jobs_seen": 244,
+   "status": "error: HTTPSConnectionPool(host='careers.kastle.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.kastle.com', po (kept 190 jobs from last time)",
+   "jobs": 190,
+   "all_jobs_seen": 0,
    "nc_jobs": 8,
-   "seconds": 2
+   "seconds": 90
   },
   {
    "employer": "RealPage",
-   "status": "ok",
+   "status": "error: 504 Server Error: Gateway Time-out for url: https://careers-realpagepms.icims.com/jobs/search?ss=1&searchLocation=12781--&pr=0&in_iframe=1 (kept 20 jobs from last time)",
    "jobs": 20,
-   "all_jobs_seen": 33,
+   "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 1
+   "seconds": 10
   },
   {
    "employer": "Public Storage",
@@ -1062,39 +1062,39 @@
    "jobs": 462,
    "all_jobs_seen": 492,
    "nc_jobs": 9,
-   "seconds": 4
+   "seconds": 5
   },
   {
    "employer": "Securitas",
    "status": "ok",
-   "jobs": 2137,
-   "all_jobs_seen": 2266,
+   "jobs": 2121,
+   "all_jobs_seen": 2246,
    "nc_jobs": 50,
-   "seconds": 15
+   "seconds": 16
   },
   {
    "employer": "Lowe's",
    "status": "ok",
-   "jobs": 3811,
-   "all_jobs_seen": 3938,
-   "nc_jobs": 255,
-   "seconds": 46
+   "jobs": 3762,
+   "all_jobs_seen": 3889,
+   "nc_jobs": 260,
+   "seconds": 43
   },
   {
    "employer": "Sonida Senior Living",
    "status": "ok",
-   "jobs": 287,
-   "all_jobs_seen": 509,
+   "jobs": 296,
+   "all_jobs_seen": 525,
    "nc_jobs": 2,
-   "seconds": 1
+   "seconds": 4
   },
   {
    "employer": "Brightview Senior Living",
-   "status": "ok",
+   "status": "error: HTTPSConnectionPool(host='careers.brightviewseniorliving.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers (kept 108 jobs from last time)",
    "jobs": 108,
-   "all_jobs_seen": 263,
+   "all_jobs_seen": 0,
    "nc_jobs": 0,
-   "seconds": 3
+   "seconds": 90
   },
   {
    "employer": "Life Care Services",
@@ -1108,9 +1108,9 @@
    "employer": "Entrata",
    "status": "ok",
    "jobs": 3,
-   "all_jobs_seen": 36,
+   "all_jobs_seen": 37,
    "nc_jobs": 0,
-   "seconds": 0
+   "seconds": 1
   },
   {
    "employer": "(added by hand in manual_jobs.csv)",
@@ -1118,29 +1118,7 @@
    "jobs": 0
   }
  ],
- "placed_by_guess": [
-  {
-   "employer": "Equity Residential",
-   "title": "RV Positions Carolina Shores",
-   "location": "Carolina Shores RV",
-   "placed_in": "Carolina Shores",
-   "how": "city name inside location"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Sales Lead Generator",
-   "location": "ARS/Rescue Rooter (Fuquay)",
-   "placed_in": "Fuquay-Varina",
-   "how": "city name inside location"
-  },
-  {
-   "employer": "Lowe's",
-   "title": "Regional Sales Lead, Americas - LCS",
-   "location": "Virtual",
-   "placed_in": "Charlotte",
-   "how": "map lookup"
-  }
- ],
+ "placed_by_guess": [],
  "no_state_not_placed": [
   {
    "employer": "Arlington Properties",
@@ -1187,32 +1165,20 @@
   {
    "employer": "Avanath",
    "title": "Leasing Specialist",
-   "location": "87 Stewart Drive",
-   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5321689007"
+   "location": "346 South Whiting Street",
+   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5293400007"
   },
   {
    "employer": "Avanath",
    "title": "Leasing Specialist",
-   "location": "346 South Whiting Street",
-   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5293400007"
+   "location": "87 Stewart Drive",
+   "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5321689007"
   },
   {
    "employer": "Avanath",
    "title": "Maintenance Technician",
    "location": "Bethany Meadows",
    "url": "https://job-boards.greenhouse.io/communitymanager/jobs/5247456007"
-  },
-  {
-   "employer": "Bell Partners",
-   "title": "Leasing Consultant",
-   "location": "Corte Madera",
-   "url": "https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Corte-Madera/Leasing-Consultant_R17143"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Community Manager",
-   "location": "2 Locations",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Carmel-IN/Community-Manager_JR117819"
   },
   {
    "employer": "BH Management",
@@ -1234,6 +1200,12 @@
   },
   {
    "employer": "BH Management",
+   "title": "Service Manager",
+   "location": "2 Locations",
+   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Cornelius-NC/Service-Manager_JR117684"
+  },
+  {
+   "employer": "BH Management",
    "title": "Community Manager - BTR",
    "location": "Gilberts. IL",
    "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Gilberts-IL/Community-Manager---BTR_JR117680"
@@ -1249,66 +1221,6 @@
    "title": "Service Manager III",
    "location": "2 Locations",
    "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Fort-Worth-TX/Service-Manager-III_JR117622"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Underwriter - Multifamily Housing",
-   "location": "5 Locations",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Des-Moines-Iowa---BH/Underwriter---Multifamily-Housing_JR117290"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Service Technician I",
-   "location": "Oaks of Lewisville Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Oaks-of-Lewisville-Apartments-BH/Service-Technician-I_JR116226"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Leasing Consultant (part-time)",
-   "location": "The Crossing at Barry Road Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Crossing-at-Barry-Road-Apartments-BH/Leasing-Consultant--part-time-_JR116392"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Service Technician",
-   "location": "The Crossing at Barry Road Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Crossing-at-Barry-Road-Apartments-BH/Service-Technician_JR115544"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Service Technician I",
-   "location": "The Crossing at Barry Road Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Crossing-at-Barry-Road-Apartments-BH/Service-Technician-I_JR115904"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Make Ready Technician II",
-   "location": "2 Locations",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Reserve-at-Haverwood-BH/Make-Ready-Technician-II_JR116169"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Leasing Consultant",
-   "location": "Willeo Creek at Roswell Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Willeo-Creek-at-Roswell-Apartments-BH/Leasing-Consultant_JR116269"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Service Technician",
-   "location": "Sedona at Lone Mountain Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Sedona-at-Lone-Mountain-Apartments-BH/Service-Technician_JR116209-1"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Service Technician",
-   "location": "Preslee Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/Preslee-Apartments-BH/Service-Technician_JR116414-1"
-  },
-  {
-   "employer": "BH Management",
-   "title": "Service Technician II",
-   "location": "The Champion at Bluegrass Apartments-BH",
-   "url": "https://pretiumenterpriseservices.wd1.myworkdayjobs.com/livebhcareers/job/The-Champion-at-Bluegrass-Apartments-BH/Service-Technician-II_JR115516"
   },
   {
    "employer": "Comstock",
@@ -1329,12 +1241,6 @@
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ca7075c5-306b-43f4-ac35-ef1f578664aa&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=9203089115824_1"
   },
   {
-   "employer": "CORT",
-   "title": "Business Development Executive, Pro Sports",
-   "location": "Remote",
-   "url": "https://careers.cort.com/jobs/11406"
-  },
-  {
    "employer": "Dominium",
    "title": "Spring 2027 Digital Marketing Intern - Remote",
    "location": "Remote",
@@ -1351,6 +1257,30 @@
    "title": "Affordable Regional Manager - Knoxville",
    "location": "Knoxville",
    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09a31ed69019a54e9bbda09e5&id=8a7883a8a184746e01a18ea4fead00c9&source=&lang=en"
+  },
+  {
+   "employer": "Gables Residential",
+   "title": "Leasing Professional",
+   "location": "2 Locations",
+   "url": "https://gables.wd5.myworkdayjobs.com/Gables_Careers/job/Westbrooke-Place----Washington-DC/Sales-Professional_2026-12006"
+  },
+  {
+   "employer": "Greystar Real Estate Partners",
+   "title": "Leasing Professional",
+   "location": "Toronto Corporate Office - Toronto",
+   "url": "https://jobs.greystar.com/job/toronto/leasing-professional/35302/104641543264"
+  },
+  {
+   "employer": "Greystar Real Estate Partners",
+   "title": "Maintenance Supervisor",
+   "location": "The Drummond - Toronto",
+   "url": "https://jobs.greystar.com/job/toronto/maintenance-supervisor/35302/100439218352"
+  },
+  {
+   "employer": "Greystar Real Estate Partners",
+   "title": "Accountant, Development",
+   "location": "Remote South Carolina",
+   "url": "https://jobs.greystar.com/job/south-carolina/accountant-development/35302/102617083408"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -1375,24 +1305,6 @@
    "title": "1st Party Debt Collection Specialist",
    "location": "Remote United States",
    "url": "https://jobs.greystar.com/job/united-states/1st-party-debt-collection-specialist/35302/83304828288"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Leasing Professional",
-   "location": "Remote Ontario",
-   "url": "https://jobs.greystar.com/job/toronto/leasing-professional/35302/104641543264"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Maintenance Supervisor",
-   "location": "The Drummond - Welland",
-   "url": "https://jobs.greystar.com/job/toronto/maintenance-supervisor/35302/100439218352"
-  },
-  {
-   "employer": "Greystar Real Estate Partners",
-   "title": "Maintenance Supervisor",
-   "location": "The Drummond - Niagara Falls",
-   "url": "https://jobs.greystar.com/job/toronto/maintenance-supervisor/35302/100439218352"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -2555,14 +2467,14 @@
   {
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Supervisor",
-   "location": "Montgomery AL; Pike Road AL",
-   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544778009"
+   "location": "Montgomery AL",
+   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544780009"
   },
   {
    "employer": "Hawthorne Residential Partners",
    "title": "Maintenance Supervisor",
-   "location": "Montgomery AL",
-   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544780009"
+   "location": "Montgomery AL; Pike Road AL",
+   "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4544778009"
   },
   {
    "employer": "Hawthorne Residential Partners",
@@ -2571,28 +2483,28 @@
    "url": "https://job-boards.greenhouse.io/hrpliving/jobs/4516821009"
   },
   {
-   "employer": "Kettler",
-   "title": "Community Manager",
-   "location": "Job Locations US-NM",
-   "url": "https://careers-kettler.icims.com/jobs/8370/community-manager/job"
+   "employer": "Lifestyle Communities",
+   "title": "Concierge",
+   "location": "2 Locations",
+   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Columbus-OH/Concierge_R-101070"
   },
   {
-   "employer": "Kettler",
-   "title": "Maintenance Technician",
-   "location": "Job Locations US-DC",
-   "url": "https://careers-kettler.icims.com/jobs/7974/maintenance-technician/job"
+   "employer": "Lifestyle Communities",
+   "title": "Barista",
+   "location": "2 Locations",
+   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Nashville-TN/Barista_R-101026"
   },
   {
-   "employer": "Kettler",
-   "title": "Community Manager",
-   "location": "Job Locations US-MD",
-   "url": "https://careers-kettler.icims.com/jobs/7711/community-manager/job"
+   "employer": "Lifestyle Communities",
+   "title": "Lead Barista",
+   "location": "LC Germantown",
+   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/LC-Germantown/Lead-Barista_R-101060-1"
   },
   {
-   "employer": "Kettler",
-   "title": "Maintenance Manager - Miramar",
-   "location": "Job Locations US-DC",
-   "url": "https://careers-kettler.icims.com/jobs/7430/maintenance-manager---miramar/job"
+   "employer": "Lifestyle Communities",
+   "title": "Accounting Controller, Construction",
+   "location": "2 Locations",
+   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Columbus-OH/Accounting-Controller--Construction_R-101045"
   },
   {
    "employer": "Lifestyle Communities",
@@ -2601,22 +2513,22 @@
    "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/Nashville-TN/Architectural-Project-Manager_R-100898"
   },
   {
-   "employer": "NRP Group",
-   "title": "Construction Intern | Summer 2027",
-   "location": "10 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Construction-Intern---Summer-2027_R3750"
-  },
-  {
-   "employer": "NRP Group",
-   "title": "Senior Vice President of Housing Authority and Public Initiatives",
-   "location": "7 Locations",
-   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/Senior-Vice-President-of-Strategic-Partnerships---Public-Initiatives_R3986"
+   "employer": "Lifestyle Communities",
+   "title": "Maintenance Technician Intern",
+   "location": "LC Nashville Office",
+   "url": "https://lifestylecommunities.wd1.myworkdayjobs.com/Lifestyle_Communities_Careers/job/LC-Nashville-Office/Maintenance-Technician-Intern_R-100554"
   },
   {
    "employer": "NRP Group",
    "title": "Assistant Superintendent - Construction (Multifamily Experience)",
    "location": "5 Locations",
    "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Las-Vegas-NV/Assistant-Superintendent---Construction_R3987-1"
+  },
+  {
+   "employer": "NRP Group",
+   "title": "Community Manager",
+   "location": "2 Locations",
+   "url": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Evansville-IN/Community-Manager---Affordable---Evansville--IN_R3951"
   },
   {
    "employer": "RADCO",
@@ -2692,9 +2604,39 @@
   },
   {
    "employer": "Sherwin-Williams",
-   "title": "Bilingual Branch Coordinator (Spanish)",
-   "location": "Saint Thomas",
-   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2626074"
+   "title": "Management & Sales Training Program",
+   "location": "Cabo Rojo",
+   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631568"
+  },
+  {
+   "employer": "Sherwin-Williams",
+   "title": "Management & Sales Training Program",
+   "location": "Guaynabo",
+   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631568"
+  },
+  {
+   "employer": "Sherwin-Williams",
+   "title": "Management & Sales Training Program",
+   "location": "Mayaguez",
+   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631568"
+  },
+  {
+   "employer": "Sherwin-Williams",
+   "title": "Management & Sales Training Program",
+   "location": "Ponce",
+   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631568"
+  },
+  {
+   "employer": "Sherwin-Williams",
+   "title": "Management & Sales Training Program",
+   "location": "Rio Piedras",
+   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631568"
+  },
+  {
+   "employer": "Sherwin-Williams",
+   "title": "Management & Sales Training Program",
+   "location": "San Juan",
+   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631568"
   },
   {
    "employer": "TRG Management Company",
@@ -2853,6 +2795,18 @@
    "url": "https://relatedgroup.wd503.myworkdayjobs.com/trgcareers/job/Brisas-Del-Sol/Maintenance-Technician---Brisas-del-Sol_JR1063"
   },
   {
+   "employer": "ZRS Management",
+   "title": "Leasing Consultant \u2013 Multi- Site",
+   "location": "2 Locations",
+   "url": "https://zrsmanagement.wd5.myworkdayjobs.com/ZRS_Careers/job/Tamarac-FL-33321/Leasing-Consultant---Multi--Site_R-108868"
+  },
+  {
+   "employer": "ZRS Management",
+   "title": "Maintenance Technician \u2013 Luxury High-Rise, Floating",
+   "location": "2 Locations",
+   "url": "https://zrsmanagement.wd5.myworkdayjobs.com/ZRS_Careers/job/St-Petersburg-FL/Maintenance-Technician-Luxury-High-Rise--Floater-_R-108755"
+  },
+  {
    "employer": "WASH Multifamily Laundry",
    "title": "Service Technician",
    "location": "Canada - Toronto",
@@ -2908,12 +2862,6 @@
   },
   {
    "employer": "Invitation Homes",
-   "title": "Sr. Manager, Engineering",
-   "location": "15 Locations",
-   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Sr-Manager--Engineering_R5926"
-  },
-  {
-   "employer": "Invitation Homes",
    "title": "Maintenance Technician II - Preferred in Denton, Aubrey, Corinth, Krum, or Pounder Area",
    "location": "Tarrant County",
    "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Tarrant-County/Maintenance-Technician--Preferred-in-Denton-area_R4972-1"
@@ -2923,12 +2871,6 @@
    "title": "Superintendent -  Preferred in Port Charlotte, Punta Gorda or North Port Area- Future Opportunities",
    "location": "",
    "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Superintendent----Preferred-in-Port-Charlotte--Punta-Gorda-or-North-Port-Area_R6062"
-  },
-  {
-   "employer": "Invitation Homes",
-   "title": "Maintenance Technician II - Preferred in Goodyear, Buckeye, Surprise,  Peoria, or Litchfield Park Area",
-   "location": "Phoenix Tempe",
-   "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Phoenix-Tempe/Maintenance-Technician-II_R5808"
   },
   {
    "employer": "Invitation Homes",
@@ -2943,10 +2885,22 @@
    "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Atlanta-Sandy-Springs/Customer-Service-Representative--Property-Management_R6049"
   },
   {
-   "employer": "Main Street Renewal (Amherst)",
-   "title": "Senior Claims Consultant",
+   "employer": "Tricon Residential",
+   "title": "Office Manager",
+   "location": "Toronto",
+   "url": "https://tricon.wd3.myworkdayjobs.com/tricon/job/Toronto-ON/Office-Manager_JR103860"
+  },
+  {
+   "employer": "Tricon Residential",
+   "title": "Master Technician - HVAC",
    "location": "2 Locations",
-   "url": "https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Austin-TX-East-Side/Senior-Claims-Consultant_R10759"
+   "url": "https://tricon.wd3.myworkdayjobs.com/tricon/job/St-Petersburg-FL/Maintenance-Technician-IV---HVAC_JR103995"
+  },
+  {
+   "employer": "Tricon Residential",
+   "title": "Master Technician - Plumbing",
+   "location": "2 Locations",
+   "url": "https://tricon.wd3.myworkdayjobs.com/tricon/job/Orlando-FL/Maintenance-Technician-IV---Plumbing_JR103996"
   },
   {
    "employer": "Trane Technologies",
@@ -2974,15 +2928,15 @@
   },
   {
    "employer": "Trane Technologies",
-   "title": "Materials, Inventory & Flow Leader",
-   "location": "Arecibo",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-21248"
-  },
-  {
-   "employer": "Trane Technologies",
    "title": "Sales Operations Leader, Energy Optimization",
    "location": "Montreal",
    "url": "https://careers.tranetechnologies.com/global/en/job/JR-20470"
+  },
+  {
+   "employer": "Trane Technologies",
+   "title": "Materials, Inventory & Flow Leader",
+   "location": "Arecibo",
+   "url": "https://careers.tranetechnologies.com/global/en/job/JR-21248"
   },
   {
    "employer": "Trane Technologies",
@@ -3004,1143 +2958,513 @@
   },
   {
    "employer": "Trane Technologies",
-   "title": "Quality Engineer",
-   "location": "Arecibo",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-16200"
-  },
-  {
-   "employer": "Trane Technologies",
    "title": "Apprentice Technician",
    "location": "San Juan",
    "url": "https://careers.tranetechnologies.com/global/en/job/JR-19011"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "Yes! Utah (Tooele)",
-   "url": "https://careers-ars.icims.com/jobs/72903/in-store-lead-generator/job"
+   "employer": "Pritchard Industries",
+   "title": "Janitorial Day Supervisor - Bilingual",
+   "location": "Dallas",
+   "url": "https://recruiting.ultipro.com/PRI1016PRTCH/JobBoard/20ef60ef-4b79-4d37-9876-8dbf1bedf2ff/OpportunityDetail?opportunityId=795ec631-2013-4cca-8d22-9d0c44e6babd"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Comfort Advisor",
-   "location": "Blue Flame (Mountlake Terrace)",
-   "url": "https://careers-ars.icims.com/jobs/72869/hvac-comfort-advisor/job"
+   "employer": "Republic Services",
+   "title": "Ops Supervisor - OSRO Marine - St. Croix, VI",
+   "location": "Christiansted",
+   "url": "https://jobs.republicservices.com/us/en/job/R-184858"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Store Appointment Setter",
-   "location": "Rescue Rooter (Elyria)",
-   "url": "https://careers-ars.icims.com/jobs/72803/in-store-appointment-setter/job"
+   "employer": "Republic Services",
+   "title": "Captain- Marine",
+   "location": "Christiansted",
+   "url": "https://jobs.republicservices.com/us/en/job/R-188817"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Water Heater Sales Rep",
-   "location": "Houston North/Houston South (Houston)",
-   "url": "https://careers-ars.icims.com/jobs/72772/water-heater-sales-rep/job"
+   "employer": "Waste Management",
+   "title": "Sr Environmental Project Manager - Customer Implementation",
+   "location": "United States",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2351110"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Water Heater Sales Rep",
-   "location": "Houston North (Katy)",
-   "url": "https://careers-ars.icims.com/jobs/72771/water-heater-sales-rep/job"
+   "employer": "Waste Management",
+   "title": "Box Truck Driver",
+   "location": "Carolina",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2349147"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Assistant Sales Manager - HVAC & Retail Division",
-   "location": "McCarthy (Alexandria)",
-   "url": "https://careers-ars.icims.com/jobs/72753/assistant-sales-manager---hvac-%26-retail-division/job"
+   "employer": "Waste Management",
+   "title": "Bio Solids Operations Support Engineer (Remote Travel)",
+   "location": "MI",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356728"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Plumbing Install Helper",
-   "location": "Houston North/Houston South (Houston)",
-   "url": "https://careers-ars.icims.com/jobs/72750/plumbing-install-helper/job"
+   "employer": "Waste Management",
+   "title": "District Manager II - Haz Waste Landfill",
+   "location": "United States",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2353051"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Brand Ambassador",
-   "location": "ARS (Miami - Doral)",
-   "url": "https://careers-ars.icims.com/jobs/72749/retail-brand-ambassador/job"
+   "employer": "Waste Management",
+   "title": "Diesel Technician - 2nd Shift",
+   "location": "PA",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355755"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Outside Sales Rep",
-   "location": "Columbus Worthington Air (Grove City)",
-   "url": "https://careers-ars.icims.com/jobs/72748/outside-sales-rep/job"
+   "employer": "Waste Management",
+   "title": "WM Way Coach",
+   "location": "MD",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355984"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "Comfort Heating and Air (Georgetown, KT)",
-   "url": "https://careers-ars.icims.com/jobs/72746/in-store-sales-lead-generator/job"
+   "employer": "Waste Management",
+   "title": "WM Way Coach",
+   "location": "VA",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355984"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Brand Ambassador",
-   "location": "ARS Manassas (Charlottesville)",
-   "url": "https://careers-ars.icims.com/jobs/72744/retail-brand-ambassador/job"
+   "employer": "Waste Management",
+   "title": "Traveling Heavy Equipment Technician $5000 Sign On Bonus",
+   "location": "United States",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356524"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "ARS of Manassas (Winchester)",
-   "url": "https://careers-ars.icims.com/jobs/72742/in-store-sales-lead-generator/job"
+   "employer": "Hilton",
+   "title": "Food Runner, Olive and Sea - Hilton Fort Lauderdale Marina",
+   "location": "FL",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234918"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "ARS (Stafford)",
-   "url": "https://careers-ars.icims.com/jobs/72741/in-store-sales-lead-generator/job"
+   "employer": "Hilton",
+   "title": "Senior Manager, Inventory Solutions",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235074"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Journeyman Plumber",
-   "location": "ARS of Houston South (League City)",
-   "url": "https://careers-ars.icims.com/jobs/72739/journeyman-plumber/job"
+   "employer": "Hilton",
+   "title": "Room Attendant (Part-Time) - Embassy Suites by Hilton Dorado del Mar Beach Resort",
+   "location": "Dorado",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235824"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Residential Install Plumber",
-   "location": "ARS (Pearland)",
-   "url": "https://careers-ars.icims.com/jobs/72738/residential-install-plumber/job"
+   "employer": "Hilton",
+   "title": "Senior Manager, AD&C PIPs All Brands",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232002"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Dispatcher",
-   "location": "Total Comfort (Fredericksburg)",
-   "url": "https://careers-ars.icims.com/jobs/72605/dispatcher/job"
+   "employer": "Hilton",
+   "title": "Room Attendant - Washington Hilton",
+   "location": "DC",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233529"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Technician - Residential - Bilingual Spanish",
-   "location": "ARS (Miami - Doral)",
-   "url": "https://careers-ars.icims.com/jobs/72539/hvac-service-technician---residential---bilingual-spanish/job"
+   "employer": "Hilton",
+   "title": "Group Sales Manager - Franchise",
+   "location": "San Juan",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234321"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Consultant Lead Generator",
-   "location": "RS Andrews (Newport News)",
-   "url": "https://careers-ars.icims.com/jobs/72442/retail-consultant--lead-generator/job"
+   "employer": "Hilton",
+   "title": "Executive Steward - Washington Hilton",
+   "location": "DC",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/225755"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Senior HVAC Service Tech",
-   "location": "ARS (Webster)",
-   "url": "https://careers-ars.icims.com/jobs/72418/senior-hvac-service-tech/job"
+   "employer": "Hilton",
+   "title": "Front Office Manager - Franchise",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/227660"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Electrical Coordinator",
-   "location": "Conway (Memphis)",
-   "url": "https://careers-ars.icims.com/jobs/72417/electrical-coordinator/job"
+   "employer": "Hilton",
+   "title": "Housekeeping - Franchise",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/227662"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead HVAC Installer",
-   "location": "ARS of Pittsburgh (New Kensington)",
-   "url": "https://careers-ars.icims.com/jobs/72416/lead-hvac-installer/job"
+   "employer": "Hilton",
+   "title": "Manager, Quality Assurance",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/228969"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Licensed Electrician (Residential Service Calls)",
-   "location": "Houston North/Houston South (Houston)",
-   "url": "https://careers-ars.icims.com/jobs/72415/licensed-electrician-%28residential-service-calls%29/job"
+   "employer": "Hilton",
+   "title": "Manager, Quality Assurance",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/228968"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Residential HVAC Service Tech",
-   "location": "ARS (Pearland)",
-   "url": "https://careers-ars.icims.com/jobs/72414/residential-hvac-service-tech/job"
+   "employer": "Hilton",
+   "title": "Manager, Quality Assurance",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/229882"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Experienced HVAC Service Selling Tech",
-   "location": "Houston North/Houston South (Houston)",
-   "url": "https://careers-ars.icims.com/jobs/72411/experienced-hvac-service-selling-tech/job"
+   "employer": "Hilton",
+   "title": "Senior Manager Commercial Activation & Change Management",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/230048"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Experienced HVAC Service Selling Tech",
-   "location": "Houston North (Katy)",
-   "url": "https://careers-ars.icims.com/jobs/72410/experienced-hvac-service-selling-tech/job"
+   "employer": "Hilton",
+   "title": "Room Attendant - Embassy Suites by Hilton Dorado del Mar Beach Resort",
+   "location": "Dorado",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232389"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Excavation Sales Manager - Residential",
-   "location": "ARS (Manassas)",
-   "url": "https://careers-ars.icims.com/jobs/72408/excavation-sales-manager---residential/job"
+   "employer": "Hilton",
+   "title": "Senior Food and Beverage Manager - Hilton Fort Lauderdale Marina",
+   "location": "FL",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233090"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Technician - 4 Day Work Week!",
-   "location": "Hamilton Plumbing, Heating, A/C & Rooter (Olathe)",
-   "url": "https://careers-ars.icims.com/jobs/72341/hvac-service-technician---4-day-work-week%21/job"
+   "employer": "Hilton",
+   "title": "Guest Service Agent - Hilton Fort Lauderdale Marina",
+   "location": "FL",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233205"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Comfort Advisor",
-   "location": "Will Fix It (San Antonio)",
-   "url": "https://careers-ars.icims.com/jobs/72309/comfort-advisor/job"
+   "employer": "Hilton",
+   "title": "Guest Service Agent (Part-Time) - Embassy Suites by Hilton Dorado del Mar Beach Resort",
+   "location": "Dorado",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233381"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Excavation Sales Manager - Residential",
-   "location": "AJ Perri (Tinton Falls)",
-   "url": "https://careers-ars.icims.com/jobs/72302/excavation-sales-manager---residential/job"
+   "employer": "Hilton",
+   "title": "Senior Revenue Specialist, High Efficiency Support",
+   "location": "United States",
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233575"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Representative",
-   "location": "ARS of Wilmington (Jacksonville)",
-   "url": "https://careers-ars.icims.com/jobs/72301/in-store-sales-representative/job"
+   "employer": "Marriott",
+   "title": "Senior Manager, Category Management - Marketing",
+   "location": "United States",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137064"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Home Sales - HVAC",
-   "location": "Allgood (Roswell)",
-   "url": "https://careers-ars.icims.com/jobs/72296/in-home-sales---hvac/job"
+   "employer": "Marriott",
+   "title": "Food and Beverage Manager",
+   "location": "San Juan",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162527"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead Generation Specialist",
-   "location": "ARS (Lady Lake)",
-   "url": "https://careers-ars.icims.com/jobs/72292/lead-generation-specialist/job"
+   "employer": "Marriott",
+   "title": "Room Inspector",
+   "location": "Dorado",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163680"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Warehouse Helper",
-   "location": "Hamilton Plumbing, Heating, A/C & Rooter (Overland Park)",
-   "url": "https://careers-ars.icims.com/jobs/72288/warehouse-helper/job"
+   "employer": "Marriott",
+   "title": "Engineer I",
+   "location": "Dorado",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163742"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Technician - 4 Day Work Week!",
-   "location": "Hamilton (Kansas City, Mo)",
-   "url": "https://careers-ars.icims.com/jobs/72285/hvac-service-technician---4-day-work-week%21/job"
+   "employer": "Marriott",
+   "title": "FLEX Senior Recruiting Coordinator, GM & Management Recruiting",
+   "location": "United States",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26140250"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Electrical Service Technician",
-   "location": "Conway (Memphis)",
-   "url": "https://careers-ars.icims.com/jobs/72283/electrical-service-technician/job"
+   "employer": "Marriott",
+   "title": "Senior Claims Adjuster",
+   "location": "United States",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158830"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Residential Drain Tech",
-   "location": "Rescue Rooter of Columbus",
-   "url": "https://careers-ars.icims.com/jobs/72282/residential-drain-tech/job"
+   "employer": "Marriott",
+   "title": "Residences Runner",
+   "location": "Dorado",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160814"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Inside Sales Rep / Phone Closer",
-   "location": "Andy\u2019s Statewide (Lake Orion)",
-   "url": "https://careers-ars.icims.com/jobs/72275/inside-sales-rep---phone-closer/job"
+   "employer": "Marriott",
+   "title": "Food & Beverage Supervisor (Pool & Beach)",
+   "location": "Dorado",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161204"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "McCarthy (West Manassas)",
-   "url": "https://careers-ars.icims.com/jobs/72242/in-store-sales-lead-generator/job"
+   "employer": "Marriott",
+   "title": "Claims Adjuster II",
+   "location": "United States",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161347"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Lead Installer",
-   "location": "ARS (Manassas)",
-   "url": "https://careers-ars.icims.com/jobs/72219/hvac-lead-installer/job"
+   "employer": "Marriott",
+   "title": "Utility Cleaner (Dishwasher-OVERNIGHT)",
+   "location": "San Juan",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161703"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Experienced HVAC Service Selling Tech",
-   "location": "ARS (Webster)",
-   "url": "https://careers-ars.icims.com/jobs/72215/experienced-hvac-service-selling-tech/job"
+   "employer": "Marriott",
+   "title": "Order Taker In Room Dining",
+   "location": "Dorado",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161758"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "Houston North (Katy)",
-   "url": "https://careers-ars.icims.com/jobs/72210/in-store-lead-generator/job"
+   "employer": "Marriott",
+   "title": "Residences Supervisor",
+   "location": "Dorado",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158259"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Sales In Store Appointment Setter",
-   "location": "ARS of Houston South (Baytown)",
-   "url": "https://careers-ars.icims.com/jobs/72182/sales-in-store-appointment-setter/job"
+   "employer": "Marriott",
+   "title": "Loss Prevention Supervisor",
+   "location": "San Juan",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158901"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Sales In Store Appointment Setter",
-   "location": "ARS of Houston South (Beaumont)",
-   "url": "https://careers-ars.icims.com/jobs/72180/sales-in-store-appointment-setter/job"
+   "employer": "Marriott",
+   "title": "RC Club Member Experience Concierge",
+   "location": "Saint Thomas",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159492"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Sales Lead Coordinator- HVAC",
-   "location": "ARS (Manassas)",
-   "url": "https://careers-ars.icims.com/jobs/72178/sales-lead-coordinator--hvac/job"
+   "employer": "Marriott",
+   "title": "Recreation Supervisor",
+   "location": "Saint Thomas",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159679"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Sales In Store Appointment Setter",
-   "location": "ARS (Webster)",
-   "url": "https://careers-ars.icims.com/jobs/72177/sales-in-store-appointment-setter/job"
+   "employer": "Marriott",
+   "title": "Assistant Manager - Room Operations",
+   "location": "United States",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160131"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Sales In Store Appointment Setter",
-   "location": "ARS of Houston South (League City)",
-   "url": "https://careers-ars.icims.com/jobs/72176/sales-in-store-appointment-setter/job"
+   "employer": "Marriott",
+   "title": "Safety & Security Agent",
+   "location": "Dorado",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160759"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Home Sales Consultant",
-   "location": "Houston North (Katy)",
-   "url": "https://careers-ars.icims.com/jobs/72163/in-home-sales-consultant/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Medication Technician",
+   "location": "United States",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25035771"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Dispatcher - Tinton Falls",
-   "location": "AJ Perri (Tinton Falls)",
-   "url": "https://careers-ars.icims.com/jobs/72162/dispatcher---tinton-falls/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Housekeeper",
+   "location": "United States",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25035835"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Outside Sales Consultant",
-   "location": "ARS of Pittsburgh (Butler)",
-   "url": "https://careers-ars.icims.com/jobs/72161/outside-sales-consultant/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Medication Technician",
+   "location": "AZ",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25035550"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Plumbing Lead Generator",
-   "location": "Beutler (Sacramento)",
-   "url": "https://careers-ars.icims.com/jobs/72160/plumbing-lead-generator/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Regional Sales Specialist",
+   "location": "NJ",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25035109"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "Will Fix It (Kerrville)",
-   "url": "https://careers-ars.icims.com/jobs/72159/in-store-sales-lead-generator/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Traveling Dining Specialist",
+   "location": "MA",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25032918"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Promotions Representative",
-   "location": "Florida Home AC (Gainesville)",
-   "url": "https://careers-ars.icims.com/jobs/72157/retail-promotions-representative/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Traveling Dining Specialist",
+   "location": "NY",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25032918"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Store Appointment Setter",
-   "location": "Florida Home (Yulee)",
-   "url": "https://careers-ars.icims.com/jobs/72151/in-store-appointment-setter/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Traveling Dining Specialist",
+   "location": "CT",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25032918"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Appointment Setter",
-   "location": "Blue Dot (New Freedom)",
-   "url": "https://careers-ars.icims.com/jobs/72149/in-store-appointment-setter/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Traveling Dining Specialist",
+   "location": "RI",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25032918"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "RS Andrews (Virginia Beach)",
-   "url": "https://careers-ars.icims.com/jobs/72148/in-store-lead-generator/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Traveling Dining Specialist",
+   "location": "VT",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25032918"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "Total Comfort (South Hill)",
-   "url": "https://careers-ars.icims.com/jobs/72110/in-store-sales-lead-generator/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Traveling Dining Specialist",
+   "location": "NH",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25032918"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Comfort Advisor",
-   "location": "Yes! (Saint George)",
-   "url": "https://careers-ars.icims.com/jobs/72077/hvac-comfort-advisor/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Medication Technician",
+   "location": "United States",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25033654"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Plumbing Service - Dig and Drain",
-   "location": "RS Andrews (Chesapeake)",
-   "url": "https://careers-ars.icims.com/jobs/72045/plumbing-service---dig-and-drain/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Medication Technician",
+   "location": "NC",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25033671"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Call Center Customer Service Rep",
-   "location": "ARS of Orlando (Altamonte)",
-   "url": "https://careers-ars.icims.com/jobs/72012/call-center-customer-service-rep/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Maintenance Technician",
+   "location": "United States",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25034909"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead Generator",
-   "location": "Unique Services (Naples)",
-   "url": "https://careers-ars.icims.com/jobs/71983/lead-generator/job"
+   "employer": "Brookdale Senior Living",
+   "title": "Medication Technician",
+   "location": "United States",
+   "url": "https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25034999"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "RS Andrews (Virginia Beach)",
-   "url": "https://careers-ars.icims.com/jobs/71982/in-store-lead-generator/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "San Juan",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Brand Ambassador",
-   "location": "ARS (Lady Lake)",
-   "url": "https://careers-ars.icims.com/jobs/71813/retail-brand-ambassador/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "Cayey",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Store Lead Generator",
-   "location": "ARS (Daytona Beach)",
-   "url": "https://careers-ars.icims.com/jobs/71780/in-store-lead-generator/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "Toa Baja",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Senior HVAC Service Tech",
-   "location": "Houston North/Houston South (Houston)",
-   "url": "https://careers-ars.icims.com/jobs/71681/senior-hvac-service-tech/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "Carolina",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Field Service HVAC Technician",
-   "location": "ARS (Clearwater)",
-   "url": "https://careers-ars.icims.com/jobs/71486/field-service-hvac-technician/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "Aguadilla",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "AJ Perri (Garwood)",
-   "url": "https://careers-ars.icims.com/jobs/71485/in-store-lead-generator/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "Guaynabo",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Brand Ambassador",
-   "location": "AJ Perri (Elizabeth)",
-   "url": "https://careers-ars.icims.com/jobs/71484/in-store-brand-ambassador/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "Catano",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generation Specialist",
-   "location": "AJ Perri (Totowa)",
-   "url": "https://careers-ars.icims.com/jobs/71450/in-store-sales-lead-generation-specialist/job"
+   "employer": "Securitas",
+   "title": "Security Officers",
+   "location": "Trujillo Alto",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165603"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Regional Sales Manager (B2C)",
-   "location": "Columbus Worthington Air (Columbus)",
-   "url": "https://careers-ars.icims.com/jobs/71372/regional-sales-manager-%28b2c%29/job"
+   "employer": "Securitas",
+   "title": "Unarmed Security Officers",
+   "location": "Ponce",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165653"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Regional Sales Manager (B2C)",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71370/regional-sales-manager-%28b2c%29/job"
+   "employer": "Securitas",
+   "title": "Unarmed Security Officers",
+   "location": "Penuelas",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165653"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Regional Sales Manager (B2C)",
-   "location": "Will Fix It (San Antonio)",
-   "url": "https://careers-ars.icims.com/jobs/71369/regional-sales-manager-%28b2c%29/job"
+   "employer": "Securitas",
+   "title": "Unarmed Security Officers",
+   "location": "San German",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/165653"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Regional Sales Manager (B2C)",
-   "location": "Andy\u2019s Statewide (Detroit)",
-   "url": "https://careers-ars.icims.com/jobs/71358/regional-sales-manager--%28b2c%29/job"
+   "employer": "Securitas",
+   "title": "Guardia de Seguridad Armado",
+   "location": "San Juan",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/175693"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Crew Lead",
-   "location": "Comfort Heating and Air (Lexington)",
-   "url": "https://careers-ars.icims.com/jobs/71351/crew-lead/job"
+   "employer": "Securitas",
+   "title": "Guardia de Seguridad Armado",
+   "location": "Toa Alta",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/175693"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Employment Services Coordinator",
-   "location": "ARS (Memphis)",
-   "url": "https://careers-ars.icims.com/jobs/71345/employment-services-coordinator/job"
+   "employer": "Securitas",
+   "title": "Guardia de Seguridad Armado",
+   "location": "Carolina",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/175693"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Supervisor",
-   "location": "Yes! (Las Vegas)",
-   "url": "https://careers-ars.icims.com/jobs/71342/hvac-service-supervisor/job"
+   "employer": "Securitas",
+   "title": "Security Officers Needed - Full time - $20.00 - $23.00",
+   "location": "Andrew",
+   "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/176105"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "Andy's Statewide (Ann Arbor)",
-   "url": "https://careers-ars.icims.com/jobs/71338/in-store-lead-generator/job"
+   "employer": "Entrata",
+   "title": "Carrier Relations Manager",
+   "location": "United States",
+   "url": "https://jobs.lever.co/entrata/8cc8eddf-e43e-4916-b44b-e6c961a5c7cf"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Technician - Residential",
-   "location": "Total Comfort (Richmond)",
-   "url": "https://careers-ars.icims.com/jobs/71337/hvac-technician---residential/job"
+   "employer": "Entrata",
+   "title": "Head of Service Operations India",
+   "location": "Pune, India",
+   "url": "https://jobs.lever.co/entrata/b5c366ba-fb11-4bdb-aaa5-8d2636eb45dd"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead HVAC Installer",
-   "location": "Hamilton (Kansas City, Mo)",
-   "url": "https://careers-ars.icims.com/jobs/71336/lead-hvac-installer/job"
+   "employer": "Entrata",
+   "title": "Key Account Support Engineer",
+   "location": "United States",
+   "url": "https://jobs.lever.co/entrata/79bd84a1-bd59-4b67-acb3-d810d7d3ccfe"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Licensed Electrician (Residential Service Calls)",
-   "location": "Houston North (Jersey Village)",
-   "url": "https://careers-ars.icims.com/jobs/71335/licensed-electrician-%28residential-service-calls%29/job"
+   "employer": "Entrata",
+   "title": "Product Education Manager",
+   "location": "United States",
+   "url": "https://jobs.lever.co/entrata/988d9c8d-4167-4cd1-aeb0-ce079f15cd5f"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Residential HVAC Lead Installer",
-   "location": "Total Comfort (Fredericksburg)",
-   "url": "https://careers-ars.icims.com/jobs/71333/residential-hvac-lead-installer/job"
+   "employer": "Entrata",
+   "title": "Sr Corporate Security Engineer",
+   "location": "Pune, India",
+   "url": "https://jobs.lever.co/entrata/dd8a84ac-b515-4cc0-9aef-a51cb8c2d68e"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "Hamilton (Lee's Summit)",
-   "url": "https://careers-ars.icims.com/jobs/71325/in-store-sales-lead-generator/job"
+   "employer": "Entrata",
+   "title": "Staff Product Security Engineer",
+   "location": "Pune, India",
+   "url": "https://jobs.lever.co/entrata/d4e12c4f-3f72-466e-8f50-4a21920b1d63"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Senior HVAC Service Tech",
-   "location": "Houston North (Jersey Village)",
-   "url": "https://careers-ars.icims.com/jobs/71322/senior-hvac-service-tech/job"
+   "employer": "Entrata",
+   "title": "Team Lead, India Contact Center",
+   "location": "Pune, India",
+   "url": "https://jobs.lever.co/entrata/30fb4573-ce47-426c-87a9-09ceeecf1665"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Service Plumber Residential",
-   "location": "Rescue Rooter of Columbus",
-   "url": "https://careers-ars.icims.com/jobs/71319/service-plumber-residential/job"
+   "employer": "Entrata",
+   "title": "Technical Support Representative",
+   "location": "United States",
+   "url": "https://jobs.lever.co/entrata/6f285ba2-ee23-4bc6-898c-e7f83df34bc4"
   },
   {
-   "employer": "ARS Rescue Rooter",
-   "title": "Safety Manager",
-   "location": "Rescue Rooter (Cleveland)",
-   "url": "https://careers-ars.icims.com/jobs/71300/safety-manager/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Home Sales Consultant",
-   "location": "Conroe (Porter)",
-   "url": "https://careers-ars.icims.com/jobs/71295/in-home-sales-consultant/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Scheduling and Marketing Agent",
-   "location": "ARS of Houston South (Northshore)",
-   "url": "https://careers-ars.icims.com/jobs/71291/in-store-scheduling-and-marketing-agent/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead Generator",
-   "location": "atlas trillo (Bollinger)",
-   "url": "https://careers-ars.icims.com/jobs/71283/lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Brand Ambassador",
-   "location": "Atlas Trillo (Hillsdale)",
-   "url": "https://careers-ars.icims.com/jobs/71281/retail-brand-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Sales Lead Generator",
-   "location": "Atlas Trillo (Morgan Hill)",
-   "url": "https://careers-ars.icims.com/jobs/71280/sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead Generator",
-   "location": "Unique (Fort Myers)",
-   "url": "https://careers-ars.icims.com/jobs/71279/lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Promotions Associate",
-   "location": "Florida Home AC (Orange Park)",
-   "url": "https://careers-ars.icims.com/jobs/71275/retail-promotions-associate/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Consultant",
-   "location": "RS Andrews (Hampton)",
-   "url": "https://careers-ars.icims.com/jobs/71274/retail-consultant/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Sales Associate Home Services",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71271/retail-sales-associate--home-services/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Residential HVAC Technician",
-   "location": "Columbus Worthington Air (Circleville)",
-   "url": "https://careers-ars.icims.com/jobs/71270/residential-hvac-technician/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead HVAC Installer",
-   "location": "Columbus Worthington Air (Columbus)",
-   "url": "https://careers-ars.icims.com/jobs/71269/lead-hvac-installer/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Appointment Setter - Lead Generator",
-   "location": "FL Home (Alachua)",
-   "url": "https://careers-ars.icims.com/jobs/71265/retail-appointment-setter---lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Lead Installer",
-   "location": "Columbus Worthington Air (Circleville)",
-   "url": "https://careers-ars.icims.com/jobs/71261/hvac-lead-installer/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Commercial HVAC Service Tech",
-   "location": "Columbus Worthington Air (Columbus)",
-   "url": "https://careers-ars.icims.com/jobs/71260/commercial-hvac-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Home Services Promotions Associate",
-   "location": "RS Andrews (Newport News)",
-   "url": "https://careers-ars.icims.com/jobs/71258/home-services-promotions-associate/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Representative",
-   "location": "Comfort Heating and Air (Frankfort, KT)",
-   "url": "https://careers-ars.icims.com/jobs/71257/in-store-sales-representative/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "Brothers (SW Concord)",
-   "url": "https://careers-ars.icims.com/jobs/71255/in-store-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Retail Lead Generator",
-   "location": "Florida Home AC (Gainesville)",
-   "url": "https://careers-ars.icims.com/jobs/71236/in-store-retail-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Lead Generator",
-   "location": "Yes! (Salt Lake City)",
-   "url": "https://careers-ars.icims.com/jobs/71235/retail-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Plumbing Service Tech",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71233/plumbing-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Plumbing Laborer",
-   "location": "Atlas Trillo (San Jose)",
-   "url": "https://careers-ars.icims.com/jobs/71232/plumbing-laborer/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Journeyman Plumber - City of Omaha",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71230/journeyman-plumber---city-of-omaha/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Journeyman Plumber - City of Lincoln",
-   "location": "Aksarben/ARS (Lincoln)",
-   "url": "https://careers-ars.icims.com/jobs/71229/journeyman-plumber---city-of-lincoln/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Licensed Commercial HVAC Installer - City of Omaha",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71228/licensed-commercial-hvac-installer---city-of-omaha/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Technician - 4-DAY WORK WEEK AVAILABLE",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71225/hvac-service-technician---4-day-work-week-available/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Excavation Operator",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71222/excavation-operator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Commercial HVAC Service Tech",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/71220/commercial-hvac-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Appointment Setter",
-   "location": "ARS of Colorado (Brighton)",
-   "url": "https://careers-ars.icims.com/jobs/71203/in-store-appointment-setter/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Appointment Setter",
-   "location": "ARS of Colorado (Greenwood Village)",
-   "url": "https://careers-ars.icims.com/jobs/71202/in-store-appointment-setter/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Appointment Setter",
-   "location": "ARS Rescue Rooter (North Aurora)",
-   "url": "https://careers-ars.icims.com/jobs/71200/in-store-appointment-setter/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Field Supervisor",
-   "location": "RS Andrews (Chesapeake)",
-   "url": "https://careers-ars.icims.com/jobs/71198/hvac-field-supervisor/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Assistant Service Manager - Residential HVAC",
-   "location": "RS Andrews (Virginia Beach)",
-   "url": "https://careers-ars.icims.com/jobs/71195/assistant-service-manager---residential-hvac/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Dispatcher",
-   "location": "ARS of Orlando (Altamonte)",
-   "url": "https://careers-ars.icims.com/jobs/71153/dispatcher/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Home Sales Consultant",
-   "location": "ARS (Pearland)",
-   "url": "https://careers-ars.icims.com/jobs/71129/in-home-sales-consultant/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Home Sales Consultant",
-   "location": "Houston North/Houston South (Houston)",
-   "url": "https://careers-ars.icims.com/jobs/71125/in-home-sales-consultant/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Comfort Advisor",
-   "location": "ARS Manassas (Charlottesville)",
-   "url": "https://careers-ars.icims.com/jobs/71087/hvac-comfort-advisor/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Tech- NO ON CALL!!!",
-   "location": "ARS of Pittsburgh (Bridgeville)",
-   "url": "https://careers-ars.icims.com/jobs/71037/hvac-service-tech--no-on-call%21%21%21/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "ARS of Wilmington (Hampstead)",
-   "url": "https://careers-ars.icims.com/jobs/71035/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Dispatcher",
-   "location": "Rescue Rooter (Cleveland)",
-   "url": "https://careers-ars.icims.com/jobs/71032/dispatcher/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Bilingual Plumbing Technician \u2013 Water Heater Replacement Specialist",
-   "location": "ARS of Miami",
-   "url": "https://careers-ars.icims.com/jobs/71031/bilingual-plumbing-technician-%e2%80%93-water-heater-replacement-specialist/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Dispatcher",
-   "location": "Hauser Air (Blue Ash)",
-   "url": "https://careers-ars.icims.com/jobs/71030/dispatcher/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Journeyman Electrician Residential Service",
-   "location": "Blue Flame (Mountlake Terrace)",
-   "url": "https://careers-ars.icims.com/jobs/71029/journeyman-electrician-residential-service/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Electrical Service Tech",
-   "location": "Rescue Rooter of Columbus",
-   "url": "https://careers-ars.icims.com/jobs/71027/electrical-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead Generator",
-   "location": "Unique Services (Parrish)",
-   "url": "https://careers-ars.icims.com/jobs/71024/lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Service Coordinator",
-   "location": "Hamilton Plumbing, Heating, A/C & Rooter (Overland Park)",
-   "url": "https://careers-ars.icims.com/jobs/71022/service-coordinator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Residential Heating and Cooling Service Tech",
-   "location": "AJ Perri (Tinton Falls)",
-   "url": "https://careers-ars.icims.com/jobs/71021/residential-heating-and-cooling-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Marketing Representative",
-   "location": "Comfort Heating and Air (Mt Sterling, KT)",
-   "url": "https://careers-ars.icims.com/jobs/70988/retail-marketing-representative/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "McCarthy (Ashburn)",
-   "url": "https://careers-ars.icims.com/jobs/70922/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "licensed Journeyman Electrician - SLC",
-   "location": "Yes! (Salt Lake City)",
-   "url": "https://careers-ars.icims.com/jobs/70889/licensed-journeyman-electrician---slc/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Home HVAC Sales Consultant",
-   "location": "Rescue Rooter (Fort Worth)",
-   "url": "https://careers-ars.icims.com/jobs/70757/in-home-hvac-sales-consultant/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Home HVAC Sales Representative",
-   "location": "Hamilton (Kansas City, Mo)",
-   "url": "https://careers-ars.icims.com/jobs/70726/in-home-hvac-sales-representative/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Technician",
-   "location": "Hauser Air (Blue Ash)",
-   "url": "https://careers-ars.icims.com/jobs/70724/hvac-service-technician/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Brand Ambassador",
-   "location": "ARS of Wilmington (South Wilmington)",
-   "url": "https://careers-ars.icims.com/jobs/70628/in-store-brand-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Store Canvassing Expert",
-   "location": "ARS (Wildwood)",
-   "url": "https://careers-ars.icims.com/jobs/70493/in-store-canvassing-expert/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Brand Ambassador",
-   "location": "Blue Flame (Bitterlake)",
-   "url": "https://careers-ars.icims.com/jobs/70460/retail-brand-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "McCarthy (Falls Church)",
-   "url": "https://careers-ars.icims.com/jobs/70197/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Installation Helper",
-   "location": "Rescue Rooter (Cleveland)",
-   "url": "https://careers-ars.icims.com/jobs/70174/hvac-installation-helper/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Bilingual In-Home HVAC Sales - Residential",
-   "location": "ARS (Miami - Doral)",
-   "url": "https://careers-ars.icims.com/jobs/70173/bilingual-in-home-hvac-sales---residential/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Lead Generator",
-   "location": "ARS ( Homestead )",
-   "url": "https://careers-ars.icims.com/jobs/70172/in-store-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Sales Consultant",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/70170/retail-sales-consultant/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Sales Consultant",
-   "location": "ARS of Omaha (Central Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/70167/retail-sales-consultant/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In Store Appointment Setter",
-   "location": "ARS Cleveland (Streetsboro Ohio)",
-   "url": "https://careers-ars.icims.com/jobs/70166/in-store-appointment-setter/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Delivery Driver",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/70130/delivery-driver/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Promotions Associate",
-   "location": "Fl Home (Lake City)",
-   "url": "https://careers-ars.icims.com/jobs/70097/retail-promotions-associate/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Tech",
-   "location": "Yes! (Provo)",
-   "url": "https://careers-ars.icims.com/jobs/70065/hvac-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "HVAC Service Tech",
-   "location": "Columbus Worthington Air (Columbus)",
-   "url": "https://careers-ars.icims.com/jobs/70062/hvac-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "ARS of Houston North (Montgomery)",
-   "url": "https://careers-ars.icims.com/jobs/70052/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "ARS of Houston (Tomball)",
-   "url": "https://careers-ars.icims.com/jobs/70050/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Fleet Coordinator",
-   "location": "ARS (Memphis)",
-   "url": "https://careers-ars.icims.com/jobs/70046/fleet-coordinator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Appointment Setter",
-   "location": "Comfort Heating and Air (Richmond, KT)",
-   "url": "https://careers-ars.icims.com/jobs/70044/in-store-appointment-setter/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Sales Associate \u2013 Home Services",
-   "location": "Comfort Heating and Air (Lexington, KT)",
-   "url": "https://careers-ars.icims.com/jobs/70035/retail-sales-associate-%e2%80%93-home-services/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Customer Engagement Representative",
-   "location": "ARS (Oxon Hill)",
-   "url": "https://careers-ars.icims.com/jobs/70034/in-store-customer-engagement-representative/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Product Ambassador",
-   "location": "ARS (Catonsville)",
-   "url": "https://careers-ars.icims.com/jobs/70032/in-store-product-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "Brothers (Hickory)",
-   "url": "https://careers-ars.icims.com/jobs/70031/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Customer Engagement Representative",
-   "location": "Atlas Trillo (Fremont)",
-   "url": "https://careers-ars.icims.com/jobs/70014/customer-engagement-representative/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Appointment Setter",
-   "location": "Hamilton Plumbing, Heating, A/C & Rooter (Overland Park)",
-   "url": "https://careers-ars.icims.com/jobs/70006/in-store-appointment-setter/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Comfort Advisor",
-   "location": "Rescue Rooter (San Diego)",
-   "url": "https://careers-ars.icims.com/jobs/70004/comfort-advisor/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Plumbing Lead Generator",
-   "location": "Beutler (Sacramento)",
-   "url": "https://careers-ars.icims.com/jobs/70003/plumbing-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Appointment Setter - Lead Generator",
-   "location": "Florida Home ( St. Johns, Fl)",
-   "url": "https://careers-ars.icims.com/jobs/70001/retail-appointment-setter---lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Retail Lead Generator",
-   "location": "Florida Home AC (Orange Park)",
-   "url": "https://careers-ars.icims.com/jobs/70000/in-store-retail-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Home Sales Representative (HVAC)",
-   "location": "Aksarben/ARS (Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/69973/in-home-sales-representative-%28hvac%29/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Field HVAC Service Tech",
-   "location": "RS Andrews (Virginia Beach)",
-   "url": "https://careers-ars.icims.com/jobs/69971/field-hvac-service-tech/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Sales Lead Coordinator - Plumbing and Drains",
-   "location": "Rescue Rooter (San Diego)",
-   "url": "https://careers-ars.icims.com/jobs/69959/sales-lead-coordinator---plumbing-and-drains/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Customer Engagement Representative",
-   "location": "RighTime (Chino)",
-   "url": "https://careers-ars.icims.com/jobs/69957/in-store-customer-engagement-representative/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Home Services Brand Ambassador",
-   "location": "RighTime (Lancaster)",
-   "url": "https://careers-ars.icims.com/jobs/69956/home-services-brand-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generation Specialist",
-   "location": "AJ Perri (East Hanover)",
-   "url": "https://careers-ars.icims.com/jobs/69955/in-store-sales-lead-generation-specialist/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Lead Generator",
-   "location": "Comfort Air Louisville (East Louisville)",
-   "url": "https://careers-ars.icims.com/jobs/69952/retail-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Appointment Setter",
-   "location": "ARS (Plant City)",
-   "url": "https://careers-ars.icims.com/jobs/69950/in-store-appointment-setter/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead HVAC Installer",
-   "location": "Atlas Trillo (San Jose)",
-   "url": "https://careers-ars.icims.com/jobs/69945/lead-hvac-installer/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Customer Care Specialist",
-   "location": "ARS of Orlando (Altamonte)",
-   "url": "https://careers-ars.icims.com/jobs/69939/customer-care-specialist/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead Generator",
-   "location": "Beutler (West Sacramento)",
-   "url": "https://careers-ars.icims.com/jobs/69936/lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "RR of San Diego (Santee)",
-   "url": "https://careers-ars.icims.com/jobs/69930/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Lead HVAC Installer",
-   "location": "Rescue Rooter (Cleveland)",
-   "url": "https://careers-ars.icims.com/jobs/69921/lead-hvac-installer/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Residential HVAC Service Technician",
-   "location": "Brothers North (Statesville)",
-   "url": "https://careers-ars.icims.com/jobs/69917/residential-hvac-service-technician/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Brand Ambassador",
-   "location": "Conway Services (Hickory Hill)",
-   "url": "https://careers-ars.icims.com/jobs/69898/in-store-brand-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Product Ambassador",
-   "location": "ARS of Omaha (NW Omaha)",
-   "url": "https://careers-ars.icims.com/jobs/69893/in-store-product-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Product Ambassador",
-   "location": "Aksarben/ARS (Lincoln)",
-   "url": "https://careers-ars.icims.com/jobs/69892/in-store-product-ambassador/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Associate",
-   "location": "ARS of Illinois (Carol Stream, Il)",
-   "url": "https://careers-ars.icims.com/jobs/69891/in-store-sales-associate/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Customer Engagement Representative",
-   "location": "ARS of Illinois (Volo)",
-   "url": "https://careers-ars.icims.com/jobs/69890/in-store-customer-engagement-representative/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Dispatcher",
-   "location": "Atlas Trillo (San Jose)",
-   "url": "https://careers-ars.icims.com/jobs/69887/dispatcher/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Scheduling and Marketing Agent",
-   "location": "ARS (Pearland)",
-   "url": "https://careers-ars.icims.com/jobs/69884/in-store-scheduling-and-marketing-agent/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Sales Associate \u2013 Home Services",
-   "location": "ARS DFW (N. Fort Worth)",
-   "url": "https://careers-ars.icims.com/jobs/69878/retail-sales-associate-%e2%80%93-home-services/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "In-Store Sales Lead Generator",
-   "location": "ARS Of Charleston (James Island / West Ashley)",
-   "url": "https://careers-ars.icims.com/jobs/69875/in-store-sales-lead-generator/job"
-  },
-  {
-   "employer": "ARS Rescue Rooter",
-   "title": "Retail Sales Associate \u2013 Home Services",
-   "location": "Columbus Worthington Air (Zanesville)",
-   "url": "https://careers-ars.icims.com/jobs/69873/retail-sales-associate-%e2%80%93-home-services/job"
+   "employer": "Entrata",
+   "title": "Vulnerability Management Lead",
+   "location": "Pune, India",
+   "url": "https://jobs.lever.co/entrata/76b22fb2-721b-4991-ae01-655d6d492260"
   }
  ],
  "nc_city_unknown": [
@@ -4148,11 +3472,6 @@
    "employer": "Bridge Property Management",
    "title": "Floating Leasing Agent",
    "url": "https://bridge-property-management.oasisrecruit.com/job/968278/floating-leasing-agent"
-  },
-  {
-   "employer": "Equity Residential",
-   "title": "Reservation Clerk",
-   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Ocean-Isle-NC/Reservation-Clerk_R263485"
   },
   {
    "employer": "Greystar Real Estate Partners",
@@ -4182,12 +3501,12 @@
  ],
  "debug": {
   "asset_living_requests": [
-   "https://olivia.paradox.ai/api/widget/init/xjcvxlvnuhdsprzwagcf?entry=static",
    "https://p.conversion.ai/api/v1/code-changes?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://p.conversion.ai/api/v1/bd?url=https%3A%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
-   "https://asset-jobs-api.onrender.com/jobs",
+   "https://olivia.paradox.ai/api/widget/init/xjcvxlvnuhdsprzwagcf?entry=static",
    "https://p.conversion.ai/api/v1/e/t",
    "https://api.paradox.ai/",
+   "https://asset-jobs-api.onrender.com/jobs",
    "https://api.paradox.ai/api/v3/widget/xjcvxlvnuhdsprzwagcf/w/rules?widget_page_url=https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions",
    "https://api.paradox.ai/api/v3/widget/xjcvxlvnuhdsprzwagcf/w/init?widget_page_url=https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions&source=2&conversation_id=0&widget_apply_type=0&init_widget=1&catch_all_on=1&kb_on=1&ec_on=0&job_search_on=1&start_interaction_type=2&widget_target_id=159586&widget_label_external_data=%5B%7B%22label_id%22:141361,%22label_name%22:%22Page+URL%22,%22default_value%22:%22%22,%22token%22:%22%23widget-page-url%22,%22mapping_value%22:%22https:%2F%2Fwww.assetliving.com%2Fcareer%2Fopen-positions%22%7D,%7B%22label_id%22:141362,%22label_name%22:%22Referring+URL%22,%22default_value%22:%22%22,%22token%22:%22%23widget-referring-url%22,%22mapping_value%22:%22%22%7D%5D"
   ],
